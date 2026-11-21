@@ -1,58 +1,51 @@
 feed,market,kind,ticker,name,sector,detail,evidence,date,score
-US short interest,US,stock,TRIP,TripAdvisor,Communication Services,"Short interest 32.6% of shares (1-year high zone, among the most-shorted 1% of the S&P 1500, up 30% in ~6 weeks); 13.24 days to cover",strong,2026-10-15,32.59
-US short interest,US,stock,FUN,Six Flags,Consumer Discretionary,"Short interest 24.0% of shares (1-year high zone, among the most-shorted 1% of the S&P 1500, up 26% in ~6 weeks); 4.59 days to cover",strong,2026-10-15,24.04
-US short interest,US,stock,WKC,World Kinect Corporation,Energy,"Short interest 22.4% of shares (1-year high zone, among the most-shorted 1% of the S&P 1500, up 38% in ~6 weeks); 12.31 days to cover",strong,2026-10-15,22.39
-US short interest,US,stock,TNDM,Tandem Diabetes Care,Health Care,"Short interest 21.6% of shares (1-year high zone, among the most-shorted 1% of the S&P 1500, up 28% in ~6 weeks); 6.86 days to cover",strong,2026-10-15,21.62
-US short interest,US,stock,ENOV,Enovis,Health Care,"Short interest 20.3% of shares (1-year high zone, among the most-shorted 2% of the S&P 1500, up 29% in ~6 weeks); 8.68 days to cover",strong,2026-10-15,20.28
-UK short positions,UK,stock,GB00BG5KQW09,CERES POWER HOLDINGS PLC,,Aggregate short 20.13% of shares; up 0.55 pp in a week,strong,2026-11-11,20.13
-US short interest,US,stock,GT,Goodyear Tire and Rubber Company,Consumer Discretionary,"Short interest 19.8% of shares (1-year high zone, among the most-shorted 2% of the S&P 1500, up 46% in ~6 weeks); 6.36 days to cover",strong,2026-10-15,19.76
-US short interest,US,stock,WU,Western Union,Financials,"Short interest 18.8% of shares (1-year high zone, among the most-shorted 3% of the S&P 1500, up 25% in ~6 weeks); 8.01 days to cover",strong,2026-10-15,18.79
-US short interest,US,stock,CRI,"Carter's, Inc.",Consumer Discretionary,"Short interest 18.6% of shares (1-year high zone, among the most-shorted 3% of the S&P 1500, up 49% in ~6 weeks); 5.16 days to cover",strong,2026-10-15,18.57
-US short interest,US,stock,PATK,"Patrick Industries, Inc.",Consumer Discretionary,"Short interest 17.6% of shares (1-year high zone, among the most-shorted 4% of the S&P 1500, up 32% in ~6 weeks); 8.41 days to cover",strong,2026-10-15,17.62
-US short interest,US,stock,PTGX,"Protagonist Therapeutics, Inc.",Health Care,"Short interest 15.8% of shares (1-year high zone, among the most-shorted 5% of the S&P 1500, up 34% in ~6 weeks); 12.02 days to cover",strong,2026-10-15,15.78
-US short interest,US,stock,AAL,American Airlines Group,Industrials,"Short interest 15.8% of shares (1-year high zone, among the most-shorted 5% of the S&P 1500, up 38% in ~6 weeks); 1.72 days to cover",strong,2026-10-15,15.75
-HK short positions,HK,stock,9880.HK,UBTECH ROBOTICS,,"Short 15.49% of shares, HK$4,397m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 1%)",strong,2026-11-06,15.487
-US short interest,US,stock,KBH,KB Home,Consumer Discretionary,"Short interest 15.5% of shares (1-year high zone, among the most-shorted 5% of the S&P 1500, up 25% in ~6 weeks); 6.16 days to cover",strong,2026-10-15,15.47
-US short interest,US,stock,XRAY,Dentsply Sirona,Health Care,"Short interest 15.1% of shares (1-year high zone, among the most-shorted 6% of the S&P 1500, up 35% in ~6 weeks); 6.17 days to cover",strong,2026-10-15,15.05
-US short interest,US,stock,FIVN,"Five9, Inc.",Information Technology,"Short interest 14.4% of shares (1-year high zone, among the most-shorted 6% of the S&P 1500, up 27% in ~6 weeks); 5.79 days to cover",strong,2026-10-15,14.39
-US short interest,US,stock,AHR,American Healthcare REIT,Real Estate,"Short interest 14.3% of shares (1-year high zone, among the most-shorted 6% of the S&P 1500, up 57% in ~6 weeks); 10.84 days to cover",strong,2026-10-15,14.3
-UK short positions,UK,stock,GB0001859296,Vistry Group PLC,,Aggregate short 13.93% of shares; up 1.01 pp in a week,strong,2026-11-11,13.93
-HK short positions,HK,stock,1787.HK,SD GOLD,,"Short 13.74% of shares, HK$2,473m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 2%)",strong,2026-11-06,13.738
-US short interest,US,stock,PMT,PennyMac Mortgage Investment Trust,Real Estate,"Short interest 13.7% of shares (1-year high zone, among the most-shorted 7% of the S&P 1500, up 30% in ~6 weeks); 3.64 days to cover",strong,2026-10-15,13.68
-HK short positions,HK,stock,3069.HK,CAM HSBIOTECH,,"Short 13.45% of shares, HK$527m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 2%); up 8.51 pp in a week",strong,2026-11-06,13.452
-US short interest,US,stock,CALM,"Cal-Maine Foods, Inc.",Consumer Staples,"Short interest 13.0% of shares (1-year high zone, among the most-shorted 8% of the S&P 1500, up 27% in ~6 weeks); 3.87 days to cover",strong,2026-10-15,13.02
-HK short positions,HK,stock,0914.HK,CONCH CEMENT,,"Short 12.83% of shares, HK$2,982m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 2%)",strong,2026-11-06,12.827
-HK short positions,HK,stock,9660.HK,HORIZONROBOT-W,,"Short 12.50% of shares, HK$7,542m; 52-week high zone (percentile 96) and among the most-shorted HK stocks (top 3%)",strong,2026-11-06,12.501
-HK short positions,HK,stock,2498.HK,ROBOSENSE,,"Short 11.18% of shares, HK$812m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 3%)",strong,2026-11-06,11.178
-HK short positions,HK,stock,9926.HK,AKESO,,"Short 10.73% of shares, HK$8,610m; 52-week high zone (percentile 96) and among the most-shorted HK stocks (top 4%)",strong,2026-11-06,10.73
-HK short positions,HK,stock,1164.HK,CGN MINING,,"Short 9.82% of shares, HK$1,561m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 5%)",strong,2026-11-06,9.821
-HK short positions,HK,stock,0819.HK,TIANNENG POWER,,"Short 9.01% of shares, HK$333m; 52-week high zone (percentile 96) and among the most-shorted HK stocks (top 6%)",strong,2026-11-06,9.014
-HK short positions,HK,stock,3606.HK,FUYAO GLASS,,"Short 7.70% of shares, HK$2,554m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 7%)",strong,2026-11-06,7.695
-UK short positions,UK,stock,GB00BMWC6P49,MONDI PLC,,Aggregate short 7.46% of shares; up 0.50 pp in a week,strong,2026-11-11,7.46
-HK short positions,HK,stock,1336.HK,NCI,,"Short 7.46% of shares, HK$3,073m; 52-week high zone (percentile 96) and among the most-shorted HK stocks (top 8%)",strong,2026-11-06,7.455
-HK short positions,HK,stock,2142.HK,HBM HOLDINGS-B,,"Short 7.25% of shares, HK$681m; 52-week high zone (percentile 96) and among the most-shorted HK stocks (top 8%)",strong,2026-11-06,7.246
-HK short positions,HK,stock,0960.HK,LONGFOR GROUP,,"Short 7.10% of shares, HK$2,312m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 9%)",strong,2026-11-06,7.101
-HK short positions,HK,stock,2313.HK,SHENZHOU INTL,,"Short 7.03% of shares, HK$4,455m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 9%)",strong,2026-11-06,7.028
-HK short positions,HK,stock,1918.HK,SUNAC,,"Short 6.96% of shares, HK$576m; 52-week high zone (percentile 96) and among the most-shorted HK stocks (top 9%)",strong,2026-11-06,6.957
-HK short positions,HK,stock,1766.HK,CRRC,,"Short 6.85% of shares, HK$1,638m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 9%)",strong,2026-11-06,6.85
-HK short positions,HK,stock,2328.HK,PICC P&C,,"Short 6.22% of shares, HK$7,410m; up 1.17 pp in a week",strong,2026-11-06,6.225
-UK short positions,UK,stock,GB00BF5H9P87,GREAT PORTLAND ESTATES P L C,,Aggregate short 5.27% of shares; crossed 5%,strong,2026-11-10,5.27
-UK short positions,UK,stock,GB00BQSBH502,MORTGAGE ADVICE BUREAU (HOLDINGS) PLC,,Aggregate short 5.01% of shares; crossed 5%,strong,2026-11-06,5.01
-UK short positions,UK,stock,GB0004478896,HUNTING PLC,,Aggregate short 4.35% of shares; up 0.52 pp in a week,strong,2026-11-10,4.35
-UK short positions,UK,stock,GB0001367019,BRITISH LAND COMPANY PUBLIC LIMITED COMPANY(THE),,Aggregate short 3.76% of shares; up 0.55 pp in a week,strong,2026-11-11,3.76
-UK short positions,UK,stock,GB00BTQHVY80,JOHNSON MATTHEY PLC,,Aggregate short 3.43% of shares; crossed 3%,strong,2026-11-10,3.43
-UK short positions,UK,stock,GB00BP92CJ43,TATE & LYLE PUBLIC LIMITED COMPANY,,Aggregate short 3.36% of shares; crossed 3%,strong,2026-11-06,3.36
-UK short positions,UK,stock,GB00B01QGK86,NCC GROUP PLC,,Aggregate short 3.12% of shares; crossed 3%,strong,2026-11-11,3.12
-UK short positions,UK,stock,GB00B0744B38,BUNZL PUBLIC LIMITED COMPANY,,Aggregate short 3.09% of shares; crossed 3%,strong,2026-11-10,3.09
-UK short positions,UK,stock,CH0371153492,Landis+Gyr Group AG,,Aggregate short 3.00% of shares; crossed 3%,strong,2026-11-10,3.0
-UK short positions,UK,stock,GB00B4WFW713,LONDONMETRIC PROPERTY PLC,,Aggregate short 2.24% of shares; up 0.76 pp in a week,strong,2026-11-11,2.24
-US short interest,US,market,,S&P 1500 average short interest,,"6.40% of shares, near a 3-year high (percentile 99)",strong,2026-10-15,
-US short interest,US,sector,,Real Estate,Real Estate,"Sector short interest 5.73% of shares, +2.09 pp versus the whole S&P 1500: the most shorted relative to the market in 3 years (percentile 100)",strong,2026-10-15,
-US short interest,US,sector,,Utilities,Utilities,"Sector short interest 3.91% of shares, +0.27 pp versus the whole S&P 1500: the most shorted relative to the market in 3 years (percentile 99)",strong,2026-10-15,
-Southbound,HK,stock,1302.HK,LIFETECH SCIENTIFIC CORPORATION,,"Unusual mainland buying: +1.53 pp of shares in 5 days (~HK$117m, z=3.9); now holds 41.23%",good,2026-11-13,3.915680588450772
-Southbound,HK,stock,0772.HK,CHINA LITERATURE LIMITED,,"Unusual mainland buying: +1.61 pp of shares in 5 days (~HK$388m, z=3.8); now holds 24.25%",good,2026-11-13,3.846319033078689
-Southbound,HK,stock,9633.HK,"NONGFU SPRING CO., LTD.",,"Unusual mainland selling: -0.14 pp of shares in 5 days (~HK$-315m, z=-3.6); now holds 2.67%",good,2026-11-13,3.551834960560112
-Sector ETF flows,US,sector,XLU,Utilities,Utilities,"Unusual 4-week outflows: -1,682m USD (-7.09% of fund), percentile 4",context,2026-11-13,
-Sector ETF flows,US,sector,XLV,Health Care,Health Care,"Unusual 4-week inflows: +1,459m USD (+2.89% of fund), percentile 96",context,2026-11-13,
-13F (hedge funds),US,stock,SPCX,SPACE EXPLORATION TECHN CORP,Other / not in S&P 1500,"5 stock-picking hedge funds opened new positions (>=0.25% of fund) in 2026-06 quarter (Appaloosa, Coatue, Third Point, Tiger Global, Viking Global)",context,2026-06-30,
-13F (hedge funds),US,stock,CBRS,CEREBRAS SYSTEMS INC,Other / not in S&P 1500,"3 stock-picking hedge funds opened new positions (>=0.25% of fund) in 2026-06 quarter (Coatue, Soros Fund Mgmt, Tiger Global)",context,2026-06-30,
+US short interest,US,stock,WHR,Whirlpool Corporation,Consumer Discretionary,"Short interest 32.0% of shares (1-year high zone, among the most-shorted 1% of the S&P 1500, up 35% in ~6 weeks); 3.46 days to cover",strong,2026-10-30,31.99
+US short interest,US,stock,FUN,Six Flags,Consumer Discretionary,"Short interest 27.2% of shares (1-year high zone, among the most-shorted 1% of the S&P 1500, up 30% in ~6 weeks); 4.56 days to cover",strong,2026-10-30,27.18
+US short interest,US,stock,FMC,FMC Corporation,Materials,"Short interest 24.7% of shares (1-year high zone, among the most-shorted 1% of the S&P 1500, up 44% in ~6 weeks); 3.8 days to cover",strong,2026-10-30,24.69
+US short interest,US,stock,TNDM,Tandem Diabetes Care,Health Care,"Short interest 23.2% of shares (1-year high zone, among the most-shorted 1% of the S&P 1500, up 30% in ~6 weeks); 7.63 days to cover",strong,2026-10-30,23.17
+HK short positions,HK,stock,0300.HK,MIDEA GROUP,,"Short 20.03% of shares, HK$13,251m; 52-week high zone (percentile 98) and among the most-shorted HK stocks (top 1%)",strong,2026-11-13,20.032
+US short interest,US,stock,LQDA,Liquidia Corporation,Health Care,"Short interest 19.4% of shares (1-year high zone, among the most-shorted 2% of the S&P 1500, up 41% in ~6 weeks); 5.29 days to cover",strong,2026-10-30,19.43
+US short interest,US,stock,HGV,Hilton Grand Vacations,Consumer Discretionary,"Short interest 18.4% of shares (1-year high zone, among the most-shorted 3% of the S&P 1500, up 85% in ~6 weeks); 11.23 days to cover",strong,2026-10-30,18.37
+UK short positions,UK,stock,JE00BF50RG45,YELLOW CAKE PLC,,Aggregate short 17.06% of shares; up 0.64 pp in a week,strong,2026-11-17,17.06
+US short interest,US,stock,PTGX,"Protagonist Therapeutics, Inc.",Health Care,"Short interest 15.7% of shares (1-year high zone, among the most-shorted 5% of the S&P 1500, up 26% in ~6 weeks); 16.89 days to cover",strong,2026-10-30,15.69
+HK short positions,HK,stock,9880.HK,UBTECH ROBOTICS,,"Short 14.86% of shares, HK$4,735m; 52-week high zone (percentile 96) and among the most-shorted HK stocks (top 1%)",strong,2026-11-13,14.863
+US short interest,US,stock,KRMN,Karman Holdings,Industrials,"Short interest 14.6% of shares (1-year high zone, among the most-shorted 5% of the S&P 1500, up 37% in ~6 weeks); 6.14 days to cover",strong,2026-10-30,14.62
+US short interest,US,stock,AHR,American Healthcare REIT,Real Estate,"Short interest 14.5% of shares (1-year high zone, among the most-shorted 5% of the S&P 1500, up 35% in ~6 weeks); 10.26 days to cover",strong,2026-10-30,14.51
+US short interest,US,stock,SONO,"Sonos, Inc.",Consumer Discretionary,"Short interest 14.0% of shares (1-year high zone, among the most-shorted 6% of the S&P 1500, up 77% in ~6 weeks); 14.21 days to cover",strong,2026-10-30,14.02
+US short interest,US,stock,CALM,"Cal-Maine Foods, Inc.",Consumer Staples,"Short interest 13.8% of shares (1-year high zone, among the most-shorted 6% of the S&P 1500, up 30% in ~6 weeks); 6.34 days to cover",strong,2026-10-30,13.85
+HK short positions,HK,stock,1787.HK,SD GOLD,,"Short 13.75% of shares, HK$2,387m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 2%)",strong,2026-11-13,13.748
+HK short positions,HK,stock,0914.HK,CONCH CEMENT,,"Short 12.92% of shares, HK$2,859m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 2%)",strong,2026-11-13,12.92
+US short interest,US,stock,WGO,"Winnebago Industries, Inc.",Consumer Discretionary,"Short interest 12.4% of shares (1-year high zone, among the most-shorted 9% of the S&P 1500, up 39% in ~6 weeks); 3.18 days to cover",strong,2026-10-30,12.44
+US short interest,US,stock,BJRI,"BJ's Restaurants, Inc.",Consumer Discretionary,"Short interest 12.4% of shares (1-year high zone, among the most-shorted 9% of the S&P 1500, up 31% in ~6 weeks); 5.58 days to cover",strong,2026-10-30,12.4
+US short interest,US,stock,MHK,Mohawk Industries,Consumer Discretionary,"Short interest 12.3% of shares (1-year high zone, among the most-shorted 9% of the S&P 1500, up 48% in ~6 weeks); 4.46 days to cover",strong,2026-10-30,12.32
+US short interest,US,stock,FICO,Fair Isaac,Information Technology,"Short interest 11.8% of shares (1-year high zone, among the most-shorted 10% of the S&P 1500, up 31% in ~6 weeks); 3.08 days to cover",strong,2026-10-30,11.84
+US short interest,US,stock,AGNC,AGNC Investment,Financials,"Short interest 11.8% of shares (1-year high zone, among the most-shorted 10% of the S&P 1500, up 39% in ~6 weeks); 5.59 days to cover",strong,2026-10-30,11.81
+HK short positions,HK,stock,2498.HK,ROBOSENSE,,"Short 11.24% of shares, HK$826m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 3%)",strong,2026-11-13,11.243
+HK short positions,HK,stock,1164.HK,CGN MINING,,"Short 9.95% of shares, HK$1,543m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 4%)",strong,2026-11-13,9.95
+HK short positions,HK,stock,0819.HK,TIANNENG POWER,,"Short 9.24% of shares, HK$323m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 5%)",strong,2026-11-13,9.243
+HK short positions,HK,stock,6682.HK,PHANCY,,"Short 9.07% of shares, HK$640m; 52-week high zone (percentile 98) and among the most-shorted HK stocks (top 5%)",strong,2026-11-13,9.069
+HK short positions,HK,stock,3898.HK,TIMES ELECTRIC,,"Short 8.52% of shares, HK$1,066m; 52-week high zone (percentile 96) and among the most-shorted HK stocks (top 6%)",strong,2026-11-13,8.519
+HK short positions,HK,stock,0960.HK,LONGFOR GROUP,,"Short 7.77% of shares, HK$2,169m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 7%)",strong,2026-11-13,7.772
+HK short positions,HK,stock,2142.HK,HBM HOLDINGS-B,,"Short 7.64% of shares, HK$729m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 7%)",strong,2026-11-13,7.643
+HK short positions,HK,stock,2313.HK,SHENZHOU INTL,,"Short 7.62% of shares, HK$4,873m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 7%)",strong,2026-11-13,7.622
+HK short positions,HK,stock,1336.HK,NCI,,"Short 7.60% of shares, HK$2,894m; 52-week high zone (percentile 98) and among the most-shorted HK stocks (top 7%)",strong,2026-11-13,7.599
+HK short positions,HK,stock,3606.HK,FUYAO GLASS,,"Short 7.57% of shares, HK$2,494m; 52-week high zone (percentile 98) and among the most-shorted HK stocks (top 8%)",strong,2026-11-13,7.573
+HK short positions,HK,stock,1766.HK,CRRC,,"Short 7.20% of shares, HK$1,710m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 9%)",strong,2026-11-13,7.204
+HK short positions,HK,stock,1918.HK,SUNAC,,"Short 7.02% of shares, HK$525m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 9%)",strong,2026-11-13,7.019
+HK short positions,HK,stock,0017.HK,NEW WORLD DEV,,"Short 6.92% of shares, HK$848m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 9%)",strong,2026-11-13,6.919
+HK short positions,HK,stock,3696.HK,INSILICO,,"Short 6.78% of shares, HK$1,508m; 52-week high zone (percentile 100) and among the most-shorted HK stocks (top 10%)",strong,2026-11-13,6.777
+UK short positions,UK,stock,GB00B082RF11,RENTOKIL INITIAL PLC,,Aggregate short 5.04% of shares; crossed 5%,strong,2026-11-19,5.04
+UK short positions,UK,stock,GB00B0744B38,BUNZL PUBLIC LIMITED COMPANY,,Aggregate short 3.77% of shares; up 0.59 pp in a week,strong,2026-11-18,3.77
+UK short positions,UK,stock,GB0008481250,ME GROUP INTERNATIONAL PLC,,Aggregate short 3.47% of shares; crossed 3%,strong,2026-11-18,3.47
+US short interest,US,sector,,Industrials,Industrials,"Sector short interest 3.92% of shares, +0.34 pp versus the whole S&P 1500: the most shorted relative to the market in 3 years (percentile 97)",strong,2026-10-30,
+US short interest,US,sector,,Real Estate,Real Estate,"Sector short interest 5.63% of shares, +2.06 pp versus the whole S&P 1500: the most shorted relative to the market in 3 years (percentile 97)",strong,2026-10-30,
+US short interest,US,sector,,Utilities,Utilities,"Sector short interest 3.90% of shares, +0.33 pp versus the whole S&P 1500: the most shorted relative to the market in 3 years (percentile 100)",strong,2026-10-30,
+Southbound,HK,stock,0017.HK,NEW WORLD DEVELOPMENT CO LTD,,"Unusual mainland selling: -0.91 pp of shares in 5 days (~HK$-113m, z=-12.6); now holds 3.47%",good,2026-11-20,12.585259435249121
+Southbound,HK,stock,2388.HK,BOC HONG KONG (HOLDINGS) LIMITED -HKD TRADED SHARES,,"Unusual mainland selling: -0.46 pp of shares in 5 days (~HK$-2,392m, z=-9.3); now holds 3.64%",good,2026-11-20,9.335922989702008
+Southbound,HK,stock,0590.HK,LUK FOOK HOLDINGS (INTERNATIONAL) LIMITED,,"Unusual mainland selling: -1.09 pp of shares in 5 days (~HK$-134m, z=-5.0); now holds 4.49%",good,2026-11-20,4.983545403999368
+Southbound,HK,stock,3898.HK,"ZHUZHOU CRRC TIMES ELECTRIC CO., LTD.",,"Unusual mainland buying: +1.43 pp of shares in 5 days (~HK$178m, z=3.5); now holds 24.26%",good,2026-11-20,3.4657323561356095
+Southbound,HK,stock,1579.HK,YIHAI INTERNATIONAL HOLDING LTD.,,"Unusual mainland buying: +1.01 pp of shares in 5 days (~HK$172m, z=3.3); now holds 19.44%",good,2026-11-20,3.3373425616028984
+Southbound,HK,stock,0772.HK,CHINA LITERATURE LIMITED,,"Unusual mainland selling: -1.35 pp of shares in 5 days (~HK$-330m, z=-3.3); now holds 22.90%",good,2026-11-20,3.3011127491590306
+Southbound,HK,stock,2196.HK,"SHANGHAI FOSUN PHARMACEUTICAL (GROUP) CO., LTD.",,"Unusual mainland selling: -1.15 pp of shares in 5 days (~HK$-106m, z=-3.3); now holds 57.03%",good,2026-11-20,3.2885138357061314
+13F (hedge funds),US,stock,SKHY,SK HYNIX INC,Other / not in S&P 1500,"3 stock-picking hedge funds opened new positions (>=0.25% of fund) in 2026-09 quarter (Coatue, Soros Fund Mgmt, Viking Global)",context,2026-09-30,
+13F (hedge funds),US,stock,SHOP,SHOPIFY INC,Other / not in S&P 1500,"3 stock-picking hedge funds opened new positions (>=0.25% of fund) in 2026-09 quarter (Coatue, Soros Fund Mgmt, Viking Global)",context,2026-09-30,
