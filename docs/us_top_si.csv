@@ -1,31 +1,31 @@
 key,symbol,name,sector,si_pct,days_to_cover,short_shares,si_pctile_1y,si_rise_vs_6wk,dtc_pctile_1y,xs_pctile
-WHR,WHR,Whirlpool Corporation,Consumer Discretionary,31.99,3.46,21028108,100.0,0.35,12.0,100.0
-TRIP,TRIP,TripAdvisor,Communication Services,31.39,12.49,36991026,92.0,0.04,96.0,100.0
-CLSK,CLSK,"CleanSpark, Inc.",Information Technology,30.65,4.57,78727139,38.0,0.0,88.0,100.0
-JBLU,JBLU,JetBlue,Industrials,30.1,2.83,113576925,100.0,0.18,29.0,100.0
-KSS,KSS,Kohl's Corp.,Consumer Discretionary,29.71,7.64,33685578,100.0,0.01,62.0,100.0
-RUN,RUN,Sunrun,Industrials,29.35,8.68,71026681,92.0,-0.0,79.0,100.0
-MARA,MARA,"MARA Holdings, Inc.",Information Technology,29.15,3.15,112939212,83.0,0.08,96.0,100.0
-FUN,FUN,Six Flags,Consumer Discretionary,27.18,4.56,27809155,100.0,0.3,12.0,99.0
-RH,RH,RH,Consumer Discretionary,25.98,5.99,4919672,50.0,-0.02,71.0,99.0
-WEN,WEN,The Wendy's Company,Consumer Discretionary,25.76,5.9,49270625,67.0,0.01,67.0,99.0
-TMDX,TMDX,"TransMedics Group, Inc.",Health Care,25.56,10.22,8877506,100.0,0.11,71.0,99.0
-MPT,MPT,Medical Properties Trust,Real Estate,24.85,7.59,148655541,88.0,0.02,0.0,99.0
-FMC,FMC,FMC Corporation,Materials,24.69,3.8,38403925,100.0,0.44,29.0,99.0
-FLO,FLO,Flowers Foods,Consumer Staples,23.9,9.7,50685290,100.0,0.09,100.0,99.0
-TNDM,TNDM,Tandem Diabetes Care,Health Care,23.17,7.63,16171009,100.0,0.3,83.0,99.0
-CBRL,CBRL,Cracker Barrel,Consumer Discretionary,22.81,5.7,5098088,17.0,-0.1,67.0,99.0
-VYX,VYX,NCR Voyix,Information Technology,22.24,12.26,30217395,92.0,0.02,67.0,99.0
-YELP,YELP,"Yelp, Inc.",Communication Services,21.37,10.11,11643387,100.0,0.12,100.0,99.0
-LYFT,LYFT,"Lyft, Inc.",Industrials,21.34,9.05,80641601,71.0,0.06,92.0,99.0
-QDEL,QDEL,QuidelOrtho,Health Care,21.08,7.6,14464172,92.0,0.02,46.0,99.0
-EYE,EYE,National Vision Holdings,Consumer Discretionary,21.05,9.02,16431190,92.0,0.05,92.0,98.0
-WKC,WKC,World Kinect Corporation,Energy,21.01,12.95,10748085,96.0,0.09,100.0,98.0
-PZZA,PZZA,Papa John's Pizza,Consumer Discretionary,20.68,4.74,6811571,96.0,-0.02,54.0,98.0
-ENPH,ENPH,Enphase Energy,Information Technology,20.66,3.36,27337300,62.0,0.14,21.0,98.0
-ACHC,ACHC,Acadia Healthcare,Health Care,20.39,11.23,18952887,17.0,-0.12,79.0,98.0
-SBH,SBH,"Sally Beauty Holdings, Inc.",Consumer Discretionary,20.17,14.58,18302666,38.0,-0.08,79.0,98.0
-MP,MP,MP Materials,Materials,20.07,7.63,35773741,92.0,0.07,100.0,98.0
-ABR,ABR,Arbor Realty Trust,Financials,19.95,3.13,36742384,0.0,-0.13,0.0,98.0
-HOG,HOG,Harley-Davidson,Consumer Discretionary,19.58,8.54,19769780,92.0,0.07,75.0,98.0
-GT,GT,Goodyear Tire and Rubber Company,Consumer Discretionary,19.54,7.5,56274099,96.0,0.15,100.0,98.0
+WHR,WHR,Whirlpool Corporation,Consumer Discretionary,31.51,5.98,20713495,96.0,0.19,67.0,100.0
+CLSK,CLSK,"CleanSpark, Inc.",Information Technology,31.02,3.65,80799509,46.0,0.06,42.0,100.0
+TRIP,TRIP,TripAdvisor,Communication Services,29.34,3.82,34573245,83.0,-0.09,0.0,100.0
+JBLU,JBLU,JetBlue,Industrials,28.93,3.78,109185178,96.0,0.11,67.0,100.0
+KSS,KSS,Kohl's Corp.,Consumer Discretionary,28.91,9.19,32780950,92.0,0.05,92.0,100.0
+RUN,RUN,Sunrun,Industrials,28.58,4.2,69152005,83.0,-0.02,4.0,100.0
+MARA,MARA,"MARA Holdings, Inc.",Information Technology,27.32,2.46,105845183,50.0,0.05,54.0,100.0
+TMDX,TMDX,"TransMedics Group, Inc.",Health Care,27.32,6.08,9489248,100.0,0.11,12.0,99.0
+MPT,MPT,Medical Properties Trust,Real Estate,27.06,6.51,161872329,100.0,0.11,0.0,99.0
+FMC,FMC,FMC Corporation,Materials,24.31,5.41,37812614,96.0,0.3,58.0,99.0
+CBRL,CBRL,Cracker Barrel,Consumer Discretionary,24.24,8.93,5418246,50.0,0.02,100.0,99.0
+FUN,FUN,Six Flags,Consumer Discretionary,23.84,3.53,24394749,92.0,0.06,4.0,99.0
+RH,RH,RH,Consumer Discretionary,23.53,5.88,4454366,33.0,-0.16,62.0,99.0
+FLO,FLO,Flowers Foods,Consumer Staples,23.11,5.8,49020413,96.0,0.09,54.0,99.0
+WEN,WEN,The Wendy's Company,Consumer Discretionary,22.03,6.15,42127139,42.0,-0.14,71.0,99.0
+TNDM,TNDM,Tandem Diabetes Care,Health Care,21.88,4.78,15270650,96.0,0.14,33.0,99.0
+AESI,AESI,"Atlas Energy Solutions, Inc.",Energy,21.77,4.13,27264496,100.0,0.15,21.0,99.0
+YELP,YELP,"Yelp, Inc.",Communication Services,21.7,7.61,11822936,100.0,0.06,71.0,99.0
+QDEL,QDEL,QuidelOrtho,Health Care,21.46,5.39,14721718,92.0,-0.02,21.0,99.0
+FOUR,FOUR,Shift4,Financials,21.23,4.72,15910698,83.0,0.09,4.0,99.0
+ENPH,ENPH,Enphase Energy,Information Technology,21.16,3.59,27996269,67.0,-0.0,25.0,98.0
+WKC,WKC,World Kinect Corporation,Energy,21.06,9.45,10772430,96.0,0.04,83.0,98.0
+LYFT,LYFT,"Lyft, Inc.",Industrials,20.81,5.89,78654695,62.0,-0.0,46.0,98.0
+MP,MP,MP Materials,Materials,20.45,4.79,36451114,96.0,-0.0,62.0,98.0
+SEDG,SEDG,SolarEdge,Information Technology,20.21,3.52,12513597,92.0,0.1,46.0,98.0
+SBH,SBH,"Sally Beauty Holdings, Inc.",Consumer Discretionary,20.05,10.28,18194274,33.0,-0.02,17.0,98.0
+VYX,VYX,NCR Voyix,Information Technology,19.81,7.91,26919206,58.0,-0.15,0.0,98.0
+CAKE,CAKE,"The Cheesecake Factory, Inc.",Consumer Discretionary,19.68,7.91,9812145,83.0,-0.04,79.0,98.0
+ABR,ABR,Arbor Realty Trust,Financials,19.63,4.01,36158213,0.0,-0.11,4.0,98.0
+PZZA,PZZA,Papa John's Pizza,Consumer Discretionary,19.54,4.24,6436559,83.0,-0.04,38.0,98.0

@@ -1,5 +1,4 @@
 week_ending,ticker,sector,flow_usd_m
-2025-11-28,SPY,S&P 500 (whole market),-6384.0
 2025-12-05,SPY,S&P 500 (whole market),5538.0
 2025-12-12,SPY,S&P 500 (whole market),13699.0
 2025-12-19,SPY,S&P 500 (whole market),-19882.0
@@ -50,8 +49,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,SPY,S&P 500 (whole market),-6606.0
 2026-11-06,SPY,S&P 500 (whole market),2585.0
 2026-11-13,SPY,S&P 500 (whole market),242.0
-2026-11-20,SPY,S&P 500 (whole market),-853.0
-2025-11-28,XLB,Materials,13.0
+2026-11-20,SPY,S&P 500 (whole market),-2335.0
+2026-11-27,SPY,S&P 500 (whole market),7391.0
 2025-12-05,XLB,Materials,2394.0
 2025-12-12,XLB,Materials,170.0
 2025-12-19,XLB,Materials,-16.0
@@ -102,8 +101,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLB,Materials,235.0
 2026-11-06,XLB,Materials,119.0
 2026-11-13,XLB,Materials,-25.0
-2026-11-20,XLB,Materials,-38.0
-2025-11-28,XLC,Communication Services,120.0
+2026-11-20,XLB,Materials,-142.0
+2026-11-27,XLB,Materials,-225.0
 2025-12-05,XLC,Communication Services,127.0
 2025-12-12,XLC,Communication Services,105.0
 2025-12-19,XLC,Communication Services,1834.0
@@ -154,8 +153,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLC,Communication Services,84.0
 2026-11-06,XLC,Communication Services,-1017.0
 2026-11-13,XLC,Communication Services,-1.0
-2026-11-20,XLC,Communication Services,267.0
-2025-11-28,XLE,Energy,101.0
+2026-11-20,XLC,Communication Services,287.0
+2026-11-27,XLC,Communication Services,-147.0
 2025-12-05,XLE,Energy,13890.0
 2025-12-12,XLE,Energy,175.0
 2025-12-19,XLE,Energy,-610.0
@@ -206,8 +205,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLE,Energy,283.0
 2026-11-06,XLE,Energy,-332.0
 2026-11-13,XLE,Energy,-245.0
-2026-11-20,XLE,Energy,-1064.0
-2025-11-28,XLF,Financials,-1133.0
+2026-11-20,XLE,Energy,-1146.0
+2026-11-27,XLE,Energy,-422.0
 2025-12-05,XLF,Financials,178.0
 2025-12-12,XLF,Financials,374.0
 2025-12-19,XLF,Financials,-634.0
@@ -258,8 +257,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLF,Financials,1295.0
 2026-11-06,XLF,Financials,-819.0
 2026-11-13,XLF,Financials,-212.0
-2026-11-20,XLF,Financials,-634.0
-2025-11-28,XLI,Industrials,182.0
+2026-11-20,XLF,Financials,-631.0
+2026-11-27,XLF,Financials,1389.0
 2025-12-05,XLI,Industrials,534.0
 2025-12-12,XLI,Industrials,314.0
 2025-12-19,XLI,Industrials,123.0
@@ -310,8 +309,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLI,Industrials,531.0
 2026-11-06,XLI,Industrials,-793.0
 2026-11-13,XLI,Industrials,574.0
-2026-11-20,XLI,Industrials,-325.0
-2025-11-28,XLK,Information Technology,56.0
+2026-11-20,XLI,Industrials,-512.0
+2026-11-27,XLI,Industrials,154.0
 2025-12-05,XLK,Information Technology,47419.0
 2025-12-12,XLK,Information Technology,-654.0
 2025-12-19,XLK,Information Technology,162.0
@@ -362,8 +361,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLK,Information Technology,189.0
 2026-11-06,XLK,Information Technology,605.0
 2026-11-13,XLK,Information Technology,1246.0
-2026-11-20,XLK,Information Technology,376.0
-2025-11-28,XLP,Consumer Staples,234.0
+2026-11-20,XLK,Information Technology,-33.0
+2026-11-27,XLK,Information Technology,1043.0
 2025-12-05,XLP,Consumer Staples,-182.0
 2025-12-12,XLP,Consumer Staples,32.0
 2025-12-19,XLP,Consumer Staples,-428.0
@@ -414,8 +413,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLP,Consumer Staples,-507.0
 2026-11-06,XLP,Consumer Staples,-614.0
 2026-11-13,XLP,Consumer Staples,186.0
-2026-11-20,XLP,Consumer Staples,45.0
-2025-11-28,XLRE,Real Estate,-25.0
+2026-11-20,XLP,Consumer Staples,230.0
+2026-11-27,XLP,Consumer Staples,651.0
 2025-12-05,XLRE,Real Estate,-31.0
 2025-12-12,XLRE,Real Estate,145.0
 2025-12-19,XLRE,Real Estate,66.0
@@ -466,8 +465,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLRE,Real Estate,109.0
 2026-11-06,XLRE,Real Estate,-27.0
 2026-11-13,XLRE,Real Estate,-31.0
-2026-11-20,XLRE,Real Estate,22.0
-2025-11-28,XLU,Utilities,-8.0
+2026-11-20,XLRE,Real Estate,30.0
+2026-11-27,XLRE,Real Estate,-18.0
 2025-12-05,XLU,Utilities,10603.0
 2025-12-12,XLU,Utilities,694.0
 2025-12-19,XLU,Utilities,-115.0
@@ -518,8 +517,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLU,Utilities,-46.0
 2026-11-06,XLU,Utilities,-665.0
 2026-11-13,XLU,Utilities,-197.0
-2026-11-20,XLU,Utilities,-33.0
-2025-11-28,XLV,Health Care,319.0
+2026-11-20,XLU,Utilities,48.0
+2026-11-27,XLU,Utilities,-236.0
 2025-12-05,XLV,Health Care,403.0
 2025-12-12,XLV,Health Care,71.0
 2025-12-19,XLV,Health Care,-346.0
@@ -570,8 +569,8 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLV,Health Care,640.0
 2026-11-06,XLV,Health Care,626.0
 2026-11-13,XLV,Health Care,-210.0
-2026-11-20,XLV,Health Care,-610.0
-2025-11-28,XLY,Consumer Discretionary,-118.0
+2026-11-20,XLV,Health Care,-884.0
+2026-11-27,XLV,Health Care,-625.0
 2025-12-05,XLY,Consumer Discretionary,12365.0
 2025-12-12,XLY,Consumer Discretionary,396.0
 2025-12-19,XLY,Consumer Discretionary,13.0
@@ -622,4 +621,5 @@ week_ending,ticker,sector,flow_usd_m
 2026-10-30,XLY,Consumer Discretionary,121.0
 2026-11-06,XLY,Consumer Discretionary,-110.0
 2026-11-13,XLY,Consumer Discretionary,36.0
-2026-11-20,XLY,Consumer Discretionary,-81.0
+2026-11-20,XLY,Consumer Discretionary,-121.0
+2026-11-27,XLY,Consumer Discretionary,-106.0
