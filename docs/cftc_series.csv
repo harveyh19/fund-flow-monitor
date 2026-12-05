@@ -1679,3 +1679,19 @@ date,market,lev_net_pct_oi,am_net_pct_oi
 2026-11-17,S&P 500 e-mini,-11.21,42.68
 2026-11-17,US 10-year Treasury,-39.74,52.35
 2026-11-17,VIX,-18.34,2.78
+2026-11-24,MSCI EAFE (developed ex-US),2.16,52.96
+2026-11-24,MSCI Emerging Markets,-1.61,51.95
+2026-11-24,Nasdaq-100 mini,-2.82,27.29
+2026-11-24,Nikkei 225 (yen),-4.71,24.0
+2026-11-24,Russell 2000 e-mini,-1.83,4.29
+2026-11-24,S&P 500 e-mini,-10.68,42.09
+2026-11-24,US 10-year Treasury,-38.92,50.54
+2026-11-24,VIX,-15.23,12.99
+2026-12-01,MSCI EAFE (developed ex-US),4.04,50.52
+2026-12-01,MSCI Emerging Markets,-2.45,55.1
+2026-12-01,Nasdaq-100 mini,-5.8,26.47
+2026-12-01,Nikkei 225 (yen),-4.88,24.06
+2026-12-01,Russell 2000 e-mini,-6.89,3.44
+2026-12-01,S&P 500 e-mini,-11.86,44.49
+2026-12-01,US 10-year Treasury,-39.45,51.9
+2026-12-01,VIX,-11.18,17.65

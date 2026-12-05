@@ -1,13 +1,13 @@
 ticker,sector,week_ending,flow_1w_usd_m,flow_4w_usd_m,flow_4w_pct_aum,pctile_3y,aum_usd_bn
-XLP,Consumer Staples,2026-11-27,651.0,453.0,2.84,86.0,16.0
-XLK,Information Technology,2026-11-27,1043.0,2860.0,2.71,94.0,105.6
-SPY,S&P 500 (whole market),2026-11-27,7391.0,7883.0,1.03,69.0,763.0
-XLF,Financials,2026-11-27,1389.0,-274.0,-0.51,41.0,53.3
-XLRE,Real Estate,2026-11-27,-18.0,-45.0,-0.55,24.0,8.3
-XLY,Consumer Discretionary,2026-11-27,-106.0,-300.0,-1.33,35.0,22.5
-XLI,Industrials,2026-11-27,154.0,-577.0,-1.94,15.0,29.8
-XLV,Health Care,2026-11-27,-625.0,-1093.0,-2.29,10.0,47.6
-XLB,Materials,2026-11-27,-225.0,-273.0,-3.44,21.0,7.9
-XLC,Communication Services,2026-11-27,-147.0,-878.0,-4.04,9.0,21.7
-XLU,Utilities,2026-11-27,-236.0,-1050.0,-4.51,9.0,23.3
-XLE,Energy,2026-11-27,-422.0,-2144.0,-5.61,3.0,38.2
+XLP,Consumer Staples,2026-12-04,-153.0,1257.0,7.83,99.0,16.0
+XLY,Consumer Discretionary,2026-12-04,921.0,761.0,3.16,88.0,24.1
+XLK,Information Technology,2026-12-04,645.0,3076.0,2.7,93.0,114.1
+SPY,S&P 500 (whole market),2026-12-04,2016.0,8843.0,1.12,69.0,790.5
+XLI,Industrials,2026-12-04,229.0,213.0,0.68,48.0,31.5
+XLF,Financials,2026-12-04,-326.0,-17.0,-0.03,47.0,52.9
+XLC,Communication Services,2026-12-04,-116.0,-14.0,-0.06,49.0,22.3
+XLRE,Real Estate,2026-12-04,-2.0,-14.0,-0.17,30.0,8.3
+XLU,Utilities,2026-12-04,14.0,-340.0,-1.42,24.0,23.9
+XLB,Materials,2026-12-04,129.0,-265.0,-3.23,22.0,8.2
+XLV,Health Care,2026-12-04,62.0,-1813.0,-3.84,1.0,47.3
+XLE,Energy,2026-12-04,114.0,-1605.0,-4.05,6.0,39.6

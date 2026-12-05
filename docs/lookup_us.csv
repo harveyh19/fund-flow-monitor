@@ -1,7 +1,7 @@
 key,symbol,name,sector,si_pct,days_to_cover,short_shares,xs_pctile,si_pctile_1y,si_rise_vs_6wk,dtc_pctile_1y
 ,,Nano Labs Ltd Class A Ordinary,,,43.72,1082786,,,,
 A,A,Agilent Technologies,Health Care,1.79,2.57,5050890,7.0,58.0,-0.04,83.0
-AA,AA,Alcoa,Materials,5.1,3.04,13462703,51.0,100.0,0.15,96.0
+AA,AA,Alcoa,Materials,5.1,3.04,13462703,52.0,100.0,0.15,96.0
 AAA,AAA,Alternative Access First Prior,,,1.0,2682,,,,21.0
 AAAA,AAAA,Amplius Aggressive Asset Alloc,,,1.0,10273,,,,40.0
 AAAB,AAAB,Corgi FTSE Aaa-A Intermediate,,,1.0,1,,,,
@@ -86,7 +86,7 @@ ABUF,ABUF,Aptus Laddered Buffer ETF,,,2.98,75162,,,,64.0
 ABUS,ABUS,Arbutus Biopharma Corporation,,13.03,6.94,19974449,93.0,88.0,-0.41,29.0
 ABVC,ABVC,"ABVC BioPharma, Inc. Common St",,2.7,25.71,727982,19.0,100.0,0.48,100.0
 ABVX,ABVX,Abivax SA American Depositary,,5.01,5.29,3937235,51.0,58.0,-0.49,83.0
-ABX,ABX,"Abacus Global Management, Inc.",,4.64,7.24,4535003,46.0,0.0,-0.06,14.0
+ABX,ABX,"Abacus Global Management, Inc.",,4.64,7.24,4535003,45.0,0.0,-0.06,14.0
 ABXL,ABXL,"Abacus Global Management, Inc.",,0.0,1.0,4289,0.0,90.0,0.73,48.0
 ACAA,ACAA,Averin Capital Acquisition Cor,,,1.0,3347,,,,43.0
 ACAAW,ACAAW,Averin Capital Acquisition Cor,,,1.0,2897,,,,
@@ -131,14 +131,14 @@ ACJL,ACJL,Buffered Bulldog ETF by C.J. L,,,1.0,8360,,,,
 ACKY,ACKY,VistaShares Target 15 ACKtivis,,,1.0,10,,,,44.0
 ACLC,ACLC,American Century Large Cap Equ,,,1.22,9048,,,,83.0
 ACLO,ACLO,TCW AAA CLO ETF,,,1.7,38080,,,,79.0
-ACLS,ACLS,"Axcelis Technologies, Inc.",Information Technology,4.31,2.59,1331964,41.0,0.0,-0.07,4.0
+ACLS,ACLS,"Axcelis Technologies, Inc.",Information Technology,4.31,2.59,1331964,42.0,0.0,-0.07,4.0
 ACLZ,ACLZ,Corgi ACLS 2x Daily ETF,,,38.69,6306,,,,
-ACM,ACM,AECOM,Industrials,4.13,3.53,5326112,39.0,42.0,-0.1,50.0
+ACM,ACM,AECOM,Industrials,4.13,3.53,5326112,40.0,42.0,-0.1,50.0
 ACMG,ACMG,American Century Mid Cap Growt,,,1.0,1074,,,,
 ACMM,ACMM,Corgi ACMR 2x Daily ETF,,,1.0,3182,,,,
 ACMR,ACMR,"ACM Research, Inc.",Information Technology,,2.1,2941316,,,,21.0
 ACN,ACN,Accenture,Information Technology,,4.18,20249578,,,,79.0
-ACNB,ACNB,ACNB Corporation Common Stock,,5.62,10.91,570987,57.0,100.0,0.02,96.0
+ACNB,ACNB,ACNB Corporation Common Stock,,5.62,10.91,570987,58.0,100.0,0.02,96.0
 ACNT,ACNT,Ascent Industries Co. Common S,,1.56,3.15,140797,4.0,0.0,-0.06,25.0
 ACOG,ACOG,Alpha Cognition Inc. Common St,,1.95,4.07,429717,8.0,100.0,0.33,67.0
 ACOM,ACOM,Harbor Active Commodity ETF,,,1.18,829,,,,
@@ -211,7 +211,7 @@ ADNT,ADNT,Adient,Consumer Discretionary,9.17,4.74,6858530,81.0,75.0,0.03,8.0
 ADP,ADP,Automatic Data Processing,Industrials,2.64,4.64,10428879,18.0,38.0,-0.05,58.0
 ADPT,ADPT,Adaptive Biotechnologies Corpo,,8.05,5.36,13036713,75.0,92.0,0.1,71.0
 ADPV,ADPV,Adaptiv Select ETF,,,1.0,2821,,,,42.0
-ADRX,ADRX,"ADARx Pharmaceuticals, Inc. Co",,2.37,5.22,2630770,14.0,,1.26,
+ADRX,ADRX,"ADARx Pharmaceuticals, Inc. Co",,2.37,5.22,2630770,15.0,,1.26,
 ADSE,ADSE,ADS-TEC ENERGY PLC Ordinary Sh,,0.16,2.36,98235,0.0,79.0,0.43,12.0
 ADSEW,ADSEW,ADS-TEC ENERGY PLC Warrant,,0.01,1.0,4475,0.0,79.0,11.23,44.0
 ADSK,ADSK,Autodesk,Information Technology,4.5,4.35,9356043,43.0,96.0,-0.0,83.0
@@ -245,7 +245,7 @@ AEMG,AEMG,Harbor AlphaEdge Mid Cap Growt,,,35.5,284,,,,
 AEMV,AEMV,Harbor AlphaEdge Mid Cap Value,,,1.0,1,,,,
 AENT,AENT,Alliance Entertainment Holding,,,10.15,278285,,,,54.0
 AENTW,AENTW,Alliance Entertainment Holding,,,1.0,474,,,,48.0
-AEO,AEO,American Eagle Outfitters,Consumer Discretionary,10.77,4.41,18048891,87.0,79.0,0.08,96.0
+AEO,AEO,American Eagle Outfitters,Consumer Discretionary,10.76,4.41,18048891,87.0,79.0,0.08,96.0
 AEON,AEON,"AEON Biopharma, Inc.",,2.01,1.25,1690372,9.0,79.0,-0.22,50.0
 AEP,AEP,American Electric Power,Utilities,4.79,6.33,26071679,48.0,62.0,-0.12,54.0
 AER,AER,Aercap Holdings N.V.,,1.05,1.24,1757011,1.0,42.0,-0.56,29.0
@@ -342,12 +342,12 @@ AGQI,AGQI,First Trust Active Global Qual,,,2.54,5634,,,,50.0
 AGRO,AGRO,ADECOAGRO S.A.,,0.8,1.4,1135144,0.0,25.0,0.01,46.0
 AGRW,AGRW,Allspring LT Large Growth ETF,,,1.0,277,,,,19.0
 AGRZ,AGRZ,Agroz Inc. Class A Ordinary Sh,,0.1,1.57,22133,0.0,8.0,-0.37,92.0
-AGX,AGX,"Argan, Inc.",Industrials,6.03,2.78,845994,61.0,54.0,-0.31,69.0
+AGX,AGX,"Argan, Inc.",Industrials,6.12,2.78,845994,62.0,54.0,-0.31,69.0
 AGYS,AGYS,"Agilysys, Inc.",Information Technology,4.72,5.82,1332910,47.0,29.0,-0.2,58.0
 AGZ,AGZ,iShares Agency Bond ETF,,,1.0,5603,,,,42.0
 AGZD,AGZD,WisdomTree Trust WisdomTree In,,,1.67,437373,,,,100.0
 AHBM,AHBM,Amplify Top 10 Asia Memory ETF,,,1.39,4639,,,,
-AHCO,AHCO,AdaptHealth Corp.,Health Care,7.38,2.93,10075000,71.0,88.0,0.05,4.0
+AHCO,AHCO,AdaptHealth Corp.,Health Care,7.38,2.93,10075000,72.0,88.0,0.05,4.0
 AHD,AHD,GraniteShares ETF Trust Granit,,,1.0,7265,,,,
 AHG,AHG,Akso Health Group ADS,,,9.26,56243,,,,100.0
 AHIC,AHIC,Allspring Funds Trust Allsprin,,,1.0,1,,,,
@@ -446,7 +446,7 @@ AKA,AKA,a.k.a. Brands Holding Corp.,,0.1,1.55,10577,0.0,54.0,-0.1,17.0
 AKAF,AKAF,The Frontier Economic Fund,,,6.68,421,,,,62.0
 AKAL,AKAL,T-REX 2X Long AKAM Daily Targe,,,1.06,32765,,,,
 AKAM,AKAM,Akamai Technologies,Information Technology,15.32,2.45,22092584,95.0,100.0,0.15,8.0
-AKAN,AKAN,Akanda Corp. Common Shares,,8.08,1.0,160256,75.0,83.0,2.57,50.0
+AKAN,AKAN,Akanda Corp. Common Shares,,8.08,1.0,160256,76.0,83.0,2.57,50.0
 AKBA,AKBA,"Akebia Therapeutics, Inc. Comm",,9.22,3.01,25607466,81.0,33.0,0.14,19.0
 AKOA,AKOA,Embotelladora Andina S.A. Seri,,,1.0,1289,,,,25.0
 AKOB,AKOB,Embotelladora Andina S.A. Seri,,,2.16,11253,,,,96.0
@@ -455,12 +455,12 @@ AKRE,AKRE,Akre Focus ETF,,,2.35,767417,,,,96.0
 AKTS,AKTS,"Aktis Oncology, Inc. Common st",,,11.75,4769212,,,,79.0
 AKTX,AKTX,Akari Therapeutics plc ADS,,0.0,1.0,12375,0.0,8.0,-0.15,46.0
 ALA,ALA,Corgi ALAB 2x Daily ETF,,,1.0,6359,,,,
-ALAB,ALAB,"Astera Labs, Inc. Common Stock",,5.1,1.5,8909969,51.0,17.0,-0.03,0.0
+ALAB,ALAB,"Astera Labs, Inc. Common Stock",,5.1,1.5,8909969,52.0,17.0,-0.03,0.0
 ALAI,ALAI,Alger AI Enablers & Adopters E,,,1.0,27015,,,,35.0
 ALAR,ALAR,Alarum Technologies Ltd. Ameri,,0.02,1.0,13340,0.0,0.0,-0.84,21.0
 ALB,ALB,Albemarle Corporation,Materials,10.52,4.86,12410997,86.0,100.0,0.05,71.0
 ALBPRA,ALBPRA,Albemarle Corporation Deposita,,,1.0,197731,,,,50.0
-ALC,ALC,Alcon Inc. Ordinary Shares,,3.68,5.66,17952843,32.0,92.0,0.0,71.0
+ALC,ALC,Alcon Inc. Ordinary Shares,,3.68,5.66,17952843,33.0,92.0,0.0,71.0
 ALCO,ALCO,"Alico, Inc. Common Stock",,2.35,8.74,174083,14.0,71.0,-0.04,75.0
 ALDB,ALDB,Aptus Laddered Deep Buffer ETF,,,1.89,9521,,,,
 ALDX,ALDX,"Aldeyra Therapeutics, Inc. Com",,6.55,5.15,3952558,65.0,33.0,0.14,58.0
@@ -480,18 +480,18 @@ ALIS,ALIS,Calisa Acquisition Corp Ordina,,2.33,34.05,196577,14.0,96.0,1546.85,96
 ALISR,ALISR,Calisa Acquisition Corp Right,,0.27,1.84,22726,0.0,91.0,3.31,91.0
 ALISU,ALISU,Calisa Acquisition Corp Units,,0.0,1.0,390,0.0,53.0,5.0,35.0
 ALIT,ALIT,"Alight, Inc.",,,1.0,921281,,,,4.0
-ALK,ALK,Alaska Air Group,Industrials,11.24,4.05,12673966,89.0,79.0,0.05,88.0
+ALK,ALK,Alaska Air Group,Industrials,11.24,4.05,12673966,88.0,79.0,0.05,88.0
 ALKS,ALKS,Alkermes plc,Health Care,11.14,10.22,18726298,88.0,54.0,0.05,67.0
 ALKT,ALKT,"Alkami Technology, Inc. Common",,5.24,3.49,5607810,53.0,0.0,-0.15,21.0
 ALL,ALL,Allstate,Financials,3.01,4.28,7442605,23.0,79.0,0.06,67.0
-ALLE,ALLE,Allegion,Industrials,2.72,2.38,2297416,20.0,0.0,-0.14,12.0
+ALLE,ALLE,Allegion,Industrials,2.72,2.38,2297416,19.0,0.0,-0.14,12.0
 ALLO,ALLO,"Allogene Therapeutics, Inc. Co",,15.59,3.79,54001844,95.0,71.0,-0.03,21.0
 ALLPRB,ALLPRB,The Allstate Corporation 5.100,,,1.0,12102,,,,35.0
 ALLPRH,ALLPRH,The Allstate Corporation,,,1.0,121842,,,,50.0
 ALLPRI,ALLPRI,The Allstate Corporation,,,1.0,12148,,,,48.0
 ALLPRJ,ALLPRJ,The Allstate Corporation Depos,,,1.0,23479,,,,38.0
 ALLR,ALLR,"Allarity Therapeutics, Inc. Co",,0.8,1.0,128254,0.0,25.0,0.08,10.0
-ALLT,ALLT,Allot Ltd. Ordinary Shares,,4.32,4.59,2100821,41.0,96.0,0.53,81.0
+ALLT,ALLT,Allot Ltd. Ordinary Shares,,4.32,4.59,2100821,42.0,96.0,0.53,81.0
 ALLW,ALLW,SSGA Active Trust State Street,,,1.0,207957,,,,42.0
 ALLY,ALLY,Ally Financial,Financials,4.36,3.52,13074624,42.0,71.0,-0.16,42.0
 ALM,ALM,Almonty Industries Inc. Common,,9.14,4.62,24020445,81.0,88.0,0.14,100.0
@@ -540,7 +540,7 @@ AMAN,AMAN,Amanat Acquisition Corp Class,,,1.0,100311,,,,
 AMAT,AMAT,Applied Materials,Information Technology,2.11,1.83,16762244,10.0,75.0,0.24,31.0
 AMAU,AMAU,Leverage Shares 2X Long AMAT D,,,2.66,689334,,,,100.0
 AMAX,AMAX,Adaptive Hedged Multi-Asset In,,,1.0,2239,,,,29.0
-AMBA,AMBA,"Ambarella, Inc. Ordinary Share",,9.94,4.38,4389123,84.0,79.0,-0.15,96.0
+AMBA,AMBA,"Ambarella, Inc. Ordinary Share",,9.86,4.38,4389123,84.0,79.0,-0.15,96.0
 AMBO,AMBO,Ambow Education Holding Ltd. A,,,1.0,1929,,,,29.0
 AMBP,AMBP,Ardagh Metal Packaging S.A.,,1.44,6.7,8622613,3.0,67.0,-0.05,96.0
 AMBQ,AMBQ,"Ambiq Micro, Inc.",,8.68,3.74,2158542,79.0,88.0,-0.12,62.0
@@ -580,7 +580,7 @@ AMOD,AMOD,"Alpha Modus Holdings, Inc. Cla",,0.73,2.3,464372,0.0,46.0,10.98,75.0
 AMODW,AMODW,"Alpha Modus Holdings, Inc. War",,0.01,1.0,6126,0.0,0.0,-0.62,6.0
 AMP,AMP,Ameriprise Financial,Financials,3.19,5.1,2770379,26.0,29.0,0.06,67.0
 AMPG,AMPG,"Amplitech Group, Inc. Common S",,12.59,5.51,3814042,92.0,67.0,-0.04,96.0
-AMPGZ,AMPGZ,"Amplitech Group, Inc. Series B",,0.04,1.0,13025,0.0,72.0,-0.04,33.0
+AMPGZ,AMPGZ,"Amplitech Group, Inc. Series B",,,1.0,13025,,,,33.0
 AMPH,AMPH,"Amphstar Pharmaceuticals, Inc.",Health Care,9.9,7.77,4220519,84.0,71.0,-0.04,38.0
 AMPL,AMPL,"Amplitude, Inc. Class A Common",,,3.83,8435429,,,,42.0
 AMPU,AMPU,Defiance Daily Target 2X Long,,,1.23,639825,,,,50.0
@@ -625,7 +625,7 @@ ANDE,ANDE,"The Andersons, Inc.",Consumer Staples,4.5,2.59,1514201,43.0,96.0,-0.0
 ANDG,ANDG,Andersen Group Inc.,,,3.24,2341481,,,,14.0
 ANEL,ANEL,Tidal Trust II Defiance Daily,,,1.0,20755,,,,42.0
 ANET,ANET,Arista Networks,Information Technology,1.3,1.47,16479037,3.0,67.0,0.38,21.0
-ANF,ANF,Abercrombie & Fitch,Consumer Discretionary,11.57,5.19,4910247,89.0,83.0,0.11,100.0
+ANF,ANF,Abercrombie & Fitch,Consumer Discretionary,11.77,5.19,4910247,90.0,83.0,0.11,100.0
 ANGH,ANGH,Anghami Inc. Ordinary Shares,,0.04,1.28,3987,0.0,38.0,1.31,67.0
 ANGHW,ANGHW,Anghami Inc. Warrants,,0.2,1.0,18276,0.0,71.0,0.0,17.0
 ANGI,ANGI,Angi Inc. Class A Common Stock,,,3.72,4129567,,,,12.0
@@ -871,7 +871,7 @@ ASTC,ASTC,Astrotech Corporation (DE) Com,,3.26,2.75,65410,27.0,54.0,-0.26,88.0
 ASTE,ASTE,"Astec Industries, Inc.",Industrials,3.61,2.81,832874,32.0,100.0,0.53,46.0
 ASTG,ASTG,Leverage Shares 2X Long ASTS D,,,2.46,334194,,,,
 ASTH,ASTH,"Astrana Health, Inc.",Health Care,5.16,6.06,2881606,52.0,67.0,-0.07,67.0
-ASTI,ASTI,"Ascent Solar Technologies, Inc",,4.86,1.74,476722,48.0,12.0,-0.44,62.0
+ASTI,ASTI,"Ascent Solar Technologies, Inc",,4.86,1.74,476722,49.0,12.0,-0.44,62.0
 ASTL,ASTL,Algoma Steel Group Inc. Common,,4.54,3.4,4764684,44.0,92.0,0.04,71.0
 ASTM,ASTM,Allspring Funds Trust Allsprin,,,3.94,10688,,,,
 ASTN,ASTN,Defiance Daily Target 2X Short,,,1.0,29282,,,,47.0
@@ -913,7 +913,7 @@ ATLQU,ATLQU,JAB Acquisition Corp I Unit,,,5.34,475,,,,
 ATLQW,ATLQW,JAB Acquisition Corp I Warrant,,,13.05,117155,,,,
 ATLX,ATLX,Atlas Lithium Corporation Comm,,6.13,7.9,1895943,62.0,71.0,0.07,88.0
 ATMP,ATMP,iPath Select MLP ETN,,0.01,5.88,136352,0.0,71.0,0.03,58.0
-ATMU,ATMU,Atmus Filtration Technologies Inc.,Industrials,4.63,4.69,3758879,46.0,92.0,0.11,71.0
+ATMU,ATMU,Atmus Filtration Technologies Inc.,Industrials,4.63,4.69,3758879,45.0,92.0,0.11,71.0
 ATNI,ATNI,"ATN International, Inc. Common",,2.58,2.99,397810,17.0,100.0,0.14,75.0
 ATNM,ATNM,"Actinium Pharmaceuticals, Inc",,2.15,3.6,675460,11.0,12.0,-0.04,21.0
 ATO,ATO,Atmos Energy,Utilities,2.33,3.82,3965726,14.0,42.0,-0.12,54.0
@@ -992,7 +992,7 @@ AVIV,AVIV,Avantis International Large Ca,,,2.94,320963,,,,71.0
 AVK,AVK,Advent Convertible and Income,,,1.0,42654,,,,46.0
 AVL,AVL,Direxion Shares ETF Trust Dire,,,1.15,1118148,,,,75.0
 AVLC,AVLC,Avantis U.S. Large Cap Equity,,,1.0,88352,,,,31.0
-AVLN,AVLN,Avalyn Pharma Inc. Common Stoc,,5.0,4.29,2216733,50.0,75.0,-0.12,25.0
+AVLN,AVLN,Avalyn Pharma Inc. Common Stoc,,5.0,4.29,2216733,51.0,75.0,-0.12,25.0
 AVLV,AVLV,Avantis U.S. Large Cap Value E,,,1.0,397531,,,,50.0
 AVMA,AVMA,Avantis Moderate Allocation ET,,,1.0,14417,,,,38.0
 AVMC,AVMC,Avantis U.S. Mid Cap Equity ET,,,1.0,10515,,,,17.0
@@ -1005,7 +1005,7 @@ AVNV,AVNV,Avantis All International Mark,,,1.48,17250,,,,71.0
 AVNW,AVNW,"Aviat Networks, Inc. Common St",,8.91,4.92,1150693,80.0,96.0,0.03,25.0
 AVO,AVO,"Mission Produce, Inc. Common S",,6.74,12.56,5909201,67.0,88.0,0.24,100.0
 AVOS,AVOS,EA Series Trust Avos Global Eq,,,1.0,2196,,,,31.0
-AVPT,AVPT,"AvePoint, Inc. Class A Common",,5.22,3.97,10959167,52.0,54.0,-0.11,15.0
+AVPT,AVPT,"AvePoint, Inc. Class A Common",,5.22,3.97,10959167,53.0,54.0,-0.11,15.0
 AVR,AVR,Anteris Technologies Global Co,,8.77,6.22,8545639,79.0,96.0,0.28,54.0
 AVRE,AVRE,Avantis Real Estate ETF,,,1.0,23871,,,,23.0
 AVRY,AVRY,Avory Foundational ETF,,,1.0,2175,,,,29.0
@@ -1109,7 +1109,7 @@ BALI,BALI,iShares U.S. Large Cap Premium,,,1.0,47725,,,,50.0
 BALL,BALL,Ball Corporation,Materials,3.45,3.43,8976892,30.0,100.0,0.13,71.0
 BALQ,BALQ,BlackRock ETF Trust iShares Na,,,1.0,2689,,,,36.0
 BALT,BALT,Innovator Defined Wealth Shiel,,,1.0,251667,,,,50.0
-BALY,BALY,Bally's Corporation,,2.37,20.37,1197249,14.0,88.0,0.01,88.0
+BALY,BALY,Bally's Corporation,,2.37,20.37,1197249,15.0,88.0,0.01,88.0
 BAM,BAM,Brookfield Asset Management Lt,,,6.38,23605318,,,,58.0
 BAMA,BAMA,Brookstone Active ETF,,,1.0,247,,,,50.0
 BAMB,BAMB,Brookstone Intermediate Bond E,,,1.0,4,,,,48.0
@@ -1185,7 +1185,7 @@ BBP,BBP,Virtus Biotech ETF,,,1.0,6228,,,,12.0
 BBRE,BBRE,JPMorgan BetaBuilders MSCI U.S,,,1.0,38074,,,,23.0
 BBSB,BBSB,JPMorgan BetaBuilders U.S. Tre,,,1.0,1707,,,,10.0
 BBSC,BBSC,JPMorgan BetaBuilders U.S. Sma,,,1.0,255,,,,44.0
-BBSI,BBSI,"Barrett Business Services, Inc",,5.42,7.22,1299316,55.0,100.0,0.2,92.0
+BBSI,BBSI,"Barrett Business Services, Inc",,5.42,7.22,1299316,56.0,100.0,0.2,92.0
 BBT,BBT,Beacon Financial Corp.,Financials,5.08,4.91,4234045,51.0,83.0,-0.14,58.0
 BBTX,BBTX,"Bambusa Therapeutics, Inc. Com",,,2.26,594098,,,,
 BBUC,BBUC,Brookfield Business Corporatio,,3.51,5.87,3074951,30.0,96.0,0.14,29.0
@@ -1194,7 +1194,7 @@ BBUS,BBUS,JPMorgan BetaBuilders U.S. Equ,,,1.0,153960,,,,42.0
 BBVA,BBVA,Banco Bilbao Vizcaya Argentari,,0.01,1.0,805195,0.0,4.0,-0.61,31.0
 BBW,BBW,"Build-A-Bear Workshop, Inc.",,21.55,6.55,2654821,99.0,46.0,-0.08,33.0
 BBWI,BBWI,"Bath & Body Works, Inc.",Consumer Discretionary,7.77,2.84,15676761,74.0,71.0,-0.24,75.0
-BBY,BBY,Best Buy,Consumer Discretionary,8.22,6.23,17246746,76.0,42.0,0.16,100.0
+BBY,BBY,Best Buy,Consumer Discretionary,8.26,6.23,17246746,77.0,42.0,0.16,100.0
 BBYY,BBYY,GraniteShares ETF Trust Granit,,,1.37,5231,,,,50.0
 BC,BC,Brunswick,Consumer Discretionary,7.52,5.88,4830391,72.0,67.0,-0.11,46.0
 BCAL,BCAL,California BanCorp Common Stoc,,2.54,4.36,807374,17.0,54.0,-0.19,62.0
@@ -1320,7 +1320,7 @@ BFA,BFA,Brown-Forman Corporation Class,,,5.04,634306,,,,73.0
 BFAM,BFAM,Bright Horizons Family Solutions Inc.,Consumer Discretionary,5.92,2.25,2835474,60.0,79.0,0.14,46.0
 BFAP,BFAP,FT Vest Bitcoin Strategy Floor,,,2.86,146,,,,17.0
 BFB,BFB,Brown–Forman,Consumer Staples,,11.14,29920963,,,,62.0
-BFC,BFC,Bank First Corporation Common,,5.62,7.77,620345,57.0,71.0,-0.07,79.0
+BFC,BFC,Bank First Corporation Common,,5.62,7.77,620345,58.0,71.0,-0.07,79.0
 BFEB,BFEB,Innovator U.S. Equity Buffer E,,,1.16,6132,,,,46.0
 BFEW,BFEW,FT Vest Laddered U.S. Equity E,,,28.92,1764,,,,86.0
 BFH,BFH,"Bread Financial Holdings, Inc.",Financials,10.17,5.82,3861627,85.0,67.0,0.19,62.0
@@ -1443,7 +1443,7 @@ BIRD,BIRD,"Smartbird, Inc. Class A Common",,,2.59,1510687,,,,29.0
 BIRK,BIRK,Birkenstock Holding plc,,,3.92,6671014,,,,50.0
 BIS,BIS,ProShares Trust ProShares Ultr,,,1.0,7850,,,,35.0
 BIT,BIT,BLACKROCK MULTI-SECTOR INCOME,,,1.0,122891,,,,50.0
-BITA,BITA,The iShares Bitcoin Premium In,,5.28,2.53,87697,53.0,,2.7,
+BITA,BITA,The iShares Bitcoin Premium In,,5.28,2.53,87697,54.0,,2.7,
 BITB,BITB,Bitwise Bitcoin ETF,,0.95,1.0,650760,1.0,92.0,0.22,50.0
 BITC,BITC,Bitwise Trendwise Bitcoin and,,,7.06,22537,,,,100.0
 BITI,BITI,ProShares Short Bitcoin ETF,,,1.0,380194,,,,50.0
@@ -1478,10 +1478,10 @@ BKEM,BKEM,BNY Mellon Emerging Markets Eq,,,3.07,124900,,,,33.0
 BKF,BKF,iShares MSCI BIC ETF,,,1.0,827,,,,38.0
 BKFI,BKFI,BNY Mellon Active Core Bond ET,,,1.0,6914,,,,
 BKGI,BKGI,BNY Mellon Global Infrastructu,,,1.0,38734,,,,50.0
-BKH,BKH,Black Hills Corporation,,15.87,7.8,12141517,96.0,96.0,0.09,50.0
+BKH,BKH,Black Hills Corporation,,,7.8,12141517,,,,50.0
 BKHA,BKHA,Black Hawk Acquisition Corpora,,3.35,1.0,138955,29.0,100.0,276.36,42.0
-BKHAR,BKHAR,Black Hawk Acquisition Corpora,,0.09,1.33,3769,0.0,88.0,5.01,71.0
-BKHAU,BKHAU,Black Hawk Acquisition Corpora,,0.01,1.0,530,0.0,46.0,65.25,27.0
+BKHAR,BKHAR,Black Hawk Acquisition Corpora,,,1.33,3769,,,,71.0
+BKHAU,BKHAU,Black Hawk Acquisition Corpora,,,1.0,530,,,,27.0
 BKHY,BKHY,BNY Mellon High Yield ETF,,,1.0,12849,,,,42.0
 BKIE,BKIE,BNY Mellon International Equit,,,3.61,387709,,,,96.0
 BKKT,BKKT,"Bakkt, Inc.",,19.18,6.62,8656627,98.0,100.0,0.29,96.0
@@ -1502,7 +1502,7 @@ BKUI,BKUI,BNY Mellon Ultra Short Income,,,1.0,17096,,,,48.0
 BKV,BKV,BKV Corporation,,9.46,5.77,10216297,82.0,96.0,-0.04,58.0
 BKYI,BKYI,"BIO-key International, Inc. Co",,10.02,1.24,203887,84.0,67.0,-0.8,96.0
 BL,BL,"BlackLine Systems, Inc.",Information Technology,6.32,2.69,3606842,64.0,0.0,-0.35,0.0
-BLBD,BLBD,Blue Bird Corporation Common S,,13.47,8.98,4267181,94.0,58.0,-0.05,42.0
+BLBD,BLBD,Blue Bird Corporation Common S,,13.62,8.98,4267181,94.0,58.0,-0.05,42.0
 BLCK,BLCK,Corgi Crypto Infrastructure ET,,,3.17,1561,,,,75.0
 BLCO,BLCO,Bausch + Lomb Corporation,,0.71,2.89,2549282,0.0,8.0,-0.14,4.0
 BLCR,BLCR,BlackRock ETF Trust iShares La,,,1.0,452057,,,,44.0
@@ -1541,7 +1541,7 @@ BLUX,BLUX,Bluemonte Dynamic Total Market,,,1.0,4617,,,,29.0
 BLV,BLV,Vanguard Long-Term Bond ETF,,,1.0,224502,,,,50.0
 BLW,BLW,Blackrock Limited Duration Inc,,,1.0,126575,,,,25.0
 BLX,BLX,"Bladex, Inc.",,,2.37,476838,,,,40.0
-BLZE,BLZE,"Backblaze, Inc. Class A Common",,9.74,1.65,6158186,83.0,92.0,-0.11,62.0
+BLZE,BLZE,"Backblaze, Inc. Class A Common",,9.74,1.65,6158186,84.0,92.0,-0.11,62.0
 BLZR,BLZR,Trailblazer Acquisition Corp.,,,1.0,71,,,,50.0
 BLZRW,BLZRW,Trailblazer Acquisition Corp.,,,1.09,7306,,,,43.0
 BMA,BMA,Banco Macro S.A.,,,1.61,436873,,,,46.0
@@ -1575,7 +1575,7 @@ BMRC,BMRC,Bank of Marin Bancorp Common S,,6.59,12.42,1069265,66.0,92.0,0.01,100.
 BMRN,BMRN,BioMarin Pharmaceutical,Health Care,7.22,5.79,13991258,71.0,92.0,0.21,75.0
 BMSI,BMSI,BNY Mellon Muti-Sector Income,,,1.0,37,,,,
 BMVP,BMVP,Invesco Bloomberg MVP Multi-fa,,,1.0,130,,,,50.0
-BMY,BMY,Bristol Myers Squibb,Health Care,2.31,4.99,47117512,13.0,92.0,0.03,92.0
+BMY,BMY,Bristol Myers Squibb,Health Care,2.31,4.99,47117512,14.0,92.0,0.03,92.0
 BN,BN,Brookfield Corporation,,,3.63,17144343,,,,33.0
 BNAI,BNAI,Brand Engagement Network Inc.,,11.69,7.74,895032,90.0,88.0,0.04,100.0
 BNAIW,BNAIW,Brand Engagement Network Inc.,,0.17,1.0,12633,0.0,58.0,0.18,31.0
@@ -1591,9 +1591,9 @@ BNDS,BNDS,Infrastructure Capital Bond In,,,1.0,1209,,,,42.0
 BNDW,BNDW,Vanguard Scottsdale Funds Vang,,,1.0,22553,,,,50.0
 BNDX,BNDX,Vanguard Charlotte Funds Vangu,,,1.0,872629,,,,46.0
 BNDY,BNDY,Horizon Core Bond ETF,,,1.0,414,,,,46.0
-BNED,BNED,"Barnes & Noble Education, Inc",,3.88,9.44,1346497,35.0,4.0,-0.29,71.0
+BNED,BNED,"Barnes & Noble Education, Inc",,3.88,9.44,1346497,36.0,4.0,-0.29,71.0
 BNGE,BNGE,First Trust S-Network Streamin,,,1.0,210,,,,42.0
-BNGO,BNGO,"Bionano Genomics, Inc. Common",,9.76,3.97,1365452,83.0,92.0,-0.33,21.0
+BNGO,BNGO,"Bionano Genomics, Inc. Common",,9.76,3.97,1365452,84.0,92.0,-0.33,21.0
 BNH,BNH,Brookfield Finance Inc. 4.625%,,,1.0,5320,,,,50.0
 BNJ,BNJ,Brookfield Finance I (UK) plc,,,1.0,5335,,,,48.0
 BNKD,BNKD,MicroSectors U.S. Big Banks -3,,,1.0,270,,,,17.0
@@ -1639,7 +1639,7 @@ BOTT,BOTT,Themes ETF Trust Themes Humano,,,1.61,24430,,,,46.0
 BOTZ,BOTZ,Global X Funds Global X Roboti,,,1.81,1534835,,,,46.0
 BOUT,BOUT,CapForce IBD Breakout Opportun,,,1.0,110,,,,48.0
 BOW,BOW,Bowhead Specialty Holdings Inc,,2.86,3.8,940848,21.0,62.0,0.49,42.0
-BOX,BOX,"Box, Inc.",Information Technology,13.04,7.83,17884907,93.0,96.0,0.04,92.0
+BOX,BOX,"Box, Inc.",Information Technology,12.94,7.83,17884907,93.0,96.0,0.04,92.0
 BOXL,BOXL,Boxlight Corporation Class A C,,2.24,1.0,18954,12.0,4.0,-0.45,38.0
 BOXX,BOXX,Alpha Architect 1-3 Month Box,,,1.0,1556401,,,,50.0
 BP,BP,BP p.l.c.,,,1.04,7952567,,,,62.0
@@ -1787,7 +1787,7 @@ BSY,BSY,Bentley Systems,Information Technology,,4.13,15974733,,,,8.0
 BTA,BTA,Beacon Tactical Alternatives R,,,1.0,6,,,,48.0
 BTAL,BTAL,AGF U.S. Market Neutral Anti-B,,,1.0,1303760,,,,23.0
 BTBD,BTBD,"BT Brands, Inc. Common Stock",,0.07,1.0,4214,0.0,4.0,-0.9,31.0
-BTBDW,BTBDW,"BT Brands, Inc. Warrant",,0.01,1.0,622,0.0,33.0,2.29,40.0
+BTBDW,BTBDW,"BT Brands, Inc. Warrant",,,1.0,622,,,,40.0
 BTBT,BTBT,"Bit Digital, Inc. Ordinary Sha",,14.21,2.0,51292235,94.0,4.0,-0.07,33.0
 BTC,BTC,Grayscale Bitcoin Mini Trust E,,0.25,1.0,359725,0.0,17.0,-0.44,48.0
 BTCC,BTCC,Grayscale Bitcoin High Income,,,1.4,19235,,,,71.0
@@ -1798,7 +1798,7 @@ BTCO,BTCO,Invesco Galaxy Bitcoin ETF,,6.29,10.45,322695,63.0,83.0,-0.06,92.0
 BTCS,BTCS,BTCS Inc. Common Stock,,6.54,4.88,3461543,65.0,88.0,1.16,88.0
 BTCT,BTCT,BTC Digital Ltd. Ordinary Shar,,2.14,1.0,204044,11.0,17.0,0.02,12.0
 BTCU,BTCU,DIREXION DAILY BITCOIN BULL 2X,,,3.08,90107,,,,
-BTCW,BTCW,WisdomTree Bitcoin Fund,,3.22,4.57,62544,26.0,75.0,-0.35,92.0
+BTCW,BTCW,WisdomTree Bitcoin Fund,,3.22,4.57,62544,27.0,75.0,-0.35,92.0
 BTCZ,BTCZ,T-Rex 2X Inverse Bitcoin Daily,,,1.0,1124657,,,,50.0
 BTDL,BTDL,GraniteShares ETF Trust Granit,,,1.0,3210,,,,
 BTDR,BTDR,Bitdeer Technologies Group Cla,,23.92,4.85,56354469,99.0,75.0,-0.08,42.0
@@ -1888,7 +1888,7 @@ BWPRA,BWPRA,"Babcock & Wilcox Enterprises,",,,1.0,19999,,,,31.0
 BWQG,BWQG,BWM Quality Growth ETF,,,18.0,5329,,,,
 BWTG,BWTG,Brendan Wood TopGun Index ETF,,,1.4,1395,,,,79.0
 BWX,BWX,State Street SPDR Bloomberg In,,,1.2,654395,,,,21.0
-BWXT,BWXT,BWX Technologies,Industrials,3.93,2.35,3600525,36.0,96.0,0.1,23.0
+BWXT,BWXT,BWX Technologies,Industrials,3.93,2.35,3600525,37.0,96.0,0.1,23.0
 BWZ,BWZ,State Street SPDR Bloomberg Sh,,,1.41,73299,,,,71.0
 BX,BX,Blackstone Inc.,Financials,2.79,4.24,20932846,20.0,71.0,-0.07,75.0
 BXBL,BXBL,"BOXABL, Inc. Common stock",,4.21,2.69,433529,40.0,,0.09,
@@ -1923,7 +1923,7 @@ CABO,CABO,"Cable One, Inc.",,34.26,4.22,1946336,100.0,100.0,0.32,46.0
 CABR,CABR,"Caring Brands, Inc. Common Sto",,0.35,1.0,40689,0.0,58.0,5.33,46.0
 CABZ,CABZ,"Roundhill Robotaxi, Autonomous",,,1.0,858,,,,20.0
 CAC,CAC,Camden National Corporation Co,,3.97,8.56,670192,37.0,71.0,-0.09,92.0
-CACC,CACC,Credit Acceptance,Financials,8.62,6.13,873512,78.0,0.0,-0.09,21.0
+CACC,CACC,Credit Acceptance,Financials,8.62,6.13,873512,79.0,0.0,-0.09,21.0
 CACI,CACI,CACI International,Industrials,4.71,4.36,1045181,47.0,58.0,0.01,67.0
 CADL,CADL,"Candel Therapeutics, Inc. Comm",,17.98,7.52,14108402,97.0,71.0,0.09,21.0
 CAE,CAE,CAE Inc. Common Shares,,,8.5,5602360,,,,83.0
@@ -1947,7 +1947,7 @@ CALF,CALF,Pacer US Small Cap Cash Cows E,,,1.0,299799,,,,50.0
 CALI,CALI,BlackRock ETF Trust II iShares,,,1.63,328199,,,,96.0
 CALM,CALM,"Cal-Maine Foods, Inc.",Consumer Staples,13.04,6.72,6089453,93.0,96.0,0.11,67.0
 CALX,CALX,Calix,Information Technology,8.15,4.01,5039134,76.0,42.0,-0.05,38.0
-CALY,CALY,Callaway Golf Company,Consumer Discretionary,3.29,2.6,5757602,27.0,29.0,-0.06,58.0
+CALY,CALY,Callaway Golf Company,Consumer Discretionary,3.29,2.6,5757602,28.0,29.0,-0.06,58.0
 CAM,CAM,AB California Intermediate Mun,,,1.0,23017,,,,50.0
 CAMC,CAMC,Corgi CAMT 2x Daily ETF,,,1.0,220,,,,
 CAML,CAML,Congress Large Cap Growth ETF,,,1.0,15192,,,,42.0
@@ -2025,7 +2025,7 @@ CBOX,CBOX,Calamos Tax-Aware Collateral E,,,1.0,13568,,,,50.0
 CBOY,CBOY,Calamos Bitcoin Structured Alt,,,1.0,2,,,,0.0
 CBRE,CBRE,CBRE Group,Real Estate,1.55,2.08,4478746,4.0,75.0,0.01,46.0
 CBRG,CBRG,Leverage Shares 2X Long CBRS D,,,1.92,22638391,,,,88.0
-CBRL,CBRL,Cracker Barrel,Consumer Discretionary,24.24,8.93,5418246,99.0,50.0,0.02,100.0
+CBRL,CBRL,Cracker Barrel,Consumer Discretionary,24.16,8.93,5418246,99.0,50.0,0.02,100.0
 CBRS,CBRS,Cerebras Systems Inc. Class A,,,1.79,24584168,,,,42.0
 CBRX,CBRX,Tradr 2X Long CBRS Daily ETF,,,1.0,411061,,,,
 CBRZ,CBRZ,Tradr 2X Short CBRS Daily ETF,,,1.0,97115,,,,
@@ -2070,7 +2070,7 @@ CCII,CCII,Cohen Circle Acquisition Corp.,,,1.0,1656,,,,48.0
 CCIIU,CCIIU,Cohen Circle Acquisition Corp.,,,2.22,746,,,,71.0
 CCIIW,CCIIW,Cohen Circle Acquisition Corp.,,,1.59,5738,,,,58.0
 CCJ,CCJ,Cameco Corporation,,2.21,2.07,9638394,12.0,96.0,0.22,52.0
-CCK,CCK,Crown Holdings,Materials,1.98,2.89,2140176,8.0,0.0,-0.16,21.0
+CCK,CCK,Crown Holdings,Materials,1.98,2.89,2140176,9.0,0.0,-0.16,21.0
 CCL,CCL,Carnival Corporation,Consumer Discretionary,2.72,2.01,36585813,19.0,8.0,-0.11,62.0
 CCLD,CCLD,"CareCloud, Inc. Common Stock",,1.59,1.0,676553,5.0,92.0,0.04,15.0
 CCM,CCM,Concord Medical Services Holdi,,0.0,1.0,1944,0.0,21.0,-0.82,40.0
@@ -2085,7 +2085,7 @@ CCPX,CCPX,Corgi China 2x Daily ETF,,,1.0,3,,,,
 CCRP,CCRP,Columbia Corporate Bond ETF,,,1.0,4,,,,23.0
 CCS,CCS,"Century Communities, Inc.",Consumer Discretionary,7.19,5.72,2033585,70.0,79.0,0.08,29.0
 CCSB,CCSB,Tidal Trust II Carbon Collecti,,,1.0,918,,,,17.0
-CCSI,CCSI,"Consensus Cloud Solutions, Inc",,5.1,4.91,908044,51.0,58.0,-0.14,42.0
+CCSI,CCSI,"Consensus Cloud Solutions, Inc",,5.1,4.91,908044,52.0,58.0,-0.14,42.0
 CCSO,CCSO,Tidal ETF Trust II Carbon Coll,,,1.0,1290,,,,10.0
 CCTG,CCTG,CCSC Technology International,,,1.0,184924,,,,40.0
 CCU,CCU,Compania Cervecerias Unidas S.,,0.59,17.41,2186723,0.0,75.0,0.11,79.0
@@ -2113,7 +2113,7 @@ CDRPRB,CDRPRB,"CEDAR REALTY TRUST, INC. 7.25%",,,1.0,1865,,,,23.0
 CDRPRC,CDRPRC,"Cedar Realty Trust, Inc. 6.50%",,,1.0,3021,,,,33.0
 CDT,CDT,CDT Equity Inc. Common Stock,,5.92,1.0,112528,60.0,67.0,1.95,44.0
 CDTG,CDTG,CDT Environmental Technology I,,1.16,1.83,157110,2.0,83.0,0.05,92.0
-CDTTW,CDTTW,CDT Equity Inc. Warrant,,5.29,21.31,100445,53.0,50.0,-0.0,100.0
+CDTTW,CDTTW,CDT Equity Inc. Warrant,,5.29,21.31,100445,54.0,50.0,-0.0,100.0
 CDW,CDW,CDW Corporation,Information Technology,5.98,4.04,7461474,60.0,50.0,-0.2,50.0
 CDX,CDX,Simplify High Yield ETF,,,1.0,7465,,,,44.0
 CDXS,CDXS,"Codexis, Inc. Common Stock",,5.05,5.43,5535114,51.0,58.0,0.14,67.0
@@ -2150,7 +2150,7 @@ CERS,CERS,Cerus Corporation Common Stock,,7.28,5.15,14704414,71.0,67.0,-0.16,42.
 CERT,CERT,"Certara, Inc.",Health Care,15.11,7.25,23046959,95.0,42.0,-0.17,35.0
 CERY,CERY,State Street SPDR Bloomberg En,,,1.0,135852,,,,40.0
 CET,CET,Central Securities Corp.,,,1.0,3110,,,,50.0
-CETX,CETX,Cemtrex Inc. Common Stock,,9.75,1.0,167890,83.0,17.0,-0.25,23.0
+CETX,CETX,Cemtrex Inc. Common Stock,,9.75,1.0,167890,84.0,17.0,-0.25,23.0
 CETY,CETY,"Clean Energy Technologies, Inc",,0.32,1.68,38737,0.0,58.0,1.4,92.0
 CEV,CEV,Eaton Vance California Municip,,,3.91,63312,,,,96.0
 CEVA,CEVA,"CEVA, Inc. Common Stock",,8.97,4.22,2559262,80.0,75.0,-0.18,54.0
@@ -2255,7 +2255,7 @@ CHPG,CHPG,ChampionsGate Acquisition Corp,,,1.0,6371,,,,10.0
 CHPGR,CHPGR,ChampionsGate Acquisition Corp,,,24.63,5615,,,,92.0
 CHPGU,CHPGU,ChampionsGate Acquisition Corp,,,1.0,2,,,,12.0
 CHPS,CHPS,DBX ETF Trust Xtrackers Semico,,,1.44,80700,,,,92.0
-CHPT,CHPT,"ChargePoint Holdings, Inc.",,21.91,6.17,5882723,99.0,92.0,0.16,33.0
+CHPT,CHPT,"ChargePoint Holdings, Inc.",,19.78,6.17,5882723,98.0,92.0,0.16,33.0
 CHPX,CHPX,Global X Funds Global X AI Sem,,,1.0,18188,,,,50.0
 CHPY,CHPY,YieldMax Semiconductor Portfol,,,2.48,2276756,,,,88.0
 CHR,CHR,"Cheer Holding, Inc. Class A Or",,,4.5,67276,,,,100.0
@@ -2363,7 +2363,7 @@ CLOX,CLOX,Eldridge AAA CLO ETF,,,2.0,414578,,,,96.0
 CLOZ,CLOZ,Eldridge BBB-B CLO ETF,,,1.0,326320,,,,12.0
 CLPR,CLPR,Clipper Realty Inc. Common Sto,,0.5,2.38,80202,0.0,4.0,-0.41,33.0
 CLPS,CLPS,CLPS Incorporation Common Stoc,,0.04,1.0,10636,0.0,29.0,-0.42,21.0
-CLPT,CLPT,"ClearPoint Neuro, Inc. Common",,11.61,5.44,3721925,90.0,38.0,-0.22,33.0
+CLPT,CLPT,"ClearPoint Neuro, Inc. Common",,11.61,5.44,3721925,89.0,38.0,-0.22,33.0
 CLRB,CLRB,"Cellectar Biosciences, Inc. Co",,2.44,3.13,244834,15.0,88.0,0.47,75.0
 CLRO,CLRO,"ClearOne, Inc. Common Stock",,11.88,1.0,317810,91.0,92.0,-0.18,35.0
 CLS,CLS,"Celestica, Inc.",,4.05,1.28,5104751,39.0,100.0,0.15,35.0
@@ -2510,7 +2510,7 @@ CONI,CONI,GraniteShares ETF Trust Granit,,,1.0,7777,,,,50.0
 CONL,CONL,GraniteShares ETF Trust Granit,,,1.04,18140243,,,,50.0
 CONX,CONX,Direxion Shares ETF Trust Dire,,,1.0,109455,,,,42.0
 CONY,CONY,YieldMax COIN Option Income St,,,1.0,388720,,,,12.0
-COO,COO,Cooper Companies (The),Health Care,5.29,4.72,10055466,53.0,96.0,0.21,96.0
+COO,COO,Cooper Companies (The),Health Care,5.29,4.72,10055466,54.0,96.0,0.21,96.0
 COOK,COOK,"Traeger, Inc.",,2.28,1.0,63940,13.0,42.0,0.09,12.0
 COOL,COOL,Tidal Trust IV VegaShares AI T,,,1.58,2491,,,,67.0
 COOT,COOT,Australian Oilseeds Holdings L,,0.48,6.39,234450,0.0,71.0,-0.55,92.0
@@ -2527,7 +2527,7 @@ COPRWS,COPRWS,Idaho Copper Corporation Commo,,,1.0,203,,,,
 COPX,COPX,Global X Copper Miners ETF (NE,,,1.89,5822661,,,,92.0
 COPY,COPY,"Tweedy, Browne Insider + Value",,,1.0,39274,,,,35.0
 COPZ,COPZ,Defiance Daily Target 2X Long,,,1.0,8665,,,,35.0
-COR,COR,Cencora,Health Care,1.9,2.2,3625255,7.0,4.0,-0.08,4.0
+COR,COR,Cencora,Health Care,1.9,2.2,3625255,8.0,4.0,-0.08,4.0
 CORB,CORB,AB Core Bond ETF,,,1.0,6860,,,,42.0
 CORD,CORD,T-REX 2X Inverse CRWV Daily Ta,,,1.0,1959444,,,,50.0
 CORN,CORN,Teucrium Corn Fund,,,4.61,703976,,,,92.0
@@ -2539,10 +2539,10 @@ CORZW,CORZW,"Core Scientific, Inc. Tranche",,0.31,4.02,997419,0.0,79.0,0.0,38.0
 CORZZ,CORZZ,"Core Scientific, Inc. Tranche",,0.26,30.66,825223,0.0,0.0,-0.0,17.0
 COSM,COSM,Cosmos Health Inc. Common Stoc,,2.13,1.0,115822,11.0,17.0,-0.95,42.0
 COSO,COSO,"CoastalSouth Bancshares, Inc.",,1.8,3.95,209954,7.0,88.0,0.32,92.0
-COST,COST,Costco,Consumer Staples,2.12,3.79,9382635,10.0,100.0,0.28,79.0
+COST,COST,Costco,Consumer Staples,2.12,3.79,9382635,11.0,100.0,0.28,79.0
 COSW,COSW,Roundhill COST WeeklyPay ETF,,,1.0,1564,,,,46.0
 COTG,COTG,Themes ETF Trust Leverage Shar,,,1.0,9350,,,,46.0
-COTY,COTY,Coty,Consumer Staples,3.93,3.99,34667257,36.0,33.0,-0.15,21.0
+COTY,COTY,Coty,Consumer Staples,3.93,3.99,34667257,37.0,33.0,-0.15,21.0
 COUR,COUR,"Coursera, Inc.",,8.28,2.11,20975068,77.0,33.0,-0.17,0.0
 COWG,COWG,Pacer Funds Trust Pacer US Lar,,,1.0,291741,,,,48.0
 COWS,COWS,Amplify ETF Trust Amplify Cash,,,1.25,21753,,,,50.0
@@ -2635,7 +2635,7 @@ CRDB,CRDB,Crawford & Company Class B,,,2.97,28300,,,,88.0
 CRDD,CRDD,Cardano ETF,,,1.0,177,,,,43.0
 CRDF,CRDF,"Cardiff Oncology, Inc. Common",,15.69,35.37,12206821,96.0,25.0,0.01,100.0
 CRDL,CRDL,Cardiol Therapeutics Inc. Clas,,2.19,4.06,2193860,11.0,54.0,-0.29,46.0
-CRDO,CRDO,Credo Technology Group Holding,,4.68,1.03,8804196,46.0,62.0,-0.22,31.0
+CRDO,CRDO,Credo Technology Group Holding,,4.66,1.03,8804196,46.0,62.0,-0.22,31.0
 CRDT,CRDT,Simplify Opportunistic Income,,,1.0,7,,,,44.0
 CRDU,CRDU,Tradr 2X Long CRDO Daily ETF,,,1.0,3552470,,,,50.0
 CRDX,CRDX,2x Cardano ETF,,,1.22,12880,,,,85.0
@@ -2652,7 +2652,7 @@ CRIB,CRIB,Russell Investments Global Rea,,,1.2,14342,,,,
 CRIS,CRIS,"Curis, Inc. Common Stock",,8.31,1.0,790310,77.0,92.0,3.4,25.0
 CRK,CRK,"Comstock Resources, Inc.",Energy,9.97,10.17,29265322,84.0,100.0,0.16,75.0
 CRL,CRL,Charles River Laboratories,Health Care,6.07,2.42,2910768,62.0,46.0,0.01,21.0
-CRM,CRM,Salesforce,Information Technology,2.69,3.45,22161030,19.0,33.0,-0.33,62.0
+CRM,CRM,Salesforce,Information Technology,2.78,3.45,22161030,20.0,33.0,-0.33,62.0
 CRMD,CRMD,CorMedix Inc. Common Stock,,20.99,7.31,16692998,98.0,71.0,0.08,21.0
 CRMG,CRMG,Themes ETF Trust Leverage Shar,,,1.1,943738,,,,79.0
 CRML,CRML,Critical Metals Corp. Ordinary,,20.62,4.95,30316959,98.0,92.0,0.08,96.0
@@ -2660,7 +2660,7 @@ CRMLW,CRMLW,Critical Metals Corp. Warrants,,0.02,1.35,24590,0.0,96.0,1.19,100.0
 CRMN,CRMN,Skyline Builders Group Holding,,,1.0,298430,,,,
 CRMT,CRMT,America's Car-Mart Inc Common,,26.85,7.37,2238812,99.0,96.0,0.29,50.0
 CRMX,CRMX,Tradr 2X Long CRML Daily ETF,,,2.48,136227,,,,100.0
-CRNC,CRNC,Cerence Inc. Common Stock,,11.06,9.75,5001254,88.0,0.0,-0.2,79.0
+CRNC,CRNC,Cerence Inc. Common Stock,,10.76,9.75,5001254,87.0,0.0,-0.2,79.0
 CRNT,CRNT,Ceragon Networks Ltd. Ordinary,,0.82,1.0,726186,0.0,75.0,0.33,25.0
 CROB,CROB,ETF Series Solutions Defiance,,,6.17,8080,,,,
 CRON,CRON,Cronos Group Inc. Common Share,,1.1,2.76,4049147,2.0,71.0,0.2,33.0
@@ -2680,7 +2680,7 @@ CRVL,CRVL,CorVel Corporation,Health Care,1.99,4.84,999399,9.0,50.0,-0.16,54.0
 CRVO,CRVO,CervoMed Inc. Common Stock,,9.02,1.0,1364386,80.0,100.0,0.02,4.0
 CRVS,CRVS,"Corvus Pharmaceuticals, Inc. C",,20.64,16.93,17407499,98.0,54.0,-0.02,75.0
 CRWC,CRWC,Corgi CRWD 2x Daily ETF,,,1.0,3247,,,,
-CRWD,CRWD,CrowdStrike,Information Technology,2.2,2.62,22629556,11.0,71.0,-0.14,62.0
+CRWD,CRWD,CrowdStrike,Information Technology,2.2,2.62,22629556,12.0,71.0,-0.14,62.0
 CRWG,CRWG,Themes ETF Trust Leverage Shar,,,1.0,7350119,,,,42.0
 CRWL,CRWL,GraniteShares ETF Trust Granit,,,1.76,169490,,,,92.0
 CRWS,CRWS,Crown Crafts Inc Common Stock,,0.32,1.0,35123,0.0,67.0,0.12,38.0
@@ -2919,11 +2919,11 @@ DCBG,DCBG,"Dime Commercial Bancshares, In",,0.0,1.0,110,0.0,7.0,-0.81,18.0
 DCBO,DCBO,Docebo Inc. Common Shares,,1.76,6.38,506944,6.0,33.0,-0.05,71.0
 DCGO,DCGO,DocGo Inc. Common Stock,,2.56,2.59,2536946,17.0,33.0,0.27,8.0
 DCH,DCH,Dauch Corporation,Consumer Discretionary,8.89,3.69,21128352,80.0,33.0,0.14,17.0
-DCI,DCI,Donaldson Company,Industrials,2.92,5.33,3387186,22.0,83.0,0.01,75.0
+DCI,DCI,Donaldson Company,Industrials,2.93,5.33,3387186,22.0,83.0,0.01,75.0
 DCM,DCM,"DeFi Capital Markets, Inc.",,0.07,1.0,2227,0.0,,,
 DCMT,DCMT,DoubleLine Commodity Strategy,,,1.0,174,,,,42.0
 DCO,DCO,Ducommun Incorporated,,5.63,3.64,852003,58.0,88.0,0.07,67.0
-DCOM,DCOM,"Dime Community Bancshares, Inc.",Financials,9.73,14.13,4253888,83.0,96.0,0.0,85.0
+DCOM,DCOM,"Dime Community Bancshares, Inc.",Financials,9.73,14.13,4253888,84.0,96.0,0.0,85.0
 DCOMPR,DCOMPR,"Dime Commercial Bancshares, In",,,1.0,1465,,,,50.0
 DCOR,DCOR,U.S. Core Equity 1 Portfolio E,,,1.23,229118,,,,79.0
 DCOY,DCOY,Decoy Therapeutics Inc. Common,,3.8,2.04,90661,35.0,60.0,-0.4,95.0
@@ -2976,7 +2976,7 @@ DDXX,DDXX,Defined Duration 20 ETF,,,2.57,7387,,,,75.0
 DE,DE,Deere & Company,Industrials,2.0,4.29,5389534,9.0,50.0,-0.06,58.0
 DEA,DEA,"Easterly Government Properties, Inc.",Real Estate,4.09,4.91,1934392,39.0,46.0,-0.1,71.0
 DEC,DEC,Diversified Energy Company,,9.81,7.3,6935401,84.0,88.0,-0.06,83.0
-DECK,DECK,Deckers Brands,Consumer Discretionary,7.2,3.16,9616172,71.0,88.0,-0.19,79.0
+DECK,DECK,Deckers Brands,Consumer Discretionary,7.2,3.16,9616172,70.0,88.0,-0.19,79.0
 DECM,DECM,FT Vest U.S. Equity Max Buffer,,,6.66,5283,,,,83.0
 DECO,DECO,SSGA Active Trust State Street,,,1.0,1568,,,,19.0
 DECP,DECP,PGIM S&P 500 Buffer 12 ETF - D,,,1.0,5890,,,,33.0
@@ -3058,7 +3058,7 @@ DFUS,DFUS,Dimensional U.S. Equity Market,,,1.0,323267,,,,50.0
 DFUV,DFUV,Dimensional US Marketwide Valu,,,1.0,169167,,,,50.0
 DFVE,DFVE,DoubleLine Fortune 500 Equal W,,,1.0,1220,,,,8.0
 DFVX,DFVX,Dimensional US Large Cap Vecto,,,1.07,22047,,,,46.0
-DG,DG,Dollar General,Consumer Staples,2.27,2.35,5017875,13.0,0.0,-0.25,33.0
+DG,DG,Dollar General,Consumer Staples,2.3,2.35,5017875,13.0,0.0,-0.25,33.0
 DGAC,DGAC,Disciplined Growth Acquisition,,,1.0,551,,,,
 DGACRT,DGACRT,Disciplined Growth Acquisition,,,11.24,48416,,,,
 DGACU,DGACU,Disciplined Growth Acquisition,,,999.99,10122,,,,
@@ -3197,13 +3197,13 @@ DNOV,DNOV,FT Vest U.S. Equity Deep Buffe,,,1.0,3687,,,,25.0
 DNOW,DNOW,NOW Inc,Industrials,5.57,3.09,10040231,57.0,58.0,0.3,25.0
 DNP,DNP,DNP Select Income Fund Inc.,,,1.08,658902,,,,71.0
 DNTH,DNTH,"Dianthus Therapeutics, Inc. Co",,16.15,9.98,9093254,96.0,79.0,-0.01,58.0
-DNUT,DNUT,"Krispy Kreme, Inc. Common Stoc",,9.77,2.5,16954136,83.0,8.0,-0.17,0.0
+DNUT,DNUT,"Krispy Kreme, Inc. Common Stoc",,9.77,2.5,16954136,84.0,8.0,-0.17,0.0
 DOC,DOC,Healthpeak Properties,Real Estate,3.58,3.72,24704524,31.0,46.0,0.06,54.0
 DOCK,DOCK,"Corgi Ports, Rail & Freight ET",,,1.0,298,,,,25.0
 DOCN,DOCN,DigitalOcean,Information Technology,7.6,1.66,8966702,73.0,17.0,-0.18,0.0
 DOCS,DOCS,Doximity,Health Care,,2.72,6717316,,,,29.0
 DOCT,DOCT,FT Vest U.S. Equity Deep Buffe,,,2.34,135200,,,,79.0
-DOCU,DOCU,Docusign,Information Technology,6.16,5.24,11507700,62.0,29.0,0.01,83.0
+DOCU,DOCU,Docusign,Information Technology,6.21,5.24,11507700,63.0,29.0,0.01,83.0
 DOG,DOG,ProShares Short Dow30,,,1.0,127590,,,,50.0
 DOGG,DOGG,FT Vest DJIA Dogs 10 Target In,,,1.79,56527,,,,60.0
 DOGZ,DOGZ,Dogness (International) Corpor,,,1.0,3480,,,,35.0
@@ -3213,7 +3213,7 @@ DOLE,DOLE,Dole plc,,4.6,2.55,4307235,45.0,100.0,0.25,46.0
 DOMH,DOMH,Dominari Holdings Inc. Common,,1.54,1.54,367579,4.0,4.0,-0.44,0.0
 DON,DON,WisdomTree U.S. MidCap Dividen,,,1.0,35403,,,,50.0
 DOO,DOO,BRP Inc. Common Subordinate Vo,,,7.34,1313159,,,,95.0
-DORM,DORM,"Dorman Products, Inc.",Consumer Discretionary,4.7,6.5,1385626,47.0,50.0,-0.13,62.0
+DORM,DORM,"Dorman Products, Inc.",Consumer Discretionary,4.7,6.5,1385626,46.0,50.0,-0.13,62.0
 DOUG,DOUG,Douglas Elliman Inc.,,2.54,4.81,2312846,17.0,71.0,0.06,71.0
 DOV,DOV,Dover Corporation,Industrials,3.37,3.51,4487821,29.0,79.0,-0.09,58.0
 DOW,DOW,Dow Inc.,Materials,3.76,3.45,27197682,34.0,38.0,-0.2,79.0
@@ -3252,7 +3252,7 @@ DRN,DRN,Direxion Daily Real Estate Bul,,,1.0,302007,,,,48.0
 DRNZ,DRNZ,REX ETF Trust REX Drone ETF,,,1.0,112736,,,,23.0
 DRS,DRS,"Leonardo DRS, Inc. Common Stoc",,1.56,2.71,4162641,4.0,100.0,0.27,29.0
 DRSK,DRSK,Aptus Defined Risk ETF,,,1.0,50751,,,,44.0
-DRTS,DRTS,Alpha Tau Medical Ltd. Ordinar,,4.53,7.26,3987517,43.0,100.0,0.16,88.0
+DRTS,DRTS,Alpha Tau Medical Ltd. Ordinar,,4.53,7.26,3987517,44.0,100.0,0.16,88.0
 DRTSW,DRTSW,Alpha Tau Medical Ltd. Warrant,,0.02,1.0,15079,0.0,92.0,0.7,42.0
 DRUG,DRUG,Bright Minds Biosciences Inc.,,,1.24,562247,,,,0.0
 DRUP,DRUP,GraniteShares Nasdaq Select Di,,,1.0,1,,,,48.0
@@ -3398,7 +3398,7 @@ EARN,EARN,Ellington Credit Company,,,1.75,622390,,,,33.0
 EART,EART,Global X Funds Global X Rare E,,,1.0,1917,,,,16.0
 EASY,EASY,Two Roads Shared Trust Liberty,,,1.0,6622,,,,42.0
 EAT,EAT,Brinker International,Consumer Discretionary,12.49,4.22,5190434,92.0,46.0,-0.0,46.0
-EBAY,EBAY,eBay Inc.,Consumer Discretionary,3.09,3.7,13579049,24.0,46.0,-0.22,67.0
+EBAY,EBAY,eBay Inc.,Consumer Discretionary,3.09,3.7,13579049,25.0,46.0,-0.22,67.0
 EBC,EBC,"Eastern Bankshares, Inc.",Financials,8.55,9.59,19203450,78.0,92.0,-0.02,100.0
 EBF,EBF,"Ennis, Inc.",,6.97,10.82,1764457,69.0,71.0,-0.16,67.0
 EBI,EBI,The RBB Fund Trust Longview Ad,,,8.82,21185,,,,100.0
@@ -3750,7 +3750,7 @@ ESAB,ESAB,ESAB,Industrials,9.81,4.72,6100100,84.0,100.0,0.18,67.0
 ESBA,ESBA,"EMPIRE STATE REALTY OP, L.P.",,,1.0,1152,,,,48.0
 ESBG,ESBG,"First Trust Enhanced Stocks, B",,,1.0,252,,,,15.0
 ESCA,ESCA,"Escalade, Incorporated Common",,2.04,7.23,281192,9.0,92.0,-0.01,62.0
-ESE,ESE,ESCO Technologies Inc.,Industrials,2.17,2.56,562925,11.0,58.0,-0.1,71.0
+ESE,ESE,ESCO Technologies Inc.,Industrials,1.82,2.56,562925,7.0,58.0,-0.1,71.0
 ESEA,ESEA,Euroseas Ltd. Common Stock (Ma,,0.51,1.23,35776,0.0,33.0,0.14,62.0
 ESG,ESG,Northern Trust STOXX US ESG Se,,,1.0,108,,,,46.0
 ESGD,ESGD,iShares Trust iShares ESG Awar,,,1.0,225965,,,,31.0
@@ -3845,7 +3845,7 @@ EVAX,EVAX,Evaxion A/S American Depositar,,0.02,1.14,79128,0.0,75.0,0.56,50.0
 EVC,EVC,Entravision Communication,,,3.37,7222444,,,,75.0
 EVCM,EVCM,EverCommerce Inc. Common Stock,,1.01,15.12,1773373,1.0,71.0,-0.06,92.0
 EVER,EVER,"EverQuote, Inc. Class A Common",,,7.02,6204983,,,,58.0
-EVEX,EVEX,"Eve Holding, Inc.",,4.31,12.54,15033445,41.0,96.0,0.09,79.0
+EVEX,EVEX,"Eve Holding, Inc.",,4.31,12.54,15033445,42.0,96.0,0.09,79.0
 EVF,EVF,Eaton Vance Senior Income Trus,,,1.0,23603,,,,42.0
 EVG,EVG,Eaton Vance Short Duration Div,,,1.5,107581,,,,33.0
 EVGN,EVGN,Evogene Ltd Ordinary Shares,,0.65,1.0,56315,0.0,12.0,-0.94,23.0
@@ -3989,7 +3989,7 @@ FBIOP,FBIOP,"Fortress Biotech, Inc. 9.375%",,,1.0,1014,,,,50.0
 FBIZ,FBIZ,First Business Financial Servi,,4.48,5.05,372957,43.0,92.0,0.03,92.0
 FBK,FBK,FB Financial Corp.,Financials,4.62,6.2,2263874,45.0,88.0,-0.26,62.0
 FBL,FBL,GraniteShares ETF Trust Granit,,,1.0,319187,,,,33.0
-FBLA,FBLA,"FB Bancorp, Inc. Common Stock",,2.12,5.74,334202,10.0,4.0,-0.22,71.0
+FBLA,FBLA,"FB Bancorp, Inc. Common Stock",,2.12,5.74,334202,11.0,4.0,-0.22,71.0
 FBLG,FBLG,"FibroBiologics, Inc. Common St",,3.18,5.37,286039,26.0,42.0,-0.45,100.0
 FBNC,FBNC,First Bancorp (Southern Pines NC),Financials,4.68,8.04,1937342,46.0,46.0,-0.15,38.0
 FBND,FBND,Fidelity Total Bond ETF,,,1.0,811867,,,,48.0
@@ -4215,7 +4215,7 @@ FIRY,FIRY,Firy Inc.,,,6.19,1391390,,,,
 FIS,FIS,Fidelity National Information Services,Financials,4.13,1.51,21306029,39.0,100.0,0.09,0.0
 FISI,FISI,"Financial Institutions, Inc. C",,3.57,5.81,699816,31.0,92.0,-0.12,79.0
 FISK,FISK,"Empire State Realty OP, L.P. S",,,1.89,1209,,,,42.0
-FISN,FISN,"Deep Fission, Inc. Common Stoc",,4.42,2.0,2601815,42.0,,0.64,
+FISN,FISN,"Deep Fission, Inc. Common Stoc",,4.42,2.0,2601815,43.0,,0.64,
 FISR,FISR,State Street Fixed Income Sect,,,1.0,3954,,,,50.0
 FISV,FISV,Fiserv,Financials,4.6,2.36,24477162,45.0,79.0,-0.21,54.0
 FITB,FITB,Fifth Third Bancorp,Financials,4.64,7.38,41971541,46.0,46.0,0.16,88.0
@@ -4226,7 +4226,7 @@ FITBPRM,FITBPRM,Fifth Third Bancorp Depositary,,,1.0,11823,,,,
 FITE,FITE,State Street SPDR S&P Kensho F,,,1.0,4264,,,,38.0
 FITZ,FITZ,Fitz-Gerald Must Have Portfoli,,,1.0,18561,,,,
 FIVA,FIVA,Fidelity International Value F,,,1.55,94214,,,,88.0
-FIVE,FIVE,Five Below,Consumer Discretionary,4.59,3.62,2524518,45.0,75.0,-0.13,100.0
+FIVE,FIVE,Five Below,Consumer Discretionary,4.73,3.62,2524518,47.0,75.0,-0.13,100.0
 FIVN,FIVN,"Five9, Inc.",Information Technology,12.31,4.06,9266075,92.0,79.0,-0.09,71.0
 FIW,FIW,First Trust Water ETF,,,1.0,14366,,,,46.0
 FIX,FIX,Comfort Systems USA,Industrials,3.07,1.22,1075557,24.0,100.0,0.27,21.0
@@ -4363,7 +4363,7 @@ FMUB,FMUB,Fidelity Merrimack Street Trus,,,1.0,101172,,,,35.0
 FMUN,FMUN,Fidelity Merrimack Street Trus,,,1.0,2696,,,,44.0
 FMX,FMX,"FOMENTO ECONOMICO MEXICANO, S.",,,3.35,2871716,,,,67.0
 FMY,FMY,FIRST TRUST MORTGAGE INCOME FU,,,1.46,8381,,,,46.0
-FN,FN,Fabrinet,Information Technology,5.72,1.33,2042943,58.0,75.0,0.24,8.0
+FN,FN,Fabrinet,Information Technology,5.72,1.33,2042943,59.0,75.0,0.24,8.0
 FNB,FNB,FNB Corporation,Financials,6.09,5.3,21362809,62.0,50.0,-0.09,71.0
 FNCL,FNCL,Fidelity MSCI Financials Index,,,1.0,49864,,,,50.0
 FND,FND,Floor & Decor,Consumer Discretionary,15.2,5.65,15847016,95.0,100.0,0.14,88.0
@@ -4387,7 +4387,7 @@ FNLC,FNLC,"First Bancorp, Inc  (ME) Commo",,1.36,4.59,153246,3.0,96.0,0.04,71.0
 FNOV,FNOV,FT Vest U.S. Equity Buffer ETF,,,1.13,22588,,,,50.0
 FNRN,FNRN,First Northern Community Banco,,1.61,1.25,262380,5.0,31.0,-0.46,38.0
 FNUC,FNUC,Frontier Nuclear and Minerals,,,8.84,1158692,,,,100.0
-FNV,FNV,Franco-Nevada Corporation,,2.05,5.25,3957751,9.0,79.0,-0.15,77.0
+FNV,FNV,Franco-Nevada Corporation,,2.05,5.25,3957751,10.0,79.0,-0.15,77.0
 FNWB,FNWB,First Northwest Bancorp Common,,0.43,2.54,41343,0.0,25.0,-0.15,83.0
 FNWD,FNWD,Finward Bancorp Common Stock,,2.58,9.63,111551,17.0,38.0,-0.0,46.0
 FNX,FNX,First Trust Mid Cap Core Alpha,,,1.8,32845,,,,75.0
@@ -4576,7 +4576,7 @@ FUFU,FUFU,BitFuFu Inc. Class A Ordinary,,,2.72,313774,,,,75.0
 FUFUW,FUFUW,BitFuFu Inc. Warrant,,,2.37,17656,,,,58.0
 FUL,FUL,H.B. Fuller Company,Materials,4.11,4.09,2214225,39.0,46.0,-0.23,46.0
 FULC,FULC,"Fulcrum Therapeutics, Inc. Com",,9.38,5.86,7162772,82.0,79.0,0.01,75.0
-FULT,FULT,Fulton Financial Corporation,Financials,5.41,7.07,10249035,55.0,67.0,-0.05,96.0
+FULT,FULT,Fulton Financial Corporation,Financials,5.41,7.07,10249035,56.0,67.0,-0.05,96.0
 FULTP,FULTP,Fulton Financial Corporation D,,0.0,1.0,8986,0.0,83.0,3.35,46.0
 FUMB,FUMB,First Trust Ultra Short Durati,,,1.0,119591,,,,44.0
 FUN,FUN,Six Flags,Consumer Discretionary,23.84,3.53,24394749,99.0,92.0,0.06,4.0
@@ -4679,7 +4679,7 @@ GBAB,GBAB,Guggenheim Taxable Municipal B,,,1.0,101972,,,,48.0
 GBC,GBC,"Georgia Banking Company, Inc.",,,1.0,9247,,,,
 GBCI,GBCI,Glacier Bancorp,Financials,6.71,7.78,8743886,67.0,79.0,-0.19,67.0
 GBDC,GBDC,"Golub Capital BDC, Inc. Common",,5.09,10.71,13149856,51.0,58.0,0.04,75.0
-GBFH,GBFH,GBank Financial Holdings Inc.,,5.36,10.05,781169,54.0,100.0,0.13,54.0
+GBFH,GBFH,GBank Financial Holdings Inc.,,5.36,10.05,781169,55.0,100.0,0.13,54.0
 GBHI,GBHI,Gabelli High Income ETF,,,1.0,94,,,,35.0
 GBIL,GBIL,Goldman Sachs Access Treasury,,,1.0,77198,,,,50.0
 GBLI,GBLI,"Global Indemnity Group, LLC Cl",,,1.0,5452,,,,6.0
@@ -4712,7 +4712,7 @@ GCTSWS,GCTSWS,"GCT Semiconductor Holding, Inc",,,1.0,1981,,,,46.0
 GCV,GCV,The Gabelli Convertible and In,,,1.0,12210,,,,35.0
 GD,GD,General Dynamics,Industrials,0.91,1.91,2461872,1.0,29.0,0.13,46.0
 GDC,GDC,GD Culture Group Limited Commo,,7.81,2.25,325294,74.0,67.0,-0.45,42.0
-GDDY,GDDY,GoDaddy,Information Technology,4.52,3.9,5485164,43.0,17.0,-0.16,67.0
+GDDY,GDDY,GoDaddy,Information Technology,4.52,3.9,5485164,44.0,17.0,-0.16,67.0
 GDE,GDE,WisdomTree Efficient Gold Plus,,,1.0,86002,,,,42.0
 GDEC,GDEC,FT Vest U.S. Equity Moderate B,,,1.0,1291,,,,35.0
 GDEV,GDEV,GDEV Inc. Ordinary Shares,,0.01,1.0,1000,0.0,4.0,-0.17,17.0
@@ -4948,7 +4948,7 @@ GNLPRA,GNLPRA,"Global Net Lease, Inc. 7.25% S",,,3.42,33389,,,,75.0
 GNLPRB,GNLPRB,"Global Net Lease, Inc. 6.875%",,,1.0,6151,,,,4.0
 GNLPRD,GNLPRD,"Global Net Lease, Inc. 7.50% S",,,1.33,15583,,,,4.0
 GNLPRE,GNLPRE,"Global Net Lease, Inc. 7.375%",,,1.0,5929,,,,12.0
-GNLX,GNLX,Genelux Corporation Common Sto,,9.73,18.0,4675799,83.0,100.0,0.07,62.0
+GNLX,GNLX,Genelux Corporation Common Sto,,9.73,18.0,4675799,84.0,100.0,0.07,62.0
 GNMA,GNMA,iShares GNMA Bond ETF,,,1.0,3731,,,,48.0
 GNMX,GNMX,Corgi Genomics & Precision Med,,,1.0,278,,,,42.0
 GNOM,GNOM,Global X Funds Global X Genomi,,,1.0,29434,,,,44.0
@@ -5132,7 +5132,7 @@ GTERW,GTERW,Globa Terra Acquisition Corpor,,,3.52,42198,,,,46.0
 GTES,GTES,Gates Corporation,Industrials,5.12,4.6,12857483,52.0,100.0,0.06,50.0
 GTIM,GTIM,Good Times Restaurants Inc. Co,,0.38,1.0,39936,0.0,58.0,0.42,27.0
 GTIP,GTIP,Goldman Sachs Access Inflation,,,1.0,8388,,,,35.0
-GTLB,GTLB,GitLab Inc. Class A Common Sto,,,5.13,14213230,,,,100.0
+GTLB,GTLB,GitLab Inc. Class A Common Sto,,8.55,5.13,14213230,78.0,46.0,0.04,100.0
 GTM,GTM,ZoomInfo,Communication Services,10.16,5.41,29809692,85.0,12.0,-0.13,54.0
 GTN,GTN,"Gray Media, Inc.",,,2.08,3581347,,,,0.0
 GTNA,GTNA,"Gray Media, Inc. Class A",,,1.0,1531,,,,15.0
@@ -5170,7 +5170,7 @@ GVIP,GVIP,Goldman Sachs Hedge Industry V,,,2.19,21861,,,,79.0
 GVLU,GVLU,Gotham 1000 Value ETF,,,9.51,57652,,,,38.0
 GVUS,GVUS,Goldman Sachs MarketBeta Russe,,,1.0,4812,,,,33.0
 GWAV,GWAV,Greenwave Technology Solutions,,0.91,5.64,27205,1.0,29.0,-0.37,79.0
-GWRE,GWRE,Guidewire Software,Information Technology,4.34,3.95,3557763,42.0,38.0,0.23,88.0
+GWRE,GWRE,Guidewire Software,Information Technology,4.31,3.95,3557763,41.0,38.0,0.23,88.0
 GWRS,GWRS,"Global Water Resources, Inc. C",,1.12,4.61,334682,2.0,50.0,-0.09,71.0
 GWW,GWW,W. W. Grainger,Industrials,2.67,3.26,1251609,19.0,58.0,0.01,8.0
 GWX,GWX,State Street SPDR S&P Internat,,,1.0,46378,,,,17.0
@@ -5260,7 +5260,7 @@ HCOW,HCOW,Amplify ETF Trust Amplify COWS,,,1.03,6627,,,,46.0
 HCRB,HCRB,Hartford Core Bond ETF,,,1.0,722,,,,42.0
 HCSG,HCSG,"Healthcare Services Group, Inc.",Industrials,3.91,4.56,2638505,36.0,79.0,-0.01,92.0
 HCTI,HCTI,"Healthcare Triangle, Inc. Comm",,5.66,1.0,51790,58.0,12.0,-0.93,31.0
-HCWB,HCWB,HCW Biologics Inc. Common Stoc,,1.9,1.52,59523,7.0,71.0,-0.02,100.0
+HCWB,HCWB,HCW Biologics Inc. Common Stoc,,1.9,1.52,59523,8.0,71.0,-0.02,100.0
 HCXY,HCXY,"Hercules Capital, Inc. 6.25% N",,0.0,1.78,7059,0.0,46.0,-0.39,33.0
 HD,HD,Home Depot (The),Consumer Discretionary,1.3,2.6,12998220,3.0,92.0,0.13,52.0
 HDB,HDB,HDFC Bank Limited,,0.29,5.3,44977613,0.0,100.0,0.21,100.0
@@ -5354,7 +5354,7 @@ HISF,HISF,First Trust Exchange-Traded Fu,,,1.0,116,,,,25.0
 HIT,HIT,"Health In Tech, Inc. Class A C",,,9.27,623551,,,,83.0
 HITI,HITI,High Tide Inc. Common Shares,,,1.56,631783,,,,62.0
 HIVE,HIVE,HIVE Digital Technologies Ltd.,,22.69,5.59,62815999,99.0,100.0,0.16,96.0
-HIW,HIW,Highwoods Properties,Real Estate,10.22,10.04,11269309,85.0,75.0,-0.03,88.0
+HIW,HIW,Highwoods Properties,Real Estate,10.22,10.04,11269309,86.0,75.0,-0.03,88.0
 HIX,HIX,Western Asset High Income Fund,,,1.0,178943,,,,42.0
 HIYY,HIYY,YieldMax HIMS Option Income St,,,1.0,9860,,,,42.0
 HJLY,HJLY,Corgi U.S. Equities 100% Struc,,,1.0,3,,,,
@@ -5431,7 +5431,7 @@ HPI,HPI,John Hancock Preferred Income,,,1.0,34209,,,,17.0
 HPK,HPK,"HighPeak Energy, Inc. Common S",,5.1,8.64,6456874,52.0,12.0,-0.19,33.0
 HPP,HPP,"Hudson Pacific Properties, Inc",,11.46,6.04,6218186,89.0,38.0,-0.08,62.0
 HPPPRC,HPPPRC,"Hudson Pacific Properties, Inc",,,42.93,391165,,,,62.0
-HPQ,HPQ,HP Inc.,Information Technology,9.24,6.34,83280627,81.0,46.0,0.14,83.0
+HPQ,HPQ,HP Inc.,Information Technology,9.4,6.34,83280627,82.0,46.0,0.14,83.0
 HPS,HPS,John Hancock Preferred Income,,,1.0,89329,,,,19.0
 HQ,HQ,Horizon Quantum Holdings Ltd.,,,8.18,1076861,,,,87.0
 HQDG,HQDG,Tidal Trust IV Raub Brock Divi,,,1.0,408,,,,
@@ -5440,7 +5440,7 @@ HQH,HQH,abrdn Healthcare Investors,,,1.0,86697,,,,44.0
 HQI,HQI,"HireQuest, Inc. Common Stock (",,1.66,4.79,230114,5.0,33.0,0.07,4.0
 HQL,HQL,abrdn Life Sciences Investors,,,1.29,142752,,,,92.0
 HQWWW,HQWWW,Horizon Quantum Holdings Ltd.,,,6.93,10380,,,,100.0
-HQY,HQY,HealthEquity,Health Care,6.45,6.29,5336910,64.0,88.0,-0.11,79.0
+HQY,HQY,HealthEquity,Health Care,6.52,6.29,5336910,65.0,88.0,-0.11,79.0
 HR,HR,Healthcare Realty Trust,Real Estate,5.24,2.67,17726056,53.0,58.0,-0.06,8.0
 HRB,HRB,H&R Block,Consumer Discretionary,11.96,7.59,14748080,91.0,42.0,-0.21,50.0
 HRI,HRI,Herc Holdings Inc.,,8.95,5.99,2995662,80.0,92.0,-0.04,92.0
@@ -5577,7 +5577,7 @@ HYTR,HYTR,Counterpoint High Yield Trend,,,1.0,7812,,,,42.0
 HYUP,HYUP,Xtrackers High Beta High Yield,,,1.0,409,,,,21.0
 HYXF,HYXF,iShares Trust iShares ESG Adva,,,1.0,4387,,,,42.0
 HYZD,HYZD,WisdomTree Trust WisdomTree In,,,1.97,202550,,,,96.0
-HZO,HZO,"MarineMax, Inc.",Consumer Discretionary,7.7,2.22,1729155,73.0,0.0,-0.12,4.0
+HZO,HZO,"MarineMax, Inc.",Consumer Discretionary,7.66,2.22,1729155,73.0,0.0,-0.12,4.0
 IA,IA,Innovative Solutions and Suppo,,5.19,3.54,928430,52.0,,0.02,
 IACL,IACL,GraniteShares US 100 Autocalla,,,1.0,283,,,,
 IACO,IACO,Idea Acquisition Corp. Class A,,0.0,1.0,1125,0.0,57.0,0.14,50.0
@@ -5665,7 +5665,7 @@ IBMW,IBMW,iShares iBonds Dec 2034 Term M,,,1.0,16937,,,,27.0
 IBMX,IBMX,iShares iBonds Dec 2035 Term M,,,1.0,18065,,,,31.0
 IBN,IBN,ICICI Bank Limited,,,2.29,21703312,,,,0.0
 IBND,IBND,State Street SPDR Bloomberg In,,,1.0,8766,,,,33.0
-IBO,IBO,"Impact BioMedical, Inc.",,0.26,1.85,22585,0.0,0.0,-0.25,29.0
+IBO,IBO,"Impact BioMedical, Inc.",,,1.85,22585,,,,29.0
 IBOC,IBOC,Intl Bancshares Corp,Financials,3.45,7.08,2142624,30.0,92.0,-0.05,96.0
 IBOT,IBOT,VanEck ETF Trust VanEck Roboti,,,2.3,53763,,,,79.0
 IBP,IBP,"Installed Building Products, Inc.",Consumer Discretionary,6.65,3.14,1767747,67.0,62.0,0.17,17.0
@@ -5762,7 +5762,7 @@ IETC,IETC,iShares U.S. Tech Independence,,,1.0,298,,,,48.0
 IEUR,IEUR,iShares Core MSCI Europe ETF,,,1.26,1548404,,,,58.0
 IEUS,IEUS,iShares MSCI Europe Small-Cap,,,6.68,34812,,,,83.0
 IEV,IEV,iShares Europe ETF,,,1.91,343485,,,,100.0
-IEX,IEX,IDEX Corporation,Industrials,2.67,2.59,1962735,18.0,17.0,-0.22,12.0
+IEX,IEX,IDEX Corporation,Industrials,2.67,2.59,1962735,19.0,17.0,-0.22,12.0
 IEZ,IEZ,iShares U.S. Oil Equipment & S,,,1.0,343803,,,,42.0
 IFBD,IFBD,"Infobird Co., Ltd Ordinary Sha",,1.06,1.0,86684,1.0,75.0,-0.37,10.0
 IFEB,IFEB,Innovator International Develo,,,1.0,739,,,,46.0
@@ -5870,7 +5870,7 @@ IMNN,IMNN,"Imunon, Inc. Common Stock",,5.37,1.16,348671,55.0,100.0,1.01,25.0
 IMO,IMO,Imperial Oil Limited,,1.85,15.48,8721461,7.0,0.0,-0.49,0.0
 IMOM,IMOM,EA Series Trust Alpha Architec,,,1.57,44714,,,,75.0
 IMOS,IMOS,ChipMOS TECHNOLOGIES INC. Amer,,0.02,1.22,107514,0.0,75.0,-0.11,73.0
-IMPP,IMPP,Imperial Petroleum Inc. Common,,8.09,10.79,3610603,75.0,100.0,0.03,83.0
+IMPP,IMPP,Imperial Petroleum Inc. Common,,8.09,10.79,3610603,76.0,100.0,0.03,83.0
 IMPPP,IMPPP,Imperial Petroleum Inc. 8.75%,,0.01,9.47,2509,0.0,50.0,-0.37,100.0
 IMRN,IMRN,Immuron Limited American Depos,,0.01,2.24,43426,0.0,62.0,-0.3,92.0
 IMRX,IMRX,Immuneering Corporation Class,,,19.85,14325704,,,,79.0
@@ -5883,7 +5883,7 @@ IMTM,IMTM,iShares MSCI Intl Momentum Fac,,,1.0,365673,,,,31.0
 IMTX,IMTX,Immatics N.V. Ordinary Shares,,2.8,3.96,3757482,20.0,12.0,0.02,8.0
 IMUX,IMUX,"Immunic, Inc. Common Stock",,12.78,10.23,2028864,92.0,50.0,-0.02,100.0
 IMVP,IMVP,Invesco India ETF,,,1.0,2773,,,,38.0
-IMVT,IMVT,"Immunovant, Inc. Common Stock",,8.24,10.42,17051592,77.0,50.0,-0.02,33.0
+IMVT,IMVT,"Immunovant, Inc. Common Stock",,8.24,10.42,17051592,76.0,50.0,-0.02,33.0
 IMXI,IMXI,"International Money Express, I",,7.48,1.32,2261253,72.0,96.0,-0.0,4.0
 INAB,INAB,"IN8bio, Inc. Common Stock",,0.18,1.0,19886,0.0,4.0,-0.57,25.0
 INAC,INAC,Indigo Acquisition Corp. Ordin,,0.0,1.0,33,0.0,4.0,0.14,44.0
@@ -5968,7 +5968,7 @@ INV,INV,"Innventure, Inc. Common Stock",,14.15,3.74,14815714,94.0,100.0,0.12,62.
 INVA,INVA,"Innoviva, Inc.",Health Care,10.31,6.59,7324952,86.0,96.0,0.07,17.0
 INVE,INVE,"INVE Technologies, Inc. Common",,0.9,1.0,215669,1.0,46.0,-0.18,10.0
 INVG,INVG,GMO Systematic Investment Grad,,,1.8,15862,,,,75.0
-INVH,INVH,Invitation Homes,Real Estate,2.95,3.1,16988510,22.0,75.0,-0.01,65.0
+INVH,INVH,Invitation Homes,Real Estate,2.95,3.1,16988510,23.0,75.0,-0.01,65.0
 INVN,INVN,Alger Russell Innovation ETF,,,1.0,697,,,,50.0
 INVX,INVX,"Innovex International, Inc.",Energy,4.15,5.0,2907134,40.0,33.0,-0.04,33.0
 INVZ,INVZ,Innoviz Technologies Ltd. Ordi,,8.99,4.68,19251454,80.0,4.0,-0.08,17.0
@@ -6071,7 +6071,7 @@ IRT,IRT,Independence Realty Trust,Real Estate,8.54,6.34,20137261,78.0,96.0,0.05,
 IRTC,IRTC,"iRhythm Holdings, Inc. Common",,7.44,1.7,2501100,72.0,8.0,-0.18,0.0
 IRTR,IRTR,iShares LifePath Retirement ET,,,1.0,3341,,,,31.0
 IRWD,IRWD,"Ironwood Pharmaceuticals, Inc.",,8.69,4.3,14394199,79.0,38.0,-0.08,29.0
-ISBA,ISBA,Isabella Bank Corporation Comm,,3.34,8.82,255745,28.0,62.0,-0.18,88.0
+ISBA,ISBA,Isabella Bank Corporation Comm,,3.34,8.82,255745,29.0,62.0,-0.18,88.0
 ISBG,ISBG,IncomeSTKd 1x Bitcoin & 1x Gol,,,1.0,1872,,,,32.0
 ISCF,ISCF,iShares International Small Ca,,,1.02,35154,,,,31.0
 ISCG,ISCG,iShares Morningstar Small-Cap,,,2.06,70369,,,,58.0
@@ -6114,7 +6114,7 @@ ITDI,ITDI,iShares LifePath Target Date 2,,,1.0,1886,,,,38.0
 ITDJ,ITDJ,iShares LifePath Target Date 2,,,1.0,5290,,,,23.0
 ITEQ,ITEQ,Amplify BlueStar Israel Techno,,,1.0,767,,,,40.0
 ITG,ITG,"ITG, Inc. Class A Common Stock",,,2.5,1881288,,,,
-ITGR,ITGR,Integer Holdings Corporation,Health Care,11.01,5.32,3744167,88.0,67.0,0.19,58.0
+ITGR,ITGR,Integer Holdings Corporation,Health Care,,5.32,3744167,,,,58.0
 ITHA,ITHA,ITHAX Acquisition Corp III Cla,,,1.0,1206,,,,32.0
 ITHAU,ITHAU,ITHAX Acquisition Corp III Uni,,,63.54,10992,,,,55.0
 ITHAW,ITHAW,ITHAX Acquisition Corp III War,,,57.77,1271,,,,95.0
@@ -6218,7 +6218,7 @@ JADE,JADE,JPMorgan Active Developing Mar,,,1.0,2274,,,,6.0
 JAGU,JAGU,Jaguar Uranium Corp.,,0.33,1.0,65994,0.0,17.0,-0.35,25.0
 JAGX,JAGX,"Jaguar Health, Inc. Common Sto",,,1.0,428001,,,,33.0
 JAJL,JAJL,Innovator Equity Defined Prote,,,1.0,39661,,,,35.0
-JAKK,JAKK,"JAKKS Pacific, Inc. Common Sto",,4.14,2.14,476372,39.0,46.0,0.01,4.0
+JAKK,JAKK,"JAKKS Pacific, Inc. Common Sto",,4.14,2.14,476372,40.0,46.0,0.01,4.0
 JAN,JAN,"Janus Living, Inc.",,,1.94,10744738,,,,54.0
 JANB,JANB,Aptus January Buffer ETF,,,1.0,792,,,,19.0
 JANH,JANH,Innovator Premium Income 20 Ba,,,1.0,207,,,,31.0
@@ -6523,7 +6523,7 @@ KFFB,KFFB,Kentucky First Federal Bancorp,,0.11,1.25,9228,0.0,21.0,-0.71,8.0
 KFII,KFII,K&F Growth Acquisition Corp. I,,,1.0,838,,,,48.0
 KFIIR,KFIIR,K&F Growth Acquisition Corp. I,,,2.16,12730,,,,67.0
 KFIIU,KFIIU,K&F Growth Acquisition Corp. I,,,1.0,104,,,,17.0
-KFRC,KFRC,Kforce Inc.,,7.87,8.52,1408979,74.0,71.0,-0.13,92.0
+KFRC,KFRC,Kforce Inc.,,7.87,8.52,1408979,75.0,71.0,-0.13,92.0
 KFY,KFY,Korn/Ferry International,Industrials,2.68,4.38,1462892,19.0,33.0,-0.37,79.0
 KG,KG,"Kestrel Group, Ltd.",,0.46,7.01,40224,0.0,0.0,-0.23,54.0
 KGC,KGC,Kinross Gold Corporation,,1.57,1.87,18890154,4.0,62.0,0.15,29.0
@@ -6564,7 +6564,7 @@ KLMT,KLMT,Invesco MSCI Global Climate 50,,,1.82,10762,,,,46.0
 KLRA,KLRA,"Kailera Therapeutics, Inc. Com",,6.68,10.75,8675201,67.0,92.0,-0.0,85.0
 KLRS,KLRS,"Kalaris Therapeutics, Inc. Com",,1.8,4.56,427421,7.0,33.0,0.29,27.0
 KLTR,KLTR,"Kaltura, Inc. Common Stock",,1.04,4.75,1598571,1.0,50.0,-0.09,58.0
-KLXE,KLXE,"KLX Energy Services Holdings,",,3.34,6.8,3534904,28.0,100.0,0.08,67.0
+KLXE,KLXE,"KLX Energy Services Holdings,",,3.34,6.8,3534904,29.0,100.0,0.08,67.0
 KMB,KMB,Kimberly-Clark,Consumer Staples,8.04,2.78,26735278,75.0,17.0,-0.5,4.0
 KMCA,KMCA,PLUS Korea Manufacturing Core,,,1.0,143,,,,46.0
 KMDA,KMDA,Kamada Ltd. Ordinary Shares,,0.3,1.07,170657,0.0,92.0,-0.19,29.0
@@ -6608,7 +6608,7 @@ KOP,KOP,"Koppers Holdings, Inc.",Materials,4.96,3.81,933116,50.0,67.0,0.16,17.0
 KOPN,KOPN,Kopin Corporation Common Stock,,11.39,5.41,21194042,89.0,50.0,-0.13,54.0
 KORP,KORP,American Century Diversified C,,,1.0,734,,,,50.0
 KORU,KORU,Direxion Daily MSCI South Kore,,,1.0,15691455,,,,48.0
-KOS,KOS,Kosmos Energy Ltd.,,4.79,1.4,28498487,47.0,25.0,-0.16,12.0
+KOS,KOS,Kosmos Energy Ltd.,,4.79,1.4,28498487,48.0,25.0,-0.16,12.0
 KOSS,KOSS,Koss Corporation Common Stock,,1.12,3.4,106174,2.0,50.0,-0.05,21.0
 KOYN,KOYN,CSLM Digital Asset Acquisition,,,1.0,1313,,,,50.0
 KOYNU,KOYNU,CSLM Digital Asset Acquisition,,,1.0,1061,,,,17.0
@@ -6657,7 +6657,7 @@ KSLV,KSLV,Kurv Silver Enhanced Income ET,,,1.0,54334,,,,48.0
 KSMH,KSMH,Listed Funds Trust xETFs Korea,,,1.22,2684,,,,
 KSPI,KSPI,Joint Stock Company Kaspi.kz A,,0.44,1.56,839542,0.0,12.0,0.02,12.0
 KSPY,KSPY,KraneShares Hedgeye Hedged Equ,,,1.0,339,,,,40.0
-KSS,KSS,Kohl's Corp.,Consumer Discretionary,28.91,9.19,32780950,100.0,92.0,0.05,92.0
+KSS,KSS,Kohl's Corp.,Consumer Discretionary,29.54,9.19,32780950,100.0,92.0,0.05,92.0
 KSTR,KSTR,KraneShares China Technology &,,,1.99,2800384,,,,42.0
 KT,KT,KT Corp.,,1.8,1.86,4349546,7.0,50.0,-0.0,25.0
 KTB,KTB,Kontoor Brands,Consumer Discretionary,13.68,6.72,7469690,94.0,100.0,0.16,67.0
@@ -6708,7 +6708,7 @@ LAES,LAES,SEALSQ Corp Ordinary Shares,,5.06,2.27,9689296,51.0,8.0,-0.0,75.0
 LAFA,LAFA,LaFayette Acquisition Corp. Or,,0.0,1.0,64,0.0,9.0,0.02,46.0
 LAFAR,LAFAR,LaFayette Acquisition Corp. Ri,,0.02,999.99,2389,0.0,81.0,-0.01,100.0
 LAFAU,LAFAU,LaFayette Acquisition Corp. Un,,0.0,2.37,473,0.0,3.0,-0.21,53.0
-LAKE,LAKE,"Lakeland Industries, Inc. Comm",,10.6,12.31,1052886,86.0,4.0,-0.13,33.0
+LAKE,LAKE,"Lakeland Industries, Inc. Comm",,10.6,12.31,1052886,87.0,4.0,-0.13,33.0
 LALT,LALT,First Trust Multi-Strategy Alt,,,1.0,117276,,,,23.0
 LAMR,LAMR,Lamar Advertising Company,Real Estate,,3.76,3089624,,,,0.0
 LAND,LAND,Gladstone Land Corporation Com,,7.73,2.31,3348619,74.0,83.0,-0.19,8.0
@@ -6773,7 +6773,7 @@ LDRT,LDRT,iShares iBonds 1-5 Year Treasu,,,1.0,67016,,,,42.0
 LDRX,LDRX,"The RBB Fund, Inc. SGI Enhance",,,1.49,15345,,,,54.0
 LDSF,LDSF,First Trust Exchange-Traded Fu,,,1.0,20362,,,,42.0
 LDUR,LDUR,PIMCO Enhanced Low Duration Ac,,,1.0,7821,,,,35.0
-LE,LE,"Lands' End, Inc. Common Stock",,6.45,11.22,1905008,64.0,88.0,0.02,96.0
+LE,LE,"Lands' End, Inc. Common Stock",,6.49,11.22,1905008,65.0,88.0,0.02,96.0
 LEA,LEA,Lear,Consumer Discretionary,7.45,5.59,3589038,72.0,100.0,0.22,92.0
 LECO,LECO,Lincoln Electric,Industrials,1.85,3.46,1000454,7.0,58.0,-0.17,83.0
 LEDRU,LEDRU,Leader's Advantage Acquisition,,,1.0,655,,,,
@@ -6914,7 +6914,7 @@ LNN,LNN,Lindsay Corporation,Materials,9.49,7.93,964946,82.0,100.0,0.08,100.0
 LNOK,LNOK,Defiance Daily Target 2X Long,,,2.2,141082,,,,100.0
 LNSR,LNSR,"LENSAR, Inc. Common Stock",,2.52,3.19,309215,16.0,8.0,-0.04,17.0
 LNT,LNT,Alliant Energy,Utilities,9.39,7.81,24251564,82.0,62.0,-0.12,12.0
-LNTH,LNTH,Lantheus Holdings,Health Care,5.61,3.56,3669400,57.0,8.0,-0.03,12.0
+LNTH,LNTH,Lantheus Holdings,Health Care,5.61,3.56,3669400,58.0,8.0,-0.03,12.0
 LNZA,LNZA,"LanzaTech Global, Inc. Common",,3.62,9.56,474025,32.0,100.0,0.33,100.0
 LNZAW,LNZAW,"LanzaTech Global, Inc. Warrant",,0.42,3.96,55265,0.0,100.0,0.32,88.0
 LOAN,LOAN,"Manhattan Bridge Capital, Inc",,0.25,1.03,28558,0.0,83.0,1.23,96.0
@@ -6973,7 +6973,7 @@ LQDD,LQDD,MicroSectors -3x Short Investm,,,1.0,28,,,,
 LQDH,LQDH,iShares Interest Rate Hedged C,,,1.0,7323,,,,46.0
 LQDI,LQDI,iShares Inflation Hedged Corpo,,,1.0,1192,,,,38.0
 LQDM,LQDM,Amplify LQD Investment Grade 1,,,1.0,1315,,,,25.0
-LQDT,LQDT,"Liquidity Services, Inc.",Industrials,3.74,4.45,1175303,33.0,92.0,0.15,29.0
+LQDT,LQDT,"Liquidity Services, Inc.",Industrials,3.74,4.45,1175303,34.0,92.0,0.15,29.0
 LQDU,LQDU,MicroSectors 3x Long Investmen,,,2.23,1553,,,,
 LQDW,LQDW,iShares LQD Premium Income+ ET,,,1.0,27676,,,,38.0
 LQID,LQID,Kurv Enhanced Short Maturity E,,,1.0,990,,,,33.0
@@ -7002,9 +7002,9 @@ LSF,LSF,"Laird Superfood, Inc.",,1.26,2.18,141414,2.0,96.0,0.22,54.0
 LSGR,LSGR,Natixis Loomis Sayles Focused,,,1.0,13704,,,,48.0
 LSPD,LSPD,Lightspeed Commerce Inc.,,,6.26,6090034,,,,52.0
 LST,LST,Leuthold Select Industries ETF,,,1.0,14058,,,,44.0
-LSTA,LSTA,"Lisata Therapeutics, Inc. Comm",,2.37,1.42,255728,14.0,100.0,5.49,88.0
+LSTA,LSTA,"Lisata Therapeutics, Inc. Comm",,2.37,1.42,255728,15.0,100.0,5.49,88.0
 LSTB,LSTB,Natixis Loomis Sayles Total Re,,,1.0,4,,,,
-LSTR,LSTR,Landstar System,Industrials,4.42,3.59,1488832,42.0,62.0,-0.09,71.0
+LSTR,LSTR,Landstar System,Industrials,4.42,3.59,1488832,43.0,62.0,-0.09,71.0
 LSVD,LSVD,LSV Disciplined Value ETF,,,2.79,6765,,,,88.0
 LTAX,LTAX,Nomura Tax-Free USA ETF,,,1.0,388,,,,41.0
 LTB,LTB,Corgi FTSE 20+ Year U.S. Treas,,,11.84,9107,,,,
@@ -7057,11 +7057,11 @@ LWLX,LWLX,Tradr 2X Long LWLG Daily ETF,,,1.0,3901,,,,
 LX,LX,LexinFintech Holdings Ltd. Ame,,,9.17,6759513,,,,100.0
 LXEH,LXEH,"Lixiang Education Holding Co.,",,,3.82,25624,,,,96.0
 LXEO,LXEO,"Lexeo Therapeutics, Inc. Commo",,21.54,16.01,17835507,99.0,83.0,-0.07,58.0
-LXFR,LXFR,Luxfer Holdings PLC Ordinary S,,3.63,1.36,971444,32.0,100.0,1.03,29.0
+LXFR,LXFR,Luxfer Holdings PLC Ordinary S,,,1.36,971444,,,,29.0
 LXRX,LXRX,"Lexicon Pharmaceuticals, Inc.",,5.76,10.32,25627373,59.0,54.0,-0.01,38.0
 LXU,LXU,LSB INDUSTRIES INC,,4.88,3.98,3513488,49.0,83.0,-0.09,75.0
 LYB,LYB,LyondellBasell,Materials,3.24,2.52,10464350,27.0,4.0,-0.16,33.0
-LYCA,LYCA,"Lycia Therapeutics, Inc. Commo",,,2.02,547986,,,,
+LYCA,LYCA,"Lycia Therapeutics, Inc. Commo",,0.95,2.02,547986,1.0,,,
 LYEL,LYEL,"Lyell Immunopharma, Inc. Commo",,5.73,4.3,1407580,59.0,96.0,0.11,21.0
 LYFT,LYFT,"Lyft, Inc.",Industrials,20.81,5.89,78654695,98.0,62.0,-0.0,46.0
 LYG,LYG,Lloyds Banking Group PLC,,,1.0,16475747,,,,46.0
@@ -7077,7 +7077,7 @@ LZB,LZB,"La-Z-Boy, Inc.",Consumer Discretionary,5.66,3.81,2202709,58.0,100.0,0.1
 LZM,LZM,Lifezone Metals Limited,,4.51,6.29,3855969,43.0,83.0,0.11,17.0
 LZMH,LZMH,LZ Technology Holdings Limited,,,2.95,34886,,,,96.0
 LZMWS,LZMWS,Lifezone Metals Limited Warran,,,2.22,6616,,,,67.0
-M,M,Macy's,Consumer Discretionary,12.87,6.37,33602556,93.0,79.0,0.01,79.0
+M,M,Macy's,Consumer Discretionary,12.97,6.37,33602556,93.0,79.0,0.01,79.0
 MA,MA,Mastercard,Financials,,2.41,7563891,,,,62.0
 MAA,MAA,Mid-America Apartment Communities,Real Estate,3.77,3.91,4385959,34.0,75.0,-0.05,71.0
 MAAS,MAAS,Maase Inc. Class A Ordinary Sh,,0.13,8.28,595709,0.0,96.0,0.08,96.0
@@ -7171,7 +7171,7 @@ MBVI,MBVI,M3-Brigade Acquisition VI Corp,,,1.0,4581,,,,44.0
 MBVIU,MBVIU,M3-Brigade Acquisition VI Corp,,,1.0,102,,,,31.0
 MBVIW,MBVIW,M3-Brigade Acquisition VI Corp,,,1.0,959,,,,33.0
 MBWM,MBWM,Mercantile Bank Corporation Co,,2.98,4.62,515092,23.0,79.0,-0.18,83.0
-MBX,MBX,"MBX Biosciences, Inc. Common S",,8.09,7.47,4019183,75.0,38.0,-0.1,62.0
+MBX,MBX,"MBX Biosciences, Inc. Common S",,8.09,7.47,4019183,76.0,38.0,-0.1,62.0
 MC,MC,Moelis & Company,Financials,,4.03,4671474,,,,21.0
 MCAH,MCAH,Mountain Crest Acquisition 6 C,,0.08,1.0,7137,0.0,,-0.32,
 MCAHR,MCAHR,Mountain Crest Acquisition 6 C,,0.02,1.76,2007,0.0,,-0.41,
@@ -7212,7 +7212,7 @@ MDAIW,MDAIW,"Spectral AI, Inc. Warrants",,0.04,1.0,13969,0.0,62.0,-0.23,27.0
 MDB,MDB,"MongoDB, Inc. Class A Common S",,3.33,2.29,2682915,28.0,8.0,-0.05,81.0
 MDBH,MDBH,"MDB Capital Holdings, LLC Clas",,0.0,1.0,67,0.0,4.0,-0.83,44.0
 MDCR,MDCR,Pacer Swan SOS Moderate Decemb,,,230.56,2075,,,,
-MDCX,MDCX,Medicus Pharma Ltd. Common Sto,,3.8,1.15,72992,34.0,8.0,-0.93,46.0
+MDCX,MDCX,Medicus Pharma Ltd. Common Sto,,3.8,1.15,72992,35.0,8.0,-0.93,46.0
 MDCXW,MDCXW,Medicus Pharma Ltd. Warrant,,0.72,22.44,13781,0.0,0.0,-0.45,38.0
 MDEV,MDEV,First Trust Indxx Medical Devi,,,1.0,862,,,,35.0
 MDGL,MDGL,"Madrigal Pharmaceuticals, Inc.",,11.95,3.23,2774774,91.0,33.0,0.16,0.0
@@ -7224,7 +7224,7 @@ MDLZ,MDLZ,Mondelez International,Consumer Staples,2.51,4.27,31797537,16.0,33.0,-
 MDPL,MDPL,Monarch Dividend Plus Index ET,,,2.16,7601,,,,83.0
 MDRR,MDRR,"Medalist Diversified, Inc. Com",,0.44,1.39,7184,0.0,33.0,0.04,12.0
 MDST,MDST,Westwood Salient Enhanced Mids,,,1.04,56722,,,,77.0
-MDT,MDT,Medtronic,Health Care,1.6,2.82,20504637,5.0,88.0,-0.49,96.0
+MDT,MDT,Medtronic,Health Care,1.67,2.82,20504637,5.0,88.0,-0.49,96.0
 MDU,MDU,"MDU Resources Group, Inc.",Utilities,8.97,7.81,19132314,80.0,100.0,0.02,58.0
 MDWD,MDWD,MediWound Ltd. Ordinary Shares,,13.17,8.65,1690821,93.0,79.0,-0.08,4.0
 MDXG,MDXG,"MiMedx Group, Inc Common Stock",,6.06,5.68,8848642,62.0,75.0,-0.05,29.0
@@ -7252,7 +7252,7 @@ MEMS,MEMS,Matthews International Funds M,,,1.0,343,,,,31.0
 MEMX,MEMX,Matthews Emerging Markets ex C,,,1.62,4771,,,,88.0
 MENS,MENS,Jyong Biotech Ltd. Ordinary Sh,,0.28,5.23,215817,0.0,42.0,-0.03,83.0
 MEOH,MEOH,Methanex Corporation Common St,,3.26,2.67,2520654,27.0,96.0,0.02,62.0
-MERC,MERC,Mercer International Inc. Comm,,6.12,1.0,4099368,62.0,79.0,-0.29,2.0
+MERC,MERC,Mercer International Inc. Comm,,,1.0,4099368,,,,2.0
 MERPRK,MERPRK,Bank of America Corporation In,,,1.0,28864,,,,48.0
 MESH,MESH,Meshflow Acquisition Corp. Cla,,,1.0,8907,,,,50.0
 MESHU,MESHU,Meshflow Acquisition Corp. Uni,,,999.99,123,,,,100.0
@@ -7355,7 +7355,7 @@ MI,MI,NFT Limited,,13.03,1.0,1866108,93.0,100.0,53.32,42.0
 MIAC,MIAC,Meridian3 Industrials Acquisit,,,1.0,7056,,,,
 MIACU,MIACU,Meridian3 Industrials Acquisit,,,999.99,300,,,,
 MIACW,MIACW,Meridian3 Industrials Acquisit,,,1.27,2878,,,,
-MIAX,MIAX,"Miami International Holdings,",,7.07,5.78,7078612,70.0,75.0,-0.2,100.0
+MIAX,MIAX,"Miami International Holdings,",,7.07,5.78,7078612,69.0,75.0,-0.2,100.0
 MIC,MIC,Corgi MU 2x Daily ETF,,,1.04,17405,,,,
 MICC,MICC,The Magnum Ice Cream Company N,,1.43,10.64,8745105,3.0,45.0,-0.06,73.0
 MIDD,MIDD,Middleby,Industrials,3.29,2.29,1431737,28.0,0.0,-0.16,4.0
@@ -7427,7 +7427,7 @@ MLPD,MLPD,Global X MLP & Energy Infrastr,,,1.0,10049,,,,40.0
 MLPI,MLPI,NEOS MLP & Energy Infrastructu,,,1.0,69535,,,,48.0
 MLPR,MLPR,ETRACS Quarterly Pay 1.5X Leve,,0.0,1.0,115,0.0,29.0,-0.41,40.0
 MLPX,MLPX,Global X MLP & Energy Infrastr,,,1.76,976438,,,,92.0
-MLR,MLR,"Miller Industries, Inc.",,4.14,4.64,467516,39.0,96.0,0.14,50.0
+MLR,MLR,"Miller Industries, Inc.",,4.14,4.64,467516,40.0,96.0,0.14,50.0
 MLRG,MLRG,iShares MSCI USA ETF,,,1.0,35998,,,,
 MLSS,MLSS,"Milestone Scientific, Inc. Com",,0.11,1.0,100310,0.0,25.0,0.16,21.0
 MLTX,MLTX,MoonLake Immunotherapeutics Cl,,6.7,4.62,5701327,67.0,29.0,-0.29,46.0
@@ -7602,7 +7602,7 @@ MSIF,MSIF,"MSC Income Fund, Inc.",,0.95,2.32,428782,1.0,75.0,0.39,92.0
 MSIX,MSIX,Corgi MSI 2x Daily ETF,,,1.0,209,,,,
 MSLC,MSLC,Morgan Stanley Pathway Large C,,,1.0,2427,,,,50.0
 MSLE,MSLE,Satellos Bioscience Inc. Commo,,0.92,2.34,141602,1.0,100.0,0.34,67.0
-MSM,MSM,MSC Industrial Direct,Industrials,3.61,2.69,2017187,31.0,8.0,-0.18,12.0
+MSM,MSM,MSC Industrial Direct,Industrials,3.61,2.69,2017187,32.0,8.0,-0.18,12.0
 MSML,MSML,iShares MSCI USA Small-Cap ETF,,,1.51,7113,,,,
 MSMR,MSMR,McElhenny Sheffield Managed Ri,,,1.0,71,,,,50.0
 MSN,MSN,Emerson Radio Corp.,,0.29,1.21,61885,0.0,8.0,-0.43,40.0
@@ -7663,7 +7663,7 @@ MTGG,MTGG,Tidal Trust IV MayTech Global,,,16.76,14162,,,,
 MTGP,MTGP,WisdomTree Mortgage Plus Bond,,,1.0,26294,,,,25.0
 MTH,MTH,Meritage Homes Corporation,Consumer Discretionary,5.88,3.71,3786933,60.0,54.0,-0.05,29.0
 MTLS,MTLS,Materialise NV American Deposi,,0.56,2.35,330927,0.0,33.0,-0.27,33.0
-MTN,MTN,Vail Resorts,Consumer Discretionary,15.64,10.18,5572154,96.0,38.0,-0.18,75.0
+MTN,MTN,Vail Resorts,Consumer Discretionary,15.64,10.18,5572154,95.0,38.0,-0.18,75.0
 MTNB,MTNB,"Matinas BioPharma Holdings, In",,4.58,1.0,50958,44.0,71.0,-0.09,48.0
 MTNE,MTNE,CH4 Natural Solutions Corporat,,,1.0,282,,,,
 MTNEU,MTNEU,CH4 Natural Solutions Corporat,,,1.0,2,,,,38.0
@@ -7772,9 +7772,9 @@ MYN,MYN,BLACKROCK MUNIYIELD NEW YORK Q,,,1.0,76210,,,,48.0
 MYND,MYND,"Mynd.ai, Inc. American Deposit",,0.09,5.02,414223,0.0,96.0,8.49,71.0
 MYO,MYO,Myomo Inc.,,2.75,3.99,1101604,20.0,8.0,0.03,38.0
 MYPS,MYPS,"PLAYSTUDIOS, Inc. Class A Comm",,,1.0,14851,,,,15.0
-MYRG,MYRG,"MYR Group, Inc.",Industrials,4.23,2.03,658699,40.0,21.0,-0.02,4.0
+MYRG,MYRG,"MYR Group, Inc.",Industrials,4.23,2.03,658699,41.0,21.0,-0.02,4.0
 MYSE,MYSE,"Myseum.AI, Inc. Common Stock",,2.96,5.77,153562,23.0,38.0,-0.15,100.0
-MYSZ,MYSZ,"My Size, Inc. Common Stock",,4.14,1.53,54341,39.0,25.0,0.11,62.0
+MYSZ,MYSZ,"My Size, Inc. Common Stock",,4.14,1.53,54341,40.0,25.0,0.11,62.0
 MYX,MYX,Maywood Acquisition Corp. 2 Cl,,0.0,1.0,387,0.0,,-0.03,
 MYXXR,MYXXR,Maywood Acquisition Corp. 2 Ri,,0.0,1.0,27,0.0,,0.17,
 MYXXW,MYXXW,Maywood Acquisition Corp. 2 Wa,,0.05,63.24,5059,0.0,,-0.05,
@@ -7859,7 +7859,7 @@ NCLH,NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,17.14,4.05,78723
 NCLO,NCLO,Nuveen AA-BBB CLO ETF,,,1.0,8089,,,,29.0
 NCMI,NCMI,"National CineMedia, Inc. Commo",,6.67,5.55,6298334,67.0,4.0,-0.05,8.0
 NCNA,NCNA,NuCana plc American Depositary,,0.0,4.08,94253,0.0,0.0,-0.06,79.0
-NCNO,NCNO,"nCino, Inc. Common Stock",,16.06,12.34,16976028,96.0,58.0,-0.15,100.0
+NCNO,NCNO,"nCino, Inc. Common Stock",,16.11,12.34,16976028,96.0,58.0,-0.15,100.0
 NCO,NCO,Southern Cross Acquisition I C,,0.0,1.0,301,0.0,,-0.35,
 NCOOW,NCOOW,Southern Cross Acquisition I C,,0.02,999.99,2585,0.0,,-0.04,
 NCPB,NCPB,NuShares ETF Trust Nuveen Core,,,1.0,11084,,,,33.0
@@ -7901,7 +7901,7 @@ NELS,NELS,Nelson Select ETF,,,1.1,15520,,,,61.0
 NEM,NEM,Newmont,Materials,1.86,2.6,19285859,7.0,54.0,0.2,88.0
 NEMD,NEMD,Neuberger Emerging Markets Deb,,,1.0,4142,,,,38.0
 NEN,NEN,New England Realty Associates,,,1.0,166,,,,42.0
-NEO,NEO,"NeoGenomics Laboratories, Inc.",Health Care,10.04,8.55,12996604,84.0,67.0,-0.08,92.0
+NEO,NEO,"NeoGenomics Laboratories, Inc.",Health Care,10.04,8.55,12996604,85.0,67.0,-0.08,92.0
 NEOG,NEOG,Neogen,Health Care,4.75,3.24,10369894,47.0,25.0,-0.12,25.0
 NEON,NEON,Neonode Inc. Common Stock,,1.94,6.09,325655,8.0,4.0,-0.12,62.0
 NEOV,NEOV,NeoVolta Inc. Common Stock,,12.22,5.8,7213776,91.0,92.0,0.04,62.0
@@ -8002,13 +8002,13 @@ NJR,NJR,New Jersey Resources,Utilities,4.77,7.82,4856308,47.0,96.0,-0.02,100.0
 NJUL,NJUL,Innovator Growth-100 Power Buf,,,1.35,10902,,,,75.0
 NJUN,NJUN,Innovator Growth-100 Power Buf,,,1.0,1084,,,,31.0
 NKE,NKE,"Nike, Inc.",Consumer Discretionary,,3.9,82290318,,,,96.0
-NKLR,NKLR,Terra Innovatum Global N.V. Or,,1.9,8.69,2102171,7.0,88.0,0.17,100.0
+NKLR,NKLR,Terra Innovatum Global N.V. Or,,1.9,8.69,2102171,8.0,88.0,0.17,100.0
 NKSH,NKSH,"National Bankshares, Inc. Comm",,1.53,5.26,97406,4.0,79.0,-0.1,79.0
 NKTR,NKTR,Nektar Therapeutics Common Sto,,18.34,10.2,6275034,97.0,75.0,-0.1,88.0
 NKTX,NKTX,"Nkarta, Inc. Common Stock",,7.4,2.5,5302565,72.0,54.0,0.45,0.0
 NKX,NKX,Nuveen California AMT-Free Qua,,,1.06,215579,,,,71.0
 NL,NL,"NLI Holdings, Inc.",,0.19,4.79,90846,0.0,8.0,-0.31,75.0
-NLOP,NLOP,Net Lease Office Properties,,6.19,4.12,917388,63.0,96.0,0.09,50.0
+NLOP,NLOP,Net Lease Office Properties,,6.19,4.12,917388,62.0,96.0,0.09,50.0
 NLR,NLR,VanEck Uranium and Nuclear ETF,,,1.0,360529,,,,33.0
 NLSI,NLSI,NEOS Long/Short Equity Income,,,1.0,103,,,,45.0
 NLY,NLY,Annaly Capital Management,Financials,3.75,2.35,29572721,34.0,100.0,0.23,67.0
@@ -8044,7 +8044,7 @@ NMZRT,NMZRT,Nuveen Municipal High Income O,,,2.5,6425946,,,,
 NN,NN,NextNav Inc. Common Stock,,14.14,7.82,24030496,94.0,100.0,0.13,35.0
 NNBR,NNBR,"NN, Inc. Common Stock",,6.98,2.51,5762994,69.0,92.0,0.64,46.0
 NNDM,NNDM,Nano Dimension Ltd. American D,,5.03,7.45,9961560,51.0,38.0,0.04,83.0
-NNE,NNE,Nano Nuclear Energy Inc. Commo,,30.11,7.57,16168375,100.0,88.0,-0.03,62.0
+NNE,NNE,Nano Nuclear Energy Inc. Commo,,29.95,7.57,16168375,100.0,88.0,-0.03,62.0
 NNI,NNI,"Nelnet, Inc. Class A",,,4.8,609272,,,,88.0
 NNN,NNN,NNN Reit,Real Estate,4.13,2.93,8015136,39.0,92.0,0.09,12.0
 NNNN,NNNN,Anbio Biotechnology Class A Or,,,1.0,26927,,,,21.0
@@ -8103,7 +8103,7 @@ NRDY,NRDY,Nerdy Inc.,,,20.75,370313,,,,92.0
 NREF,NREF,"NexPoint Real Estate Finance,",,2.77,5.51,522609,20.0,96.0,0.22,12.0
 NREFPRA,NREFPRA,"NexPoint Real Estate Finance,",,,1.0,4417,,,,15.0
 NRES,NRES,DBX ETF Trust Xtrackers RREEF,,,3.65,778,,,,58.0
-NRG,NRG,NRG Energy,Utilities,2.85,1.15,5979419,20.0,75.0,-0.03,4.0
+NRG,NRG,NRG Energy,Utilities,2.85,1.15,5979419,21.0,75.0,-0.03,4.0
 NRGD,NRGD,MicroSectors U.S. Big Oil -3x,,,1.0,12117,,,,27.0
 NRGU,NRGU,MicroSectors U.S. Big Oil 3x L,,,1.0,8220,,,,48.0
 NRGV,NRGV,"Energy Vault Holdings, Inc.",,18.34,6.49,33826935,97.0,96.0,0.0,71.0
@@ -8130,7 +8130,7 @@ NSEP,NSEP,Innovator Growth-100 Power Buf,,,2.61,21335,,,,67.0
 NSI,NSI,Northern Lights Fund Trust IV,,,8.42,13075,,,,79.0
 NSIG,NSIG,North Square Growth Opportunit,,,8.63,24907,,,,
 NSIT,NSIT,"Insight Enterprises, Inc.",Industrials,2.98,2.14,858817,23.0,12.0,0.28,8.0
-NSLR,NSLR,Neostellar Capital Corp. Commo,,1.9,1.57,502612,7.0,,0.05,
+NSLR,NSLR,Neostellar Capital Corp. Commo,,1.9,1.57,502612,8.0,,0.05,
 NSLRL,NSLRL,Neostellar Capital Corp. 6.00%,,0.0,1.0,46,0.0,,-0.99,
 NSP,NSP,Insperity,Industrials,6.53,6.79,2487626,65.0,0.0,-0.16,88.0
 NSPR,NSPR,InspireMD Inc. Common Stock,,0.25,1.0,135050,0.0,96.0,5.01,42.0
@@ -8140,7 +8140,7 @@ NSTR,NSTR,NorthStar Earth & Space Enterp,,0.22,1.0,90066,0.0,,,
 NSTRWS,NSTRWS,NorthStar Earth & Space Enterp,,,1.0,300,,,,
 NSYS,NSYS,Nortech Systems Incorporated C,,0.04,1.0,1187,0.0,0.0,-0.18,42.0
 NTAL,NTAL,GraniteShares ETF Trust Granit,,,1.69,2575,,,,
-NTAP,NTAP,NetApp,Information Technology,4.36,4.68,8559922,42.0,0.0,-0.2,29.0
+NTAP,NTAP,NetApp,Information Technology,4.38,4.68,8559922,42.0,0.0,-0.2,29.0
 NTB,NTB,The Bank of N.T. Butterfield &,,1.75,3.13,700023,6.0,83.0,-0.16,62.0
 NTCL,NTCL,NETCLASS TECHNOLOGY INC Class,,,1.0,45248,,,,48.0
 NTCT,NTCT,"NETSCOUT Systems, Inc.",Information Technology,4.59,5.24,3259531,45.0,75.0,-0.03,75.0
@@ -8150,7 +8150,7 @@ NTHI,NTHI,"NeOnc Technologies Holdings, I",,3.47,4.69,1002187,30.0,100.0,0.32,62
 NTIC,NTIC,Northern Technologies Internat,,0.21,6.58,20246,0.0,50.0,1.24,96.0
 NTIP,NTIP,"Network-1 Technologies, Inc.",,0.15,3.02,33909,0.0,67.0,-0.47,79.0
 NTLA,NTLA,"Intellia Therapeutics, Inc. Co",,31.46,9.18,44158876,100.0,42.0,-0.02,38.0
-NTNX,NTNX,Nutanix,Information Technology,3.95,4.81,10699862,37.0,25.0,-0.1,62.0
+NTNX,NTNX,Nutanix,Information Technology,3.93,4.81,10699862,36.0,25.0,-0.1,62.0
 NTR,NTR,Nutrien Ltd. Common Shares,,,3.9,7520268,,,,88.0
 NTRA,NTRA,"Natera, Inc. Common Stock",,4.47,2.39,6485049,43.0,100.0,0.02,17.0
 NTRB,NTRB,Nutriband Inc. Common Stock,,0.81,5.28,98399,0.0,0.0,-0.36,25.0
@@ -8227,7 +8227,7 @@ NVDX,NVDX,T-Rex 2X Long NVIDIA Daily Tar,,,1.0,8111228,,,,46.0
 NVDY,NVDY,YieldMax NVDA Option Income St,,,1.0,3194016,,,,17.0
 NVEC,NVEC,NVE Corporation Common Stock,,12.86,6.18,622914,93.0,96.0,0.05,67.0
 NVG,NVG,Nuveen AMT-Free Municipal Cred,,,1.0,764267,,,,27.0
-NVGS,NVGS,NAVIGATOR HOLDINGS LTD.,,2.1,2.49,1368007,10.0,83.0,0.02,21.0
+NVGS,NVGS,NAVIGATOR HOLDINGS LTD.,,,2.49,1368007,,,,21.0
 NVIB,NVIB,Direxion NVDA Defined Income B,,,1.0,3296,,,,
 NVII,NVII,REX NVDA Growth & Income ETF,,,1.0,28552,,,,48.0
 NVIT,NVIT,YieldMax NVDA Performance & Di,,,1.0,2562,,,,28.0
@@ -8253,13 +8253,13 @@ NWAXWS,NWAXWS,New America Acquisition I Corp,,,1.13,48572,,,,47.0
 NWBI,NWBI,"Northwest Bancshares, Inc.",Financials,5.43,7.84,7956524,56.0,83.0,-0.13,83.0
 NWCL,NWCL,newcleo plc Ordinary Shares,,,6.96,1610584,,,,
 NWCLW,NWCLW,newcleo plc Warrants,,,4.41,114961,,,,
-NWE,NWE,"NorthWestern Energy Group, Inc",,2.64,1.83,1622530,18.0,21.0,-0.18,0.0
+NWE,NWE,"NorthWestern Energy Group, Inc",,,1.83,1622530,,,,0.0
 NWFL,NWFL,Norwood Financial Corp. Common,,1.22,2.3,133591,2.0,50.0,-0.12,12.0
 NWG,NWG,NatWest Group plc American Dep,,,1.0,658198,,,,50.0
 NWGL,NWGL,CL Workshop Group Limited Amer,,,1.0,27467,,,,46.0
 NWL,NWL,Newell Brands,Consumer Discretionary,9.3,6.16,39635567,81.0,21.0,-0.06,46.0
-NWN,NWN,NW Natural,Utilities,4.79,5.35,2014315,47.0,92.0,0.07,58.0
-NWPX,NWPX,"NWPX Infrastructure, Inc. Comm",,7.07,5.58,681248,70.0,71.0,-0.08,92.0
+NWN,NWN,NW Natural,Utilities,4.79,5.35,2014315,48.0,92.0,0.07,58.0
+NWPX,NWPX,"NWPX Infrastructure, Inc. Comm",,7.07,5.58,681248,69.0,71.0,-0.08,92.0
 NWS,NWS,News Corp (Class B),Communication Services,,2.17,3396224,,,,0.0
 NWSA,NWSA,News Corp (Class A),Communication Services,,1.97,10227014,,,,8.0
 NWTG,NWTG,"Newton Golf Company, Inc. Comm",,1.52,1.0,154249,4.0,100.0,0.04,15.0
@@ -8400,7 +8400,7 @@ OGS,OGS,One Gas,Utilities,7.55,6.29,4746341,73.0,92.0,0.02,42.0
 OGSP,OGSP,Obra High Grade Structured Pro,,,46.16,877,,,,71.0
 OHAC,OHAC,Oceanhawk Acquisition Corp. Cl,,,1.0,423,,,,
 OHI,OHI,Omega Healthcare Investors,Real Estate,4.85,6.21,14751544,48.0,88.0,-0.07,38.0
-OI,OI,"O-I Glass, Inc.",Materials,11.63,4.77,17902624,90.0,96.0,0.14,46.0
+OI,OI,"O-I Glass, Inc.",Materials,11.63,4.77,17902624,89.0,96.0,0.14,46.0
 OIA,OIA,INVESCO MUNICIPAL INCOME OPPOR,,,1.0,96743,,,,33.0
 OIG,OIG,Orion180 Insurance Group Inc.,,,2.79,568371,,,,
 OIH,OIH,VanEck Oil Services ETF,,,3.31,1079953,,,,58.0
@@ -8438,7 +8438,7 @@ OMCL,OMCL,Omnicell,Health Care,8.06,6.04,3705231,75.0,96.0,0.02,71.0
 OMDA,OMDA,"Omada Health, Inc. Common Stoc",,14.29,5.4,8867525,94.0,96.0,0.19,50.0
 OMER,OMER,Omeros Corporation Common Stoc,,19.18,17.04,14284312,98.0,38.0,0.25,83.0
 OMEX,OMEX,"Odyssey Marine Exploration, In",,7.2,7.99,169012,70.0,0.0,-0.91,75.0
-OMF,OMF,"OneMain Holdings, Inc.",,3.69,4.42,4259187,32.0,42.0,0.07,58.0
+OMF,OMF,"OneMain Holdings, Inc.",,3.69,4.42,4259187,33.0,42.0,0.07,58.0
 OMFL,OMFL,Invesco Russell 1000 Dynamic M,,,1.0,16619,,,,48.0
 OMFS,OMFS,Invesco Russell 2000 Dynamic M,,,1.0,2363,,,,48.0
 OMH,OMH,Ohmyhome Limited Class A Ordin,,2.85,1.0,634904,21.0,92.0,15.78,27.0
@@ -8478,23 +8478,23 @@ ONT,ONT,"Onterris, Inc.",,13.59,7.05,4777656,94.0,100.0,0.02,67.0
 ONTO,ONTO,Onto Innovation,Information Technology,5.82,2.09,2855979,60.0,92.0,-0.04,67.0
 ONTX,ONTX,Corgi ONTO 2x Daily ETF,,,1.0,11516,,,,32.0
 ONX,ONX,Tradr 2X Long ON Daily ETF,,,1.0,13107,,,,
-OOMA,OOMA,"Ooma, Inc. Common Stock",,6.95,8.55,1918348,69.0,100.0,0.11,100.0
+OOMA,OOMA,"Ooma, Inc. Common Stock",,6.9,8.55,1918348,68.0,100.0,0.11,100.0
 OOSP,OOSP,Obra Opportunistic Structured,,,5.7,32360,,,,75.0
 OPAD,OPAD,Offerpad Solutions Inc. Class,,10.32,11.46,530400,86.0,29.0,-0.04,79.0
 OPAL,OPAL,OPAL Fuels Inc. Class A Common,,,17.52,3152965,,,,92.0
 OPBK,OPBK,OP Bancorp Common Stock,,0.69,3.34,103260,0.0,0.0,-0.27,17.0
 OPCH,OPCH,Option Care Health,Health Care,3.98,1.86,5966217,37.0,0.0,-0.3,8.0
 OPEN,OPEN,Opendoor Technologies Inc Comm,,24.55,5.83,228329943,99.0,96.0,-0.01,79.0
-OPENL,OPENL,Opendoor Technologies Inc Seri,,0.26,1.07,2406784,0.0,83.0,0.1,4.0
-OPENW,OPENW,Opendoor Technologies Inc Seri,,0.37,1.83,3448069,0.0,96.0,0.15,9.0
-OPENZ,OPENZ,Opendoor Technologies Inc Seri,,0.31,1.0,2842735,0.0,83.0,0.04,0.0
+OPENL,OPENL,Opendoor Technologies Inc Seri,,,1.07,2406784,,,,4.0
+OPENW,OPENW,Opendoor Technologies Inc Seri,,,1.83,3448069,,,,9.0
+OPENZ,OPENZ,Opendoor Technologies Inc Seri,,,1.0,2842735,,,,0.0
 OPER,OPER,ClearShares Ultra-Short Maturi,,,3.77,10889,,,,92.0
 OPEX,OPEX,Tradr 2X Long OPEN Daily ETF,,,1.0,257805,,,,46.0
 OPFI,OPFI,OppFi Inc.,,,3.96,3827930,,,,29.0
 OPHC,OPHC,"OptimumBank Holdings, Inc.",,0.83,1.21,101307,0.0,92.0,-0.02,92.0
 OPHI,OPHI,CollPlant Biotechnologies Ltd,,2.79,3.23,357578,20.0,,,
 OPI,OPI,Office Properties Income Trust,,2.07,5.66,453387,10.0,38.0,0.45,71.0
-OPK,OPK,"OPKO Health, Inc. Common Stock",,4.63,8.34,34392894,46.0,88.0,-0.03,12.0
+OPK,OPK,"OPKO Health, Inc. Common Stock",,4.63,8.34,34392894,45.0,88.0,-0.03,12.0
 OPLN,OPLN,"OPENLANE, Inc.",Industrials,1.5,1.49,1816319,4.0,43.0,-0.1,19.0
 OPNW,OPNW,"OpenWorld, Inc. Common Stock",,0.68,1.0,105414,0.0,,,
 OPP,OPP,RiverNorth/DoubleLine Strategi,,,1.0,60094,,,,40.0
@@ -8538,7 +8538,7 @@ ORKA,ORKA,"Oruka Therapeutics, Inc. Commo",,10.82,6.82,7339650,87.0,67.0,-0.06,3
 ORKT,ORKT,Orangekloud Technology Inc. Cl,,0.77,1.0,45127,0.0,46.0,0.11,38.0
 ORLY,ORLY,O'Reilly Automotive,Consumer Discretionary,3.01,3.52,24146633,23.0,75.0,-0.02,67.0
 ORMP,ORMP,Oramed Pharmaceuticals Inc. Co,,3.35,12.19,1455770,29.0,100.0,0.02,100.0
-ORN,ORN,"Orion Group Holdings, Inc",,5.36,3.85,2179822,54.0,83.0,-0.11,38.0
+ORN,ORN,"Orion Group Holdings, Inc",,5.36,3.85,2179822,55.0,83.0,-0.11,38.0
 ORO,ORO,Arrow Valtoro ETF,,,1.0,15,,,,42.0
 ORR,ORR,EA Series Trust Militia Long/S,,,3.13,387696,,,,96.0
 ORRF,ORRF,"Orrstown Financial Services, I",,1.84,3.5,361644,7.0,21.0,-0.29,46.0
@@ -8559,7 +8559,7 @@ OSSL,OSSL,Defiance Daily Target 2X Long,,,1.0,4575,,,,
 OST,OST,"Ostin Technology Group Co., Lt",,,999.99,140434,,,,50.0
 OSTX,OSTX,OS Therapies Incorporated,,5.21,2.75,2725634,52.0,83.0,0.05,62.0
 OSUR,OSUR,"OraSure Technologies, Inc. Com",,3.86,4.48,2666228,35.0,4.0,-0.09,25.0
-OSW,OSW,OneSpaWorld Holdings Limited,Consumer Discretionary,5.22,4.58,5221195,52.0,38.0,-0.11,29.0
+OSW,OSW,OneSpaWorld Holdings Limited,Consumer Discretionary,5.22,4.58,5221195,53.0,38.0,-0.11,29.0
 OTAI,OTAI,Starlink AI Acquisition Corpor,,0.04,1.0,5642,0.0,,1.38,
 OTAIRT,OTAIRT,Starlink AI Acquisition Corpor,,,1.0,26526,,,,
 OTAIU,OTAIU,Starlink AI Acquisition Corpor,,,1.0,59,,,,50.0
@@ -8778,7 +8778,7 @@ PCPC,PCPC,Porter & Company Property & Ca,,,1.0,4495,,,,
 PCPI,PCPI,PIMCO ETF Trust PIMCO Inflatio,,,1.23,5336,,,,100.0
 PCPP,PCPP,Porter & Company Porter Portfo,,,1.0,4484,,,,
 PCQ,PCQ,Pimco California Municipal Inc,,,1.02,180247,,,,75.0
-PCRX,PCRX,"Pacira BioSciences, Inc.",Health Care,5.75,1.93,2307152,59.0,0.0,-0.71,4.0
+PCRX,PCRX,"Pacira BioSciences, Inc.",Health Care,,1.93,2307152,,,,4.0
 PCS,PCS,PGIM Corporate Bond 0-5 Year E,,,1.32,5053,,,,75.0
 PCSA,PCSA,"Processa Pharmaceuticals, Inc.",,0.7,1.0,19565,0.0,17.0,3.73,23.0
 PCSG,PCSG,Polen 5Perspectives Small-Mid,,,3.88,4892,,,,
@@ -8789,7 +8789,7 @@ PCTY,PCTY,Paylocity,Industrials,3.95,2.29,2054639,37.0,17.0,-0.31,8.0
 PCVX,PCVX,"Vaxcyte, Inc. Common Stock",,9.43,10.01,14928854,82.0,79.0,-0.14,50.0
 PCY,PCY,Invesco Emerging Markets Sover,,,1.0,20338,,,,42.0
 PCYO,PCYO,Pure Cycle Corporation Common,,1.6,6.08,386618,5.0,62.0,-0.17,38.0
-PD,PD,"PagerDuty, Inc.",,8.47,5.92,6662753,78.0,12.0,-0.13,96.0
+PD,PD,"PagerDuty, Inc.",,8.54,5.92,6662753,78.0,12.0,-0.13,96.0
 PDBA,PDBA,Invesco Actively Managed Excha,,,1.0,57834,,,,38.0
 PDBC,PDBC,Invesco Actively Managed Exch-,,,1.0,2156357,,,,48.0
 PDC,PDC,Perpetuals.com Ltd American De,,0.02,1.0,8440,0.0,58.0,0.25,45.0
@@ -8915,7 +8915,7 @@ PHO,PHO,Invesco Exchange-Traded Fund T,,,1.0,31691,,,,40.0
 PHOE,PHOE,Phoenix Asia Holdings Limited,,0.01,1.0,1318,0.0,21.0,0.19,33.0
 PHOS,PHOS,First Phosphate Corp. American,,,1.0,13004,,,,
 PHOX,PHOX,Aura AI Photonics ETF,,,1.13,6271,,,,
-PHR,PHR,"Phreesia, Inc.",,5.19,5.33,3220836,52.0,42.0,0.07,96.0
+PHR,PHR,"Phreesia, Inc.",,5.16,5.33,3220836,52.0,42.0,0.07,96.0
 PHUN,PHUN,"Phunware, Inc. Common Stock",,2.63,10.07,544701,18.0,29.0,-0.07,100.0
 PHVS,PHVS,Pharvaris N.V. Ordinary Shares,,3.35,4.27,2187750,29.0,92.0,0.09,79.0
 PHXEPR,PHXEPR,"Phoenix Energy One, LLC Series",,,1.0,3909,,,,48.0
@@ -8968,16 +8968,16 @@ PLA,PLA,GraniteShares ETF Trust Granit,,,1.0,719,,,,
 PLAB,PLAB,"Photronics, Inc.",Information Technology,6.95,4.4,4102746,69.0,62.0,-0.0,71.0
 PLAG,PLAG,Planet Green Holdings Corp.,,1.11,1.0,158619,2.0,79.0,-0.67,31.0
 PLAY,PLAY,"Dave & Buster's Entertainment,",,28.19,5.75,9818618,100.0,71.0,0.01,50.0
-PLBC,PLBC,Plumas Bancorp,,5.29,8.53,366952,53.0,100.0,0.13,96.0
+PLBC,PLBC,Plumas Bancorp,,5.29,8.53,366952,54.0,100.0,0.13,96.0
 PLBL,PLBL,Polibeli Group Ltd Class A Ord,,,1.61,371307,,,,29.0
 PLBY,PLBY,"Playboy, Inc. Common Stock",,2.01,2.33,2354525,9.0,62.0,-0.26,29.0
-PLCE,PLCE,"Children's Place, Inc. (The) C",,31.55,1.0,7016333,100.0,100.0,1.15,0.0
+PLCE,PLCE,"Children's Place, Inc. (The) C",,,1.0,7016333,,,,0.0
 PLCI,PLCI,Pelican Acquisition II Corpora,,0.02,1.0,2698,0.0,,-0.4,
 PLCIU,PLCIU,Pelican Acquisition II Corpora,,0.01,3.98,891,0.0,,0.0,
 PLD,PLD,Prologis,Real Estate,1.86,4.59,17364773,7.0,79.0,-0.06,88.0
 PLG,PLG,Platinum Group Metals LTD.,,7.21,8.45,9214848,71.0,100.0,0.42,100.0
 PLGI,PLGI,PL Growth and Income ETF,,,1.0,2235,,,,20.0
-PLGO,PLGO,Pelagos Insurance Capital Limi,,2.37,4.29,2286986,14.0,25.0,-0.34,17.0
+PLGO,PLGO,Pelagos Insurance Capital Limi,,2.37,4.29,2286986,15.0,25.0,-0.34,17.0
 PLIB,PLIB,Direxion PLTR Defined Income B,,,1.0,47,,,,
 PLMK,PLMK,Plum Acquisition Corp. IV Clas,,,1.0,241,,,,46.0
 PLMKU,PLMKU,Plum Acquisition Corp. IV Unit,,,1.0,95,,,,15.0
@@ -9124,7 +9124,7 @@ PQV,PQV,PGIM S&P 500 Quarterly Buffer,,,23.16,3358,,,,
 PQX,PQX,PGIM S&P 500 Quarterly Buffer,,,3.96,1252,,,,
 PQXV,PQXV,PGIM S&P 500 Quarterly Buffer,,,1.0,985,,,,
 PQXX,PQXX,PGIM S&P 500 Quarterly Buffer,,,2.87,4911,,,,
-PR,PR,Permian Resources,Energy,3.17,2.2,26610788,25.0,54.0,-0.06,42.0
+PR,PR,Permian Resources,Energy,3.17,2.2,26610788,26.0,54.0,-0.06,42.0
 PRAA,PRAA,"PRA Group, Inc. Common Stock",,2.5,1.09,941744,16.0,58.0,0.12,4.0
 PRAE,PRAE,PlanRock Equity Plus Alternati,,,1.0,1495,,,,17.0
 PRAM,PRAM,Defiance Memory & Photonics ET,,,1.98,57229,,,,
@@ -9243,7 +9243,7 @@ PSMD,PSMD,Pacer Swan SOS Moderate (Janua,,,13.07,5947,,,,83.0
 PSMJ,PSMJ,Pacer Swan SOS Moderate (July),,,21.71,4950,,,,92.0
 PSMO,PSMO,Pacer Swan SOS Moderate (Octob,,,1.0,4307,,,,25.0
 PSMR,PSMR,Pacer Swan SOS Moderate (April,,,12.72,2150,,,,92.0
-PSMT,PSMT,PriceSmart,Consumer Staples,5.36,8.29,1657580,54.0,25.0,-0.08,75.0
+PSMT,PSMT,PriceSmart,Consumer Staples,5.36,8.29,1657580,55.0,25.0,-0.08,75.0
 PSN,PSN,Parsons Corporation,Industrials,4.8,4.71,5063645,48.0,38.0,-0.09,75.0
 PSNL,PSNL,"Personalis, Inc. Common Stock",,6.7,3.11,7265960,67.0,8.0,-0.14,21.0
 PSNY,PSNY,Polestar Automotive Holding UK,,,7.49,2389953,,,,21.0
@@ -9305,7 +9305,7 @@ PUSA,PUSA,Powerus Corporation Common Sto,,2.48,5.47,4230996,16.0,,1.03,
 PUSH,PUSH,PGIM Ultra Short Municipal Bon,,,1.0,7429,,,,21.0
 PVAL,PVAL,Putnam Focused Large Cap Value,,,1.0,275101,,,,50.0
 PVEX,PVEX,TrueShares ConVequity ETF,,,1.19,13586,,,,73.0
-PVH,PVH,PVH Corp.,Consumer Discretionary,6.89,3.87,3178290,68.0,0.0,-0.35,33.0
+PVH,PVH,PVH Corp.,Consumer Discretionary,7.27,3.87,3178290,71.0,0.0,-0.35,33.0
 PVI,PVI,Invesco Floating Rate Municipa,,,1.75,16307,,,,75.0
 PVL,PVL,Permianville Royalty Trust,,,1.21,78198,,,,88.0
 PVLA,PVLA,"Palvella Therapeutics, Inc. Co",,16.39,7.31,2396198,96.0,88.0,-0.05,46.0
@@ -9379,7 +9379,7 @@ QCAP,QCAP,FT Vest Nasdaq-100 Conservativ,,,1.0,8072,,,,2.0
 QCJA,QCJA,FT Vest Nasdaq-100 Conservativ,,,1.0,5,,,,48.0
 QCJL,QCJL,FT Vest Nasdaq-100 Conservativ,,,1.07,4986,,,,79.0
 QCLN,QCLN,First Trust NASDAQ Clean Edge,,,1.09,142993,,,,67.0
-QCLS,QCLS,"Q/C Technologies, Inc. Common",,8.24,3.81,710061,77.0,8.0,-0.25,62.0
+QCLS,QCLS,"Q/C Technologies, Inc. Common",,8.24,3.81,710061,76.0,8.0,-0.25,62.0
 QCMD,QCMD,Direxion Shares ETF Trust Dire,,,1.0,9120,,,,27.0
 QCML,QCML,GraniteShares ETF Trust Granit,,,1.0,326062,,,,48.0
 QCMU,QCMU,Direxion Shares ETF Trust Dire,,,1.0,24311,,,,46.0
@@ -9729,16 +9729,16 @@ RFPRC,RFPRC,Regions Financial Corporation,,,1.0,8435,,,,23.0
 RFPRE,RFPRE,Regions Financial Corporation,,,1.0,6021,,,,48.0
 RFPRF,RFPRF,Regions Financial Corporation,,,1.82,189717,,,,88.0
 RFV,RFV,Invesco S&P MidCap 400 Pure Va,,,1.55,6863,,,,83.0
-RGA,RGA,Reinsurance Group of America,Financials,1.59,2.0,1031361,4.0,75.0,0.09,33.0
+RGA,RGA,Reinsurance Group of America,Financials,1.59,2.0,1031361,5.0,75.0,0.09,33.0
 RGC,RGC,Regencell Bioscience Holdings,,0.06,2.03,307404,0.0,0.0,-0.53,23.0
-RGCO,RGCO,RGC Resources Inc. Common Stoc,,0.89,9.73,92346,0.0,58.0,-0.18,92.0
+RGCO,RGCO,RGC Resources Inc. Common Stoc,,0.88,9.73,92346,0.0,58.0,-0.18,92.0
 RGEF,RGEF,Rockefeller Global Equity ETF,,,1.0,99,,,,50.0
 RGEN,RGEN,Repligen,Health Care,12.13,7.79,7750985,91.0,100.0,0.02,96.0
 RGLD,RGLD,Royal Gold,Materials,2.73,2.95,2307078,20.0,50.0,0.03,46.0
 RGLO,RGLO,Russell Investments Exchange T,,,1.0,24664,,,,38.0
 RGNT,RGNT,Regentis Biomaterials Ltd.,,0.61,1.0,31386,0.0,82.0,7.24,34.0
 RGNX,RGNX,REGENXBIO Inc. Common Stock,,14.75,7.53,9756069,95.0,88.0,0.02,58.0
-RGP,RGP,"Resources Connection, Inc. Com",,2.37,3.89,822938,14.0,8.0,0.06,54.0
+RGP,RGP,"Resources Connection, Inc. Com",,2.37,3.89,822938,15.0,8.0,0.06,54.0
 RGR,RGR,"Sturm, Ruger & Company, Inc.",,6.43,2.59,1027097,64.0,79.0,0.05,8.0
 RGS,RGS,Regis Corporation Common Stock,,1.57,1.49,39586,4.0,0.0,-0.11,0.0
 RGT,RGT,"Royce Global Trust, Inc.",,,1.0,9161,,,,40.0
@@ -9758,7 +9758,7 @@ RHTX,RHTX,RH Tactical Outlook ETF,,,1.0,13,,,,48.0
 RIBB,RIBB,Ribbon Acquisition Corp Class,,0.0,1.0,219,0.0,8.0,2.32,25.0
 RIBBR,RIBBR,Ribbon Acquisition Corp Rights,,0.22,4.46,10924,0.0,75.0,-0.09,29.0
 RIBBU,RIBBU,Ribbon Acquisition Corp Unit,,0.02,1.0,775,0.0,88.0,2.33,27.0
-RICK,RICK,"RCI Hospitality Holdings, Inc.",,8.24,13.63,629857,77.0,0.0,-0.14,42.0
+RICK,RICK,"RCI Hospitality Holdings, Inc.",,8.24,13.63,629857,76.0,0.0,-0.14,42.0
 RIET,RIET,Hoya Capital High Dividend Yie,,,1.0,21274,,,,48.0
 RIFR,RIFR,Russell Investments Exchange T,,,1.0,3729,,,,10.0
 RIG,RIG,Transocean LTD.,,27.85,7.89,311036942,100.0,92.0,0.04,92.0
@@ -9814,13 +9814,13 @@ RL,RL,Ralph Lauren Corporation,Consumer Discretionary,,3.17,2218513,,,,21.0
 RLAY,RLAY,"Relay Therapeutics, Inc. Commo",,20.21,15.1,44645590,98.0,96.0,-0.04,79.0
 RLGT,RLGT,"Radiant Logistics, Inc.",,1.1,2.31,514859,1.0,33.0,-0.21,15.0
 RLI,RLI,RLI Corp.,Financials,8.02,9.3,7359900,75.0,67.0,-0.16,79.0
-RLJ,RLJ,RLJ Lodging Trust,,5.61,3.96,8548018,57.0,0.0,-0.24,4.0
+RLJ,RLJ,RLJ Lodging Trust,,5.61,3.96,8548018,58.0,0.0,-0.24,4.0
 RLJPRA,RLJPRA,RLJ Lodging Trust $1.95 Series,,,2.19,53839,,,,73.0
 RLMD,RLMD,"Relmada Therapeutics, Inc. Com",,13.41,8.89,14308359,94.0,96.0,0.07,83.0
 RLTY,RLTY,Cohen & Steers Real Estate Opp,,,1.0,30652,,,,50.0
 RLX,RLX,RLX Technology Inc. American D,,0.6,6.88,9310035,0.0,96.0,0.15,100.0
 RLY,RLY,State Street Multi-Asset Real,,,1.0,59628,,,,42.0
-RLYB,RLYB,Rallybio Corporation Common St,,0.65,1.0,35127,0.0,0.0,-0.29,17.0
+RLYB,RLYB,Rallybio Corporation Common St,,,1.0,35127,,,,17.0
 RM,RM,REGIONAL MANAGEMENT CORP,,4.08,3.72,365024,39.0,71.0,0.06,17.0
 RMBC,RMBC,Corgi RMBS 2x Daily ETF,,,7.98,1764,,,,
 RMBI,RMBI,Richmond Mutual Bancorporation,,2.55,10.66,427722,17.0,88.0,-0.07,62.0
@@ -10071,7 +10071,7 @@ SAGUU,SAGUU,Shreya Acquisition Group Units,,,1.0,100,,,,
 SAGUWS,SAGUWS,Shreya Acquisition Group Redee,,,33.18,210678,,,,
 SAH,SAH,"Sonic Automotive, Inc.",Consumer Discretionary,,11.87,2660853,,,,92.0
 SAIA,SAIA,Saia,Industrials,4.17,3.28,1111253,40.0,8.0,-0.06,54.0
-SAIC,SAIC,Science Applications Intl Corp,Industrials,5.16,5.28,2161525,52.0,21.0,-0.11,62.0
+SAIC,SAIC,Science Applications Intl Corp,Industrials,5.15,5.28,2161525,52.0,21.0,-0.11,62.0
 SAIH,SAIH,SAIHEAT Limited Class A Ordina,,,1.0,5088,,,,25.0
 SAIHW,SAIHW,SAIHEAT Limited Warrant,,,5.47,7356,,,,67.0
 SAIL,SAIL,"SailPoint, Inc. Common Stock",,3.9,5.18,22292093,36.0,88.0,-0.15,38.0
@@ -10133,7 +10133,7 @@ SBRA,SBRA,Sabra Health Care REIT,Real Estate,8.37,6.85,21925901,77.0,25.0,0.1,8.
 SBS,SBS,COMPANHIA DE SANEAMENTO B SICO,,2.84,1.52,19893536,20.0,88.0,0.52,17.0
 SBSI,SBSI,"Southside Bancshares, Inc.",Financials,3.28,4.71,976298,27.0,79.0,-0.0,8.0
 SBSW,SBSW,Sibanye-Stillwater American De,,0.3,1.67,8631347,0.0,8.0,0.04,21.0
-SBUX,SBUX,Starbucks,Consumer Discretionary,4.58,6.84,52242079,44.0,100.0,0.24,83.0
+SBUX,SBUX,Starbucks,Consumer Discretionary,4.58,6.84,52242079,45.0,100.0,0.24,83.0
 SBXE,SBXE,SilverBox Corp V,,,1.0,91,,,,47.0
 SBXEU,SBXEU,"SilverBox Corp V. Units, each",,,999.99,8898,,,,93.0
 SBXEWS,SBXEWS,SilverBox Corp V Redeemable wa,,,1.35,3566,,,,21.0
@@ -10185,7 +10185,7 @@ SCHWPRJ,SCHWPRJ,The Charles Schwab Corporation,,,1.0,63115,,,,48.0
 SCHX,SCHX,Schwab U.S. Large- Cap ETF,,,1.0,2898324,,,,50.0
 SCHY,SCHY,Schwab International Dividend,,,1.0,161823,,,,33.0
 SCHZ,SCHZ,Schwab US Aggregate Bond ETF,,,1.0,740090,,,,50.0
-SCI,SCI,Service Corp Intl,Consumer Discretionary,4.03,3.3,5493295,38.0,58.0,0.21,8.0
+SCI,SCI,Service Corp Intl,Consumer Discretionary,4.03,3.3,5493295,39.0,58.0,0.21,8.0
 SCII,SCII,SC II Acquisition Corp. Class,,,1.0,862,,,,50.0
 SCIIR,SCIIR,SC II Acquisition Corp. Rights,,,999.99,15135,,,,97.0
 SCIIU,SCIIU,SC II Acquisition Corp. Units,,,999.99,262,,,,100.0
@@ -10234,7 +10234,7 @@ SDCI,SDCI,USCF SummerHaven Dynamic Commo,,,1.0,24434,,,,29.0
 SDCP,SDCP,Virtus Newfleet Short Duration,,,14.19,4088,,,,42.0
 SDD,SDD,ProShares UltraShort SmallCap6,,,1.09,2101,,,,54.0
 SDEM,SDEM,Global X MSCI SuperDividend Em,,,1.0,2063,,,,25.0
-SDEV,SDEV,Stablecoin Development Corpora,,4.32,1.08,3161569,41.0,86.0,-0.08,43.0
+SDEV,SDEV,Stablecoin Development Corpora,,4.32,1.08,3161569,42.0,86.0,-0.08,43.0
 SDFI,SDFI,AB Short Duration Income ETF,,,1.2,11544,,,,83.0
 SDG,SDG,iShares Trust iShares MSCI Glo,,,1.0,671,,,,31.0
 SDGR,SDGR,"Schrödinger, Inc.",Health Care,,6.06,10327372,,,,21.0
@@ -10328,7 +10328,7 @@ SFNC,SFNC,Simmons First National Corporation,Financials,6.19,5.65,8919977,62.0,1
 SFPRB,SFPRB,Stifel Financial Corp. Deposit,,,1.0,10093,,,,25.0
 SFPRC,SFPRC,Stifel Financial Corp. Deposit,,,1.0,633,,,,50.0
 SFPRD,SFPRD,Stifel Financial Corp. Deposit,,,1.0,11947,,,,44.0
-SFST,SFST,"Southern First Bancshares, Inc",,3.93,4.59,373004,36.0,75.0,-0.11,88.0
+SFST,SFST,"Southern First Bancshares, Inc",,3.93,4.59,373004,37.0,75.0,-0.11,88.0
 SFTX,SFTX,Horizon International Managed,,,1.0,24685,,,,50.0
 SFTY,SFTY,Horizon Managed Risk ETF,,,1.0,2360,,,,48.0
 SFWL,SFWL,Shengfeng Development Limited,,,1.0,12532,,,,8.0
@@ -10410,7 +10410,7 @@ SIEB,SIEB,Siebert Financial Corp. Common,,0.34,10.44,145202,0.0,0.0,-0.22,46.0
 SIF,SIF,"SIFCO Industries, Inc.",,3.88,2.91,242612,35.0,67.0,-0.19,83.0
 SIFI,SIFI,Harbor Ares Systematic Multi-S,,,1.0,21,,,,42.0
 SIFY,SIFY,Sify Technologies Limited Amer,,0.08,12.46,338610,0.0,4.0,-0.15,79.0
-SIG,SIG,Signet Jewelers,Consumer Discretionary,10.69,6.08,4095892,87.0,0.0,-0.26,29.0
+SIG,SIG,Signet Jewelers,Consumer Discretionary,11.03,6.08,4095892,88.0,0.0,-0.26,29.0
 SIGA,SIGA,SIGA Technologies Inc. Common,,5.55,6.84,3991525,57.0,100.0,0.11,54.0
 SIGI,SIGI,Selective Insurance Group,Financials,3.48,4.04,2054558,30.0,88.0,0.11,69.0
 SIGIP,SIGIP,"Selective Insurance Group, Inc",,0.0,1.0,1064,0.0,4.0,-0.58,40.0
@@ -10428,7 +10428,7 @@ SIMAW,SIMAW,SIM Acquisition Corp. I Warran,,,999.99,221,,,,100.0
 SIMO,SIMO,Silicon Motion Technology Corp,,0.98,1.22,1309408,1.0,75.0,-0.15,67.0
 SIMX,SIMX,Corgi SIMO 2x Daily ETF,,,1.0,4045,,,,
 SIND,SIND,Sinda Ltd.,,0.25,4.25,395559,0.0,,1.03,
-SINT,SINT,"SiNtx Technologies, Inc. Commo",,2.05,4.0,155212,9.0,33.0,0.56,33.0
+SINT,SINT,"SiNtx Technologies, Inc. Commo",,2.05,4.0,155212,10.0,33.0,0.56,33.0
 SIO,SIO,Touchstone Strategic Income ET,,,1.0,5027,,,,46.0
 SION,SION,"Sionna Therapeutics, Inc. Comm",,9.6,5.67,4341265,83.0,79.0,0.14,25.0
 SIOO,SIOO,VistaShares Target 15 S&P 100,,,1.68,113419,,,,77.0
@@ -10454,7 +10454,7 @@ SJ,SJ,Scienjoy Holding Corporation C,,,1.0,22213,,,,31.0
 SJB,SJB,ProShares Short High Yield,,,1.85,380239,,,,96.0
 SJCP,SJCP,Manager Directed Portfolios Sa,,,1.0,17,,,,27.0
 SJLD,SJLD,SanJac Alpha Low Duration ETF,,,40.0,1040,,,,62.0
-SJM,SJM,J.M. Smucker Company (The),Consumer Staples,3.68,2.99,3939171,32.0,4.0,-0.07,29.0
+SJM,SJM,J.M. Smucker Company (The),Consumer Staples,3.68,2.99,3939171,33.0,4.0,-0.07,29.0
 SJNK,SJNK,State Street SPDR Bloomberg Sh,,,1.0,1762272,,,,40.0
 SJT,SJT,San Juan Basin Royalty Trust U,,,5.09,1543582,,,,42.0
 SK,SK,Corgi SK hynix 2x Daily ETF,,,1.0,398760,,,,
@@ -10467,7 +10467,7 @@ SKHU,SKHU,ProShares Ultra SK hynix,,,1.0,39059,,,,
 SKHX,SKHX,Leverage Shares 2X Long SK Hyn,,,1.0,2500964,,,,
 SKHY,SKHY,SK hynix Inc. American Deposit,,,1.74,38699064,,,,
 SKHZ,SKHZ,Leverage Shares 1X Short SK Hy,,,1.0,73868,,,,
-SKIL,SKIL,Skillsoft Corp.,,4.14,5.35,376833,39.0,0.0,-0.14,50.0
+SKIL,SKIL,Skillsoft Corp.,,4.14,5.35,376833,40.0,0.0,-0.14,50.0
 SKIN,SKIN,SkinHealth Systems Inc. Class,,5.01,3.36,327689,51.0,,,4.0
 SKM,SKM,"SK Telecom Co., Ltd. American",,1.06,1.07,2266392,1.0,50.0,0.37,17.0
 SKOR,SKOR,FlexShares Trust Northern Trus,,,1.0,18758,,,,48.0
@@ -10633,7 +10633,7 @@ SNN,SNN,Smith & Nephew plc,,0.5,2.33,4391726,0.0,71.0,-0.06,8.0
 SNOA,SNOA,"Sonoma Pharmaceuticals, Inc. C",,1.46,1.0,74055,3.0,71.0,-0.55,29.0
 SNOU,SNOU,T-REX 2X Long SNOW Daily Targe,,,1.22,20607,,,,83.0
 SNOV,SNOV,FT Vest U.S. Small Cap Moderat,,,1.39,6920,,,,58.0
-SNOW,SNOW,Snowflake Inc.,,4.98,3.66,17558070,50.0,50.0,-0.02,67.0
+SNOW,SNOW,Snowflake Inc.,,4.93,3.66,17558070,50.0,50.0,-0.02,67.0
 SNOY,SNOY,YieldMax SNOW Option Income St,,,1.69,136607,,,,71.0
 SNPD,SNPD,Xtrackers S&P Dividend Aristoc,,,1.41,813,,,,54.0
 SNPE,SNPE,Xtrackers S&P 500 Scored & Scr,,,1.0,55265,,,,44.0
@@ -10716,7 +10716,7 @@ SPBO,SPBO,State Street SPDR Portfolio Co,,,3.26,2595308,,,,96.0
 SPBU,SPBU,AllianzIM Buffer15 Uncapped Al,,,1.0,9396,,,,42.0
 SPBW,SPBW,AllianzIM Buffer20 Allocation,,,2.12,29664,,,,75.0
 SPBX,SPBX,AllianzIM 6 Month Buffer10 All,,,1.0,12476,,,,23.0
-SPCB,SPCB,"SuperCom, Ltd. Ordinary Shares",,3.69,1.74,197887,32.0,96.0,0.37,58.0
+SPCB,SPCB,"SuperCom, Ltd. Ordinary Shares",,3.69,1.74,197887,33.0,96.0,0.37,58.0
 SPCE,SPCE,"Virgin Galactic Holdings, Inc.",,27.9,4.41,42312582,100.0,100.0,0.15,54.0
 SPCF,SPCF,ProShares Ultra SpaceX,,,1.0,354395,,,,
 SPCG,SPCG,Tradr 2X Short SpaceX Daily ET,,,1.0,174726,,,,
@@ -10783,7 +10783,7 @@ SPRU,SPRU,Spruce Power Holding Corporati,,4.55,6.72,878522,44.0,75.0,0.01,17.0
 SPRX,SPRX,Listed Funds Trust Spear Alpha,,,1.0,102606,,,,31.0
 SPRY,SPRY,"ARS Pharmaceuticals, Inc. Comm",,19.14,6.71,19238469,98.0,4.0,-0.09,0.0
 SPSB,SPSB,State Street SPDR Portfolio Sh,,,1.22,4745283,,,,29.0
-SPSC,SPSC,"SPS Commerce, Inc.",Information Technology,6.94,4.8,2459419,69.0,33.0,-0.13,50.0
+SPSC,SPSC,"SPS Commerce, Inc.",Information Technology,6.94,4.8,2459419,68.0,33.0,-0.13,50.0
 SPSK,SPSK,SP Funds Dow Jones Global Suku,,,1.0,32108,,,,46.0
 SPSM,SPSM,State Street SPDR Portfolio S&,,,1.0,678222,,,,42.0
 SPT,SPT,"Sprout Social, Inc Class A Com",,,3.94,3708019,,,,58.0
@@ -10861,7 +10861,7 @@ SRPT,SRPT,Sarepta Therapeutics,Health Care,18.3,10.04,19626505,97.0,12.0,-0.14,9
 SRRK,SRRK,Scholar Rock Holding Corporati,,18.99,15.58,23169494,98.0,96.0,0.02,67.0
 SRS,SRS,ProShares UltraShort Real Esta,,,3.13,33292,,,,62.0
 SRTA,SRTA,"Strata Critical Medical, Inc.",,3.97,2.2,3548809,37.0,0.0,-0.18,0.0
-SRTM,SRTM,Stratum Holdings Corp. Common,,4.24,1.0,140707,41.0,,,
+SRTM,SRTM,Stratum Holdings Corp. Common,,21.44,1.0,140707,99.0,,,
 SRTS,SRTS,"Sensus Healthcare, Inc. Common",,2.14,1.0,351490,11.0,54.0,0.54,0.0
 SRTY,SRTY,ProShares UltraPro Short Russe,,,1.0,223631,,,,50.0
 SRV,SRV,NXG Cushing Midstream Energy F,,,1.0,84417,,,,29.0
@@ -10894,7 +10894,7 @@ SSPY,SSPY,Stratified LargeCap Index ETF,,,2.28,4955,,,,38.0
 SSRM,SSRM,SSR Mining Inc. Common Stock,,3.88,2.8,7734512,35.0,33.0,-0.04,42.0
 SSS,SSS,CYBER HORNET Trust S&P 500 and,,,1.37,37,,,,68.0
 SST,SST,"System1, Inc.",,,1.53,279071,,,,42.0
-SSTI,SSTI,"SoundThinking, Inc. Common Sto",,1.07,1.02,141566,1.0,0.0,-0.51,4.0
+SSTI,SSTI,"SoundThinking, Inc. Common Sto",,,1.02,141566,,,,4.0
 SSTK,SSTK,"SHUTTERSTOCK, INC.",,5.07,1.61,1880210,51.0,71.0,-0.31,12.0
 SSUS,SSUS,Day Hagan Smart Sector ETF,,,1.0,2803,,,,50.0
 SSXU,SSXU,Day Hagan Smart Sector Interna,,,1.0,374,,,,29.0
@@ -10932,7 +10932,7 @@ STLA,STLA,Stellantis N.V.,,6.48,4.56,187780374,65.0,100.0,0.05,58.0
 STLD,STLD,Steel Dynamics,Materials,2.52,3.91,3588533,16.0,12.0,-0.11,83.0
 STLL,STLL,Leverage Shares 2X Long STRL D,,,1.38,292623,,,,
 STLN,STLN,"Starling Oncology, Inc. Common",,6.03,1.0,6154529,61.0,,-0.09,
-STLNW,STLNW,"Starling Oncology, Inc. Warran",,0.0,1.0,327,0.0,,-0.96,
+STLNW,STLNW,"Starling Oncology, Inc. Warran",,,1.0,327,,,,
 STLR,STLR,Stellar ETF,,,1.11,3393,,,,62.0
 STLU,STLU,2x Stellar ETF,,,1.0,1956,,,,50.0
 STM,STM,STMicroelectronics N.V.,,1.3,1.06,11549287,3.0,46.0,-0.26,29.0
@@ -10965,7 +10965,7 @@ STTPRG,STTPRG,State Street Corporation Depos,,,1.0,36851,,,,31.0
 STUB,STUB,"StubHub Holdings, Inc.",,,3.34,28950311,,,,12.0
 STVN,STVN,Stevanato Group S.p.A.,,0.17,1.0,524880,0.0,0.0,-0.52,0.0
 STWD,STWD,Starwood Property Trust,Financials,5.76,2.75,20969920,59.0,92.0,-0.1,4.0
-STX,STX,Seagate Technology,Information Technology,3.79,1.44,8698195,34.0,46.0,0.25,15.0
+STX,STX,Seagate Technology,Information Technology,3.79,1.44,8698195,35.0,46.0,0.25,15.0
 STXD,STXD,Strive 1000 Dividend Growth ET,,,1.61,6777,,,,46.0
 STXE,STXE,Strive Emerging Markets Ex-Chi,,,1.0,3592,,,,44.0
 STXF,STXF,Strive 500 ETF,,,1.05,56437,,,,
@@ -10982,7 +10982,7 @@ STZ,STZ,Constellation Brands,Consumer Staples,,3.55,8233369,,,,38.0
 SU,SU,"Suncor Energy, Inc.",,0.96,2.32,11435443,1.0,46.0,-0.14,42.0
 SUB,SUB,iShares Short-Term National Mu,,,1.0,109082,,,,46.0
 SUGP,SUGP,SU Group Holdings Limited Clas,,0.21,1.0,3190,0.0,0.0,-0.99,31.0
-SUI,SUI,Sun Communities,Real Estate,6.05,6.03,7216690,62.0,100.0,0.04,100.0
+SUI,SUI,Sun Communities,Real Estate,6.05,6.03,7216690,61.0,100.0,0.04,100.0
 SUIG,SUIG,Sui Group Holdings Limited Com,,1.0,1.48,768872,1.0,42.0,-0.05,46.0
 SUIL,SUIL,2x Sui ETF,,,1.0,41943,,,,
 SUIS,SUIS,Canary Staked SUIS ETF Shares,,0.47,2.91,5347,0.0,94.0,-0.36,100.0
@@ -11034,7 +11034,7 @@ SVXY,SVXY,ProShares Short VIX Short-Term,,0.23,1.0,377349,0.0,4.0,-0.02,50.0
 SW,SW,Smurfit Westrock,Materials,4.51,4.71,23678266,43.0,38.0,-0.1,42.0
 SWAG,SWAG,"Stran & Company, Inc. Common S",,0.04,1.0,6881,0.0,21.0,-0.48,40.0
 SWAN,SWAN,Amplify BlackSwan Growth & Tre,,,1.52,12311,,,,75.0
-SWBI,SWBI,"Smith & Wesson Brands, Inc. Co",,4.15,2.26,1860010,40.0,29.0,-0.17,4.0
+SWBI,SWBI,"Smith & Wesson Brands, Inc. Co",,3.45,2.26,1860010,30.0,29.0,-0.17,4.0
 SWIM,SWIM,"Latham Group, Inc. Common Stoc",,2.8,2.67,3292603,20.0,38.0,-0.15,8.0
 SWK,SWK,Stanley Black & Decker,Industrials,5.66,3.65,8417245,58.0,100.0,0.16,50.0
 SWKS,SWKS,Skyworks Solutions,Information Technology,9.32,4.54,21895609,82.0,42.0,-0.21,33.0
@@ -11073,7 +11073,7 @@ SZZLR,SZZLR,Sizzle Acquisition Corp. II Ri,,,5.13,37962,,,,71.0
 SZZLU,SZZLU,Sizzle Acquisition Corp. II Un,,,1.0,154,,,,21.0
 T,T,AT&T,Communication Services,2.13,3.29,143512020,11.0,100.0,0.15,88.0
 TABD,TABD,Transamerica Bond Active ETF,,,1.0,5913,,,,33.0
-TAC,TAC,TransAlta Corporation,,4.33,8.23,12833488,41.0,83.0,-0.1,88.0
+TAC,TAC,TransAlta Corporation,,4.33,8.23,12833488,42.0,83.0,-0.1,88.0
 TACH,TACH,Titan Acquisition Corp. Class,,,1.0,397,,,,46.0
 TACHW,TACHW,Titan Acquisition Corp. Warran,,,7.46,13371,,,,92.0
 TACK,TACK,Fairlead Tactical Sector ETF,,,1.0,2606,,,,38.0
@@ -11096,7 +11096,7 @@ TALV,TALV,Transamerica Large Value Activ,,,1.0,3242,,,,24.0
 TAN,TAN,Invesco Solar ETF,,,1.0,2294608,,,,15.0
 TANH,TANH,Tantech Holdings Ltd. Class A,,1.17,1.0,72577,2.0,21.0,0.47,15.0
 TAOP,TAOP,Taoping Inc. Ordinary Shares,,0.34,1.0,32316,0.0,38.0,-0.26,25.0
-TAOX,TAOX,Tao Synergies Inc. Common Stoc,,5.36,3.07,431552,54.0,62.0,-0.37,62.0
+TAOX,TAOX,Tao Synergies Inc. Common Stoc,,5.36,3.07,431552,55.0,62.0,-0.37,62.0
 TAOZ,TAOZ,Thornburg American Opportuniti,,,1.57,1762,,,,71.0
 TAP,TAP,Molson Coors Beverage Company,,,5.44,22979938,,,,21.0
 TAPA,TAPA,Molson Coors Beverage Company,,,1.0,636,,,,12.0
@@ -11234,7 +11234,7 @@ TENPRF,TENPRF,Tsakos Energy Navigation Limit,,,1.0,1153,,,,38.0
 TENX,TENX,"Tenax Therapeutics, Inc. Commo",,12.28,4.4,5590606,92.0,83.0,-0.22,92.0
 TEO,TEO,Telecom Argentina S.A.,,,1.0,357875,,,,35.0
 TEQI,TEQI,T. Rowe Price Equity Income ET,,,2.31,33830,,,,96.0
-TER,TER,Teradyne,Information Technology,4.85,1.63,7577612,48.0,71.0,-0.12,29.0
+TER,TER,Teradyne,Information Technology,4.85,1.63,7577612,49.0,71.0,-0.12,29.0
 TERC,TERC,Corgi TER 2x Daily ETF,,,1.0,132,,,,
 TERG,TERG,Themes ETF Trust Leverage Shar,,,1.0,37008,,,,48.0
 TESC,TESC,Corgi TSLA 2x Daily ETF,,,1.0,123,,,,
@@ -11298,7 +11298,7 @@ THMR,THMR,THOR AdaptiveRisk Dynamic ETF,,,1.0,973,,,,43.0
 THMZ,THMZ,Lazard Active ETF Trust Lazard,,,1.0,3577,,,,31.0
 THNQ,THNQ,ROBO Global Artificial Intelli,,,1.0,9983,,,,19.0
 THNR,THNR,Amplify Weight Loss Drug & Tre,,,1.0,492,,,,19.0
-THO,THO,Thor Industries,Consumer Discretionary,9.49,4.89,4900675,82.0,67.0,-0.09,25.0
+THO,THO,Thor Industries,Consumer Discretionary,9.49,4.89,4900675,83.0,67.0,-0.09,25.0
 THOR,THOR,Thornburg Premium Income Build,,,5.98,368759,,,,
 THQ,THQ,abrdn Healthcare Opportunities,,,1.0,12690,,,,29.0
 THRM,THRM,Gentherm Incorporated,Consumer Discretionary,5.96,4.16,3127732,60.0,96.0,0.47,75.0
@@ -11312,7 +11312,7 @@ THY,THY,Toews Agility Shares Dynamic T,,,1.0,476,,,,27.0
 THYF,THYF,T. Rowe Price U.S. High Yield,,,1.28,27449,,,,88.0
 THYM,THYM,T. Rowe Price Exchange-Traded,,,1.0,421,,,,40.0
 THYP,THYP,21shares Hyperliquid Staking E,,1.67,1.0,29616,5.0,25.0,1.92,33.0
-TIC,TIC,"TIC Solutions, Inc",,8.08,6.89,17634276,75.0,83.0,-0.16,50.0
+TIC,TIC,"TIC Solutions, Inc",,8.08,6.89,17634276,76.0,83.0,-0.16,50.0
 TIER,TIER,T. Rowe Price International Eq,,,1.0,6427,,,,25.0
 TIGO,TIGO,Millicom International Cellula,,2.39,2.6,4032602,15.0,79.0,0.52,50.0
 TIGR,TIGR,UP Fintech Holding Ltd America,,,3.12,7217977,,,,62.0
@@ -11345,7 +11345,7 @@ TISI,TISI,"Team, Inc.",,2.13,2.09,98151,11.0,100.0,0.36,50.0
 TITN,TITN,Titan Machinery Inc. Common St,,4.57,7.33,1076480,44.0,83.0,-0.02,96.0
 TJGC,TJGC,TJGC Group Limited Class A Ord,,1.57,999.99,240356,4.0,70.0,-0.19,95.0
 TJUN,TJUN,FT Vest Emerging Markets Buffe,,,2.3,3005,,,,25.0
-TJX,TJX,TJX Companies,Consumer Discretionary,1.57,2.46,17246242,4.0,67.0,-0.05,46.0
+TJX,TJX,TJX Companies,Consumer Discretionary,1.58,2.46,17246242,4.0,67.0,-0.05,46.0
 TK,TK,Teekay Corporation Ltd.,,3.67,6.47,3155070,32.0,67.0,0.03,83.0
 TKC,TKC,TURKCELL ILETISIM HIZMETLERI A,,,2.81,4925549,,,,100.0
 TKLF,TKLF,"Tokyo Lifestyle Co., Ltd. Amer",,0.34,29.61,143075,0.0,33.0,0.05,83.0
@@ -11480,7 +11480,7 @@ TPAY,TPAY,Roundhill S&P 500 Target 10 Ma,,,1.0,64,,,,15.0
 TPB,TPB,"Turning Point Brands, Inc.",,16.3,7.48,3240600,96.0,96.0,0.02,83.0
 TPC,TPC,Tutor Perini Corporation,Industrials,3.42,1.81,1798572,30.0,100.0,0.9,4.0
 TPC,TPC,Tutor Perini Corporation,Industrials,0.03,1.81,1798572,0.0,0.0,-0.99,4.0
-TPCS,TPCS,TechPrecision Corporation Comm,,0.15,1.0,14785,0.0,58.0,-0.05,46.0
+TPCS,TPCS,TechPrecision Corporation Comm,,0.14,1.0,14785,0.0,58.0,-0.05,46.0
 TPEI,TPEI,MicroSectors -3x Short Taiwan,,,1.0,132,,,,
 TPET,TPET,Trio Petroleum Corp.,,6.69,1.36,356025,67.0,8.0,-0.37,62.0
 TPFC,TPFC,Timothy Plan Free Cash Flow ET,,,1.0,355,,,,25.0
@@ -11512,7 +11512,7 @@ TR,TR,"Tootsie Roll Industries, Inc.",Consumer Staples,,14.0,2320950,,,,21.0
 TRAD,TRAD,APEX Tech Acquisition Inc.,,0.04,1.0,6504,0.0,85.0,0.03,31.0
 TRADRT,TRADRT,APEX Tech Acquisition Inc. Rig,,,300.79,253262,,,,
 TRAK,TRAK,"ReposiTrak, Inc.",,6.69,12.65,1218414,67.0,4.0,-0.12,25.0
-TRAW,TRAW,"Traws Pharma, Inc. Common Stoc",,5.1,3.56,783317,51.0,83.0,0.13,54.0
+TRAW,TRAW,"Traws Pharma, Inc. Common Stoc",,5.1,3.56,783317,52.0,83.0,0.13,54.0
 TRAX,TRAX,"First Tracks Biotherapeutics,",,8.38,5.83,3519488,77.0,8.0,-0.32,38.0
 TRBF,TRBF,Angel Oak Funds Trust Angel Oa,,,1.0,1960,,,,15.0
 TRBG,TRBG,TurboGen Ltd. Ordinary Shares,,,1.0,37501,,,,
@@ -11574,7 +11574,7 @@ TRUI,TRUI,VanEck ETF Trust VanEck Indust,,,1.0,945,,,,
 TRUM,TRUM,VanEck ETF Trust VanEck Materi,,,1.0,70,,,,
 TRUN,TRUN,VanEck ETF Trust VanEck Energy,,,1.0,93,,,,
 TRUO,TRUO,VanEck ETF Trust VanEck Consum,,,1.0,28,,,,
-TRUP,TRUP,Trupanion,Financials,9.32,7.47,4033040,82.0,67.0,0.04,12.0
+TRUP,TRUP,Trupanion,Financials,9.32,7.47,4033040,81.0,67.0,0.04,12.0
 TRUR,TRUR,VanEck ETF Trust VanEck Real E,,,1.0,107,,,,
 TRUT,TRUT,VanEck ETF Trust VanEck Techno,,,1.0,93067,,,,48.0
 TRUU,TRUU,VanEck ETF Trust VanEck Utilit,,,1.0,7,,,,
@@ -11657,7 +11657,7 @@ TTI,TTI,"TETRA Technologies, Inc.",,7.67,4.28,11386835,73.0,100.0,0.02,42.0
 TTMI,TTMI,TTM Technologies,Information Technology,6.3,1.47,6642871,64.0,100.0,0.61,42.0
 TTMX,TTMX,Tradr 2X Long TTMI Daily ETF,,,1.0,18167,,,,
 TTOP,TTOP,21Shares FTSE Crypto 10 Index,,,1.0,31,,,,25.0
-TTRX,TTRX,Turn Therapeutics Inc. Common,,1.9,5.9,581550,7.0,100.0,1.16,100.0
+TTRX,TTRX,Turn Therapeutics Inc. Common,,1.9,5.9,581550,8.0,100.0,1.16,100.0
 TTT,TTT,ProShares UltraPro Short 20+ Y,,,1.0,9194,,,,4.0
 TTTT,TTTT,Corgi FTSE U.S. TIPS Bond ETF,,,75.21,1053,,,,
 TTWO,TTWO,Take-Two Interactive,Communication Services,5.04,2.14,9428747,51.0,96.0,0.01,6.0
@@ -11746,7 +11746,7 @@ UACWS,UACWS,United Acquisition Corp. I War,,,1.25,5747,,,,41.0
 UAE,UAE,iShares Trust iShares MSCI UAE,,,2.97,801151,,,,83.0
 UAL,UAL,United Airlines Holdings,Industrials,2.68,1.52,8711723,19.0,8.0,-0.48,8.0
 UAMY,UAMY,United States Antimony Corpora,,26.09,6.5,38961491,99.0,100.0,0.04,96.0
-UAN,UAN,"CVR Partners, LP",,2.12,5.95,224247,10.0,54.0,0.01,46.0
+UAN,UAN,"CVR Partners, LP",,2.12,5.95,224247,11.0,54.0,0.01,46.0
 UAPR,UAPR,Innovator U.S. Equity Ultra Bu,,,1.46,11621,,,,50.0
 UAUG,UAUG,Innovator U.S. Equity Ultra Bu,,,1.0,7297,,,,35.0
 UAVS,UAVS,"AgEagle Aerial Systems, Inc.",,4.61,2.06,2955819,45.0,33.0,-0.19,67.0
@@ -11763,7 +11763,7 @@ UBS,UBS,UBS Group AG,,0.14,2.27,4600687,0.0,0.0,-0.21,17.0
 UBSI,UBSI,United Bankshares,Financials,4.36,7.16,5860122,42.0,79.0,-0.11,83.0
 UBT,UBT,ProShares Ultra 20+ Year Treas,,,1.35,97073,,,,75.0
 UCAR,UCAR,U Power Limited Class A Ordina,,,2.33,16252,,,,67.0
-UCB,UCB,"United Community Banks, Inc.",Financials,5.0,7.33,5978455,50.0,100.0,0.11,100.0
+UCB,UCB,"United Community Banks, Inc.",Financials,5.0,7.33,5978455,51.0,100.0,0.11,100.0
 UCBG,UCBG,State Street SPDR UC Investmen,,,1.0,148,,,,
 UCC,UCC,ProShares Ultra Consumer Discr,,,3.38,8831,,,,100.0
 UCFI,UCFI,CN Healthy Food Tech Group Cor,,0.42,999.99,220760,0.0,4.0,-0.0,50.0
@@ -11823,7 +11823,7 @@ ULE,ULE,ProShares Ultra Euro,,0.01,3.59,20993,0.0,67.0,4.99,79.0
 ULH,ULH,"Universal Logistics Holdings,",,1.09,2.96,287451,1.0,29.0,-0.26,4.0
 ULS,ULS,UL Solutions,Industrials,,6.7,5534897,,,,88.0
 ULST,ULST,State Street Ultra Short Term,,,1.0,43297,,,,50.0
-ULTA,ULTA,Ulta Beauty,Consumer Discretionary,4.63,4.63,1977792,45.0,4.0,-0.19,83.0
+ULTA,ULTA,Ulta Beauty,Consumer Discretionary,4.71,4.63,1977792,47.0,4.0,-0.19,83.0
 ULTY,ULTY,YieldMax Ultra Option Income S,,,2.94,1763870,,,,33.0
 ULVM,ULVM,VictoryShares Portfolios II Vi,,,22.05,18393,,,,71.0
 UMAC,UMAC,"Unusual Machines, Inc.",,19.85,2.88,10302383,98.0,96.0,0.26,75.0
@@ -11935,7 +11935,7 @@ USIG,USIG,iShares Broad USD Investment G,,,1.0,733475,,,,48.0
 USIN,USIN,WisdomTree Trust WisdomTree 7-,,,1.0,442,,,,33.0
 USIO,USIO,"Usio, Inc. Common Stock",,0.25,1.0,70085,0.0,88.0,0.1,48.0
 USL,USL,United States 12 Month Oil Fun,,3.08,1.66,24602,24.0,62.0,0.1,65.0
-USLM,USLM,"United States Lime & Minerals, Inc.",Materials,3.4,6.48,976282,29.0,79.0,-0.14,67.0
+USLM,USLM,"United States Lime & Minerals, Inc.",Materials,3.4,6.48,976282,30.0,79.0,-0.14,67.0
 USLN,USLN,iShares Broad USD Floating Rat,,,1.0,925,,,,21.0
 USLV,USLV,DIREXION DAILY SILVER BULL 2X,,,1.0,47401,,,,
 USLX,USLX,Corgi U.S. Large-Cap 2x Daily,,,5.8,1793,,,,
@@ -11950,7 +11950,7 @@ USNZ,USNZ,Xtrackers Net Zero Pathway Par,,,1.0,171,,,,19.0
 USO,USO,"United States Oil Fund, LP",,81.97,1.98,10839362,100.0,79.0,-0.1,69.0
 USOI,USOI,UBS AG ETRACS Crude Oil Shares,,,1.94,185083,,,,79.0
 USOY,USOY,Tidal Trust II Defiance Oil En,,,1.0,153793,,,,42.0
-USPH,USPH,"U.S. Physical Therapy, Inc.",Health Care,7.7,4.85,1148779,73.0,79.0,-0.12,50.0
+USPH,USPH,"U.S. Physical Therapy, Inc.",Health Care,7.7,4.85,1148779,74.0,79.0,-0.12,50.0
 USPX,USPX,Franklin U.S. Equity Index ETF,,,1.0,47427,,,,27.0
 USRT,USRT,iShares Core U.S. REIT ETF,,,1.0,187918,,,,38.0
 USSE,USSE,Segall Bryant & Hamill Select,,,1.0,2006,,,,50.0
@@ -11986,8 +11986,8 @@ UUUU,UUUU,Energy Fuels Inc.,,22.47,6.45,59511064,99.0,100.0,0.06,75.0
 UVE,UVE,"UNIVERSAL INSURANCE HLDG, INC.",,3.09,3.78,855525,24.0,75.0,-0.28,62.0
 UVIX,UVIX,2x Long VIX Futures ETF,,25.36,1.0,2493764,99.0,79.0,0.49,50.0
 UVSP,UVSP,Univest Financial Corporation,,3.87,5.04,1050902,35.0,96.0,0.06,96.0
-UVV,UVV,Universal Corporation,Consumer Staples,9.1,4.9,2268791,80.0,100.0,0.04,12.0
-UVXY,UVXY,ProShares Ultra VIX Short-Term,,4.32,1.0,7084518,41.0,96.0,0.72,50.0
+UVV,UVV,Universal Corporation,Consumer Staples,9.1,4.9,2268791,81.0,100.0,0.04,12.0
+UVXY,UVXY,ProShares Ultra VIX Short-Term,,4.32,1.0,7084518,42.0,96.0,0.72,50.0
 UWM,UWM,ProShares Ultra Russell2000,,,1.0,266301,,,,44.0
 UWMC,UWMC,UWM Holdings Corporation,,,8.44,85218774,,,,100.0
 UX,UX,Roundhill Uranium ETF,,,4.49,12740,,,,75.0
@@ -12059,7 +12059,7 @@ VCRB,VCRB,Vanguard Malvern Funds Vanguar,,,1.31,984397,,,,100.0
 VCRE,VCRE,Vicore Pharma Holding AB Ameri,,,1.0,8497,,,,
 VCRM,VCRM,Vanguard Core Tax-Exempt Bond,,,1.0,110982,,,,50.0
 VCSH,VCSH,Vanguard Short-Term Corporate,,,1.78,9049372,,,,100.0
-VCTR,VCTR,"Victory Capital Holdings, Inc.",Financials,4.92,3.73,3043187,49.0,62.0,-0.03,17.0
+VCTR,VCTR,"Victory Capital Holdings, Inc.",Financials,4.92,3.73,3043187,50.0,62.0,-0.03,17.0
 VCV,VCV,INVESCO  CALIFORNIA VALUE MUNI,,,1.06,175849,,,,29.0
 VCX,VCX,"Fundrise Innovation Fund, LLC",,,1.32,703331,,,,40.0
 VCYT,VCYT,"Veracyte, Inc.",Health Care,9.72,1.86,7844300,83.0,71.0,-0.23,0.0
@@ -12077,7 +12077,7 @@ VECO,VECO,Veeco Instruments Inc.,Information Technology,8.32,4.6,5087759,77.0,33
 VEEA,VEEA,Veea Inc. Common Stock,,4.81,1.33,195779,48.0,29.0,2.86,79.0
 VEEAW,VEEAW,Veea Inc. Warrant,,0.63,43.93,25613,0.0,92.0,0.93,100.0
 VEEE,VEEE,Twin Vee PowerCats Co. Common,,2.18,1.3,12704,11.0,4.0,-0.78,88.0
-VEEV,VEEV,Veeva Systems,Health Care,2.44,3.03,3954499,15.0,4.0,-0.19,71.0
+VEEV,VEEV,Veeva Systems,Health Care,2.41,3.03,3954499,15.0,4.0,-0.19,71.0
 VEFA,VEFA,VanEck ETF Trust VanEck MSCI E,,,62.73,690,,,,71.0
 VEGI,VEGI,iShares MSCI Agriculture Produ,,,1.0,6945,,,,35.0
 VEGN,VEGN,US Vegan Climate ETF,,,3.99,34697,,,,71.0
@@ -12167,7 +12167,7 @@ VIVO,VIVO,VivoPower PLC Class A Ordinary,,6.89,2.44,2117448,68.0,27.0,-0.01,47.0
 VIVS,VIVS,"VivoSim Labs, Inc. Common Stoc",,2.35,1.0,476728,14.0,67.0,-0.33,44.0
 VIXM,VIXM,ProShares VIX Mid-Term Futures,,0.14,1.0,227988,0.0,75.0,0.44,38.0
 VIXY,VIXY,ProShares VIX Short-Term Futur,,1.53,1.0,2510037,4.0,100.0,0.09,48.0
-VJET,VJET,"Flyte Aviation, Inc.",,5.52,1.0,187486,56.0,,15.42,
+VJET,VJET,"Flyte Aviation, Inc.",,5.52,1.0,187486,57.0,,15.42,
 VKI,VKI,Invesco Advantage Municipal In,,,1.91,278844,,,,88.0
 VKQ,VKQ,Invesco Municipal Trust,,,2.63,553224,,,,83.0
 VKTX,VKTX,"Viking Therapeutics, Inc. Comm",,18.58,5.88,23691872,97.0,50.0,-0.09,17.0
@@ -12250,7 +12250,7 @@ VPLS,VPLS,Vanguard Malvern Funds Vanguar,,,1.0,167930,,,,48.0
 VPU,VPU,Vanguard Utilities ETF,,,1.0,98254,,,,48.0
 VPV,VPV,Invesco  Pennsylvania Value Mu,,,2.78,77602,,,,83.0
 VPX,VPX,Variant Perception Cycle Aware,,,1.0,1890,,,,44.0
-VRA,VRA,"Vera Bradley, Inc. Common Stoc",,4.78,2.3,1372645,47.0,79.0,1.32,29.0
+VRA,VRA,"Vera Bradley, Inc. Common Stoc",,4.78,2.3,1372645,48.0,79.0,1.32,29.0
 VRAI,VRAI,Virtus Real Asset Income ETF,,,2.27,2972,,,,58.0
 VRAX,VRAX,Virax Biolabs Group Limited Or,,6.64,1.0,38439,66.0,58.0,4.78,50.0
 VRC,VRC,Corgi VRT 2x Daily ETF,,,2.31,9941,,,,
@@ -12266,7 +12266,7 @@ VRSK,VRSK,Verisk Analytics,Industrials,3.19,3.25,4096900,26.0,33.0,-0.02,62.0
 VRSN,VRSN,Verisign,Information Technology,2.29,1.88,2056702,13.0,50.0,0.04,12.0
 VRT,VRT,Vertiv,Industrials,3.2,1.44,12303803,26.0,50.0,-0.14,33.0
 VRTL,VRTL,GraniteShares ETF Trust Granit,,,1.0,301872,,,,33.0
-VRTS,VRTS,"Virtus Investment Partners, Inc.",Financials,5.52,2.5,362228,56.0,54.0,-0.26,25.0
+VRTS,VRTS,"Virtus Investment Partners, Inc.",Financials,5.52,2.5,362228,57.0,54.0,-0.26,25.0
 VRTX,VRTX,Vertex Pharmaceuticals,Health Care,2.29,3.59,5803389,13.0,100.0,0.29,67.0
 VRXA,VRXA,Veraxa Biotech AG Ordinary Sha,,,1.0,49927,,,,
 VRXAW,VRXAW,Veraxa Biotech AG Warrants,,,1.0,7141,,,,
@@ -12290,7 +12290,7 @@ VST,VST,Vistra Corp.,Utilities,2.73,1.13,9273289,20.0,29.0,-0.12,4.0
 VSTL,VSTL,Tidal Trust II Defiance Daily,,,1.0,141576,,,,29.0
 VSTM,VSTM,"Verastem, Inc. Common Stock",,16.16,7.02,20362126,96.0,88.0,0.36,38.0
 VSTS,VSTS,Vestis,Industrials,6.29,9.65,8315141,63.0,38.0,-0.13,96.0
-VSXY,VSXY,Victoria's Secret,Consumer Discretionary,11.78,6.46,9396096,90.0,,-0.08,
+VSXY,VSXY,Victoria's Secret,Consumer Discretionary,11.76,6.46,9396096,90.0,,-0.08,
 VT,VT,Vanguard Total World Stock ETF,,,1.31,4432133,,,,38.0
 VTC,VTC,Vanguard Scottsdale Funds Vang,,,1.51,126891,,,,100.0
 VTEB,VTEB,Vanguard Tax-Exempt Bond Index,,,1.1,17651299,,,,58.0
@@ -12300,7 +12300,7 @@ VTEL,VTEL,Vanguard Long-Term Tax-Exempt,,,1.0,67417,,,,40.0
 VTES,VTES,Vanguard Short-Term Tax-Exempt,,,1.0,15601,,,,46.0
 VTEX,VTEX,VTEX,,,2.9,2723357,,,,88.0
 VTG,VTG,Vanguard Total Treasury ETF,,,1.0,772,,,,40.0
-VTGN,VTGN,"Vistagen Therapeutics, Inc. Co",,5.52,3.49,2549290,56.0,88.0,-0.32,88.0
+VTGN,VTGN,"Vistagen Therapeutics, Inc. Co",,5.52,3.49,2549290,57.0,88.0,-0.32,88.0
 VTHR,VTHR,Vanguard Scottsdale Funds Vang,,,1.9,82318,,,,67.0
 VTI,VTI,Vanguard Morningstar Total Sto,,,1.0,3054148,,,,31.0
 VTIP,VTIP,Vanguard Malvern Funds Vanguar,,,1.0,760967,,,,48.0
@@ -12346,7 +12346,7 @@ VYLR,VYLR,Vylor,Consumer Staples,1.85,3.58,12342731,7.0,,,
 VYM,VYM,Vanguard High Dividend Yield E,,,1.0,510198,,,,48.0
 VYMI,VYMI,Vanguard Whitehall Funds Vangu,,,1.61,1578742,,,,96.0
 VYX,VYX,NCR Voyix,Information Technology,19.81,7.91,26919206,98.0,58.0,-0.15,0.0
-VZ,VZ,Verizon,Communication Services,2.06,3.87,85205565,9.0,25.0,-0.04,65.0
+VZ,VZ,Verizon,Communication Services,2.06,3.87,85205565,10.0,25.0,-0.04,65.0
 VZLA,VZLA,Vizsla Silver Corp.,,,11.26,41320844,,,,100.0
 W,W,Wayfair Inc.,,,3.77,9007599,,,,12.0
 WAB,WAB,Wabtec,Industrials,2.09,3.5,3510354,10.0,79.0,-0.01,75.0
@@ -12566,12 +12566,12 @@ WTAL,WTAL,WisdomTree Global Alpha Fund,,,1.79,19685,,,,
 WTBA,WTBA,West Bancorporation Common Sto,,1.84,4.8,313316,7.0,33.0,-0.15,12.0
 WTBN,WTBN,WisdomTree Trust WisdomTree Bi,,,1.0,6407,,,,38.0
 WTF,WTF,Waton Financial Limited Ordina,,0.34,10.54,164187,0.0,33.0,-0.05,46.0
-WTFC,WTFC,Wintrust Financial,Financials,4.32,5.46,2917896,41.0,88.0,-0.01,75.0
+WTFC,WTFC,Wintrust Financial,Financials,4.32,5.46,2917896,42.0,88.0,-0.01,75.0
 WTFCN,WTFCN,Wintrust Financial Corporation,,0.02,1.0,12003,0.0,33.0,-0.3,35.0
 WTG,WTG,Wintergreen Acquisition Corp.,,0.31,1.19,5231,0.0,96.0,1.55,75.0
 WTGUR,WTGUR,Wintergreen Acquisition Corp.,,0.04,8.85,726,0.0,0.0,-0.03,67.0
 WTGUU,WTGUU,Wintergreen Acquisition Corp.,,0.17,19.33,2919,0.0,0.0,-0.6,25.0
-WTI,WTI,"W&T Offshore, Inc.",,8.25,2.69,12776579,77.0,0.0,-0.1,12.0
+WTI,WTI,"W&T Offshore, Inc.",,8.25,2.69,12776579,76.0,0.0,-0.1,12.0
 WTID,WTID,MicroSectors Energy -3x Invers,,,1.0,59317,,,,35.0
 WTIP,WTIP,WisdomTree Trust WisdomTree In,,,1.0,1899,,,,42.0
 WTIU,WTIU,MicroSectors Energy 3x Leverag,,,1.0,3046,,,,48.0
@@ -12661,7 +12661,7 @@ XELB,XELB,"Xcel Brands, Inc. Common Stock",,2.02,1.0,153657,9.0,96.0,6.73,23.0
 XELLL,XELLL,Xcel Energy Inc. 6.25% Junior,,0.0,1.0,13556,0.0,4.0,-0.5,38.0
 XEMD,XEMD,BondBloxx JP Morgan USD Emergi,,,1.0,18540,,,,44.0
 XEML,XEML,Xtrackers Europe Market Leader,,,1.74,40,,,,29.0
-XENE,XENE,Xenon Pharmaceuticals Inc. Com,,8.24,5.92,8103100,77.0,100.0,0.34,50.0
+XENE,XENE,Xenon Pharmaceuticals Inc. Com,,8.24,5.92,8103100,76.0,100.0,0.34,50.0
 XERS,XERS,"Xeris Biopharma Holdings, Inc.",,5.4,2.07,9862065,55.0,29.0,0.37,4.0
 XES,XES,State Street SPDR S&P Oil & Ga,,,3.13,421134,,,,58.0
 XEUR,XEUR,Corgi Europe Equities 2x Daily,,,1.0,4,,,,
@@ -12785,7 +12785,7 @@ XPL,XPL,Solitario Resources Corp.,,0.11,1.08,106578,0.0,50.0,0.6,83.0
 XPND,XPND,First Trust Expanded Technolog,,,1.0,821,,,,35.0
 XPO,XPO,"XPO, Inc.",Industrials,6.07,6.16,7067844,62.0,62.0,0.0,67.0
 XPOF,XPOF,"Xponential Fitness, Inc.",,,13.24,10096363,,,,62.0
-XPON,XPON,"Expion Energy, Inc. Common Sto",,1.9,1.27,19188,7.0,0.0,-0.69,46.0
+XPON,XPON,"Expion Energy, Inc. Common Sto",,1.9,1.27,19188,8.0,0.0,-0.69,46.0
 XPP,XPP,ProShares Ultra FTSE China 50,,,1.0,4276,,,,10.0
 XPRO,XPRO,Expro Ltd,,5.57,3.8,6229450,57.0,29.0,-0.24,0.0
 XQBT,XQBT,Amplify Top 10 Quantum ETF,,,2.84,4722,,,,
@@ -13022,7 +13022,7 @@ ZONE,ZONE,Zone Frontier Inc.,,3.64,1.0,309095,32.0,0.0,-0.96,21.0
 ZOOZ,ZOOZ,ZOOZ Strategy Ltd. Ordinary Sh,,0.0,1.0,6315,0.0,0.0,-0.34,35.0
 ZOOZW,ZOOZW,ZOOZ Strategy Ltd. Warrant,,0.0,1.0,1169,0.0,4.0,-0.27,23.0
 ZROZ,ZROZ,PIMCO 25+ Year Zero Coupon U.S,,,1.14,909994,,,,100.0
-ZS,ZS,"Zscaler, Inc. Common Stock",,3.18,2.62,5189919,26.0,0.0,-0.11,38.0
+ZS,ZS,"Zscaler, Inc. Common Stock",,3.16,2.62,5189919,25.0,0.0,-0.11,38.0
 ZSEP,ZSEP,Innovator Equity Defined Prote,,,1.0,48641,,,,29.0
 ZSL,ZSL,ProShares UltraShort Silver,,0.36,1.0,586141,0.0,0.0,-0.34,50.0
 ZSQR,ZSQR,Z Squared Inc. Common Stock,,6.98,11.55,3715083,69.0,54.0,-0.18,92.0
@@ -13036,11 +13036,11 @@ ZTR,ZTR,Virtus Total Return Fund Inc.,,,1.0,46064,,,,44.0
 ZTRE,ZTRE,"The RBB Fund, Inc. F/m 3-Year",,,1.0,610,,,,29.0
 ZTS,ZTS,Zoetis,Health Care,3.75,2.65,15240832,34.0,42.0,-0.17,38.0
 ZTWO,ZTWO,"The RBB Fund, Inc. F/m 2-Year",,,1.0,176,,,,42.0
-ZUMZ,ZUMZ,Zumiez Inc. Common Stock,,13.04,12.34,1999245,93.0,96.0,0.25,88.0
+ZUMZ,ZUMZ,Zumiez Inc. Common Stock,,13.1,12.34,1999245,93.0,96.0,0.25,88.0
 ZURA,ZURA,Zura Bio Limited Class A Ordin,,8.95,1.0,8620568,80.0,71.0,-0.08,0.0
 ZVIA,ZVIA,Zevia PBC,,,1.06,722702,,,,6.0
 ZVOL,ZVOL,Volatility Premium Plus ETF,,,1.0,56963,,,,23.0
-ZVRA,ZVRA,"Zevra Therapeutics, Inc. Commo",,8.23,3.54,4897541,77.0,25.0,-0.31,17.0
+ZVRA,ZVRA,"Zevra Therapeutics, Inc. Commo",,8.23,3.54,4897541,76.0,25.0,-0.31,17.0
 ZWS,ZWS,Zurn Elkay Water Solutions Corp.,Industrials,2.0,2.08,3296616,9.0,0.0,-0.29,0.0
 ZYBT,ZYBT,Zhengye Biotechnology Holding,,0.05,1.0,22802,0.0,21.0,-0.8,21.0
 ZYME,ZYME,Zymeworks Inc. Common Stock,,8.21,4.5,5667183,76.0,92.0,0.07,21.0

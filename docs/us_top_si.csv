@@ -1,15 +1,15 @@
 key,symbol,name,sector,si_pct,days_to_cover,short_shares,si_pctile_1y,si_rise_vs_6wk,dtc_pctile_1y,xs_pctile
 WHR,WHR,Whirlpool Corporation,Consumer Discretionary,31.51,5.98,20713495,96.0,0.19,67.0,100.0
 CLSK,CLSK,"CleanSpark, Inc.",Information Technology,31.02,3.65,80799509,46.0,0.06,42.0,100.0
+KSS,KSS,Kohl's Corp.,Consumer Discretionary,29.54,9.19,32780950,92.0,0.05,92.0,100.0
 TRIP,TRIP,TripAdvisor,Communication Services,29.34,3.82,34573245,83.0,-0.09,0.0,100.0
 JBLU,JBLU,JetBlue,Industrials,28.93,3.78,109185178,96.0,0.11,67.0,100.0
-KSS,KSS,Kohl's Corp.,Consumer Discretionary,28.91,9.19,32780950,92.0,0.05,92.0,100.0
 RUN,RUN,Sunrun,Industrials,28.58,4.2,69152005,83.0,-0.02,4.0,100.0
 MARA,MARA,"MARA Holdings, Inc.",Information Technology,27.32,2.46,105845183,50.0,0.05,54.0,100.0
 TMDX,TMDX,"TransMedics Group, Inc.",Health Care,27.32,6.08,9489248,100.0,0.11,12.0,99.0
 MPT,MPT,Medical Properties Trust,Real Estate,27.06,6.51,161872329,100.0,0.11,0.0,99.0
 FMC,FMC,FMC Corporation,Materials,24.31,5.41,37812614,96.0,0.3,58.0,99.0
-CBRL,CBRL,Cracker Barrel,Consumer Discretionary,24.24,8.93,5418246,50.0,0.02,100.0,99.0
+CBRL,CBRL,Cracker Barrel,Consumer Discretionary,24.16,8.93,5418246,50.0,0.02,100.0,99.0
 FUN,FUN,Six Flags,Consumer Discretionary,23.84,3.53,24394749,92.0,0.06,4.0,99.0
 RH,RH,RH,Consumer Discretionary,23.53,5.88,4454366,33.0,-0.16,62.0,99.0
 FLO,FLO,Flowers Foods,Consumer Staples,23.11,5.8,49020413,96.0,0.09,54.0,99.0
