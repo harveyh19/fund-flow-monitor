@@ -1,12 +1,12 @@
 sector,weight_pct,prev_weight_pct,chg_pp
-Information Technology,27.53,25.57,1.97
-Energy,8.83,7.44,1.39
-Consumer Discretionary,4.42,4.26,0.16
-Real Estate,0.87,0.82,0.05
-Health Care,2.45,2.41,0.03
-Consumer Staples,10.81,10.89,-0.07
-Utilities,0.52,0.6,-0.08
+Information Technology,27.6,25.65,1.95
+Energy,8.85,7.47,1.38
+Consumer Discretionary,4.33,4.18,0.15
+Real Estate,0.87,0.81,0.06
+Health Care,2.44,2.41,0.03
+Utilities,0.51,0.58,-0.07
+Consumer Staples,10.85,10.95,-0.1
 Materials,0.66,0.8,-0.14
-Communication Services,14.78,15.5,-0.73
-Industrials,4.71,5.75,-1.04
-Financials,24.42,25.96,-1.54
+Communication Services,14.68,15.37,-0.7
+Industrials,4.72,5.7,-0.98
+Financials,24.5,26.08,-1.58

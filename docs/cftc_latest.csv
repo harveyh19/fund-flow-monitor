@@ -1,9 +1,9 @@
 market,date,lev_funds_net_pct_oi,lev_pctile_3y,asset_mgr_net_pct_oi,am_pctile_3y,flag,evidence
-MSCI EAFE (developed ex-US),2026-12-01,4.0,92.0,50.5,15.0,hedge funds unusually long,context
-MSCI Emerging Markets,2026-12-01,-2.4,13.0,55.1,100.0,,context
-Nasdaq-100 mini,2026-12-01,-5.8,79.0,26.5,46.0,,context
-Nikkei 225 (yen),2026-12-01,-4.9,9.0,24.1,78.0,hedge funds unusually short,context
-Russell 2000 e-mini,2026-12-01,-6.9,82.0,3.4,16.0,,context
-S&P 500 e-mini,2026-12-01,-11.9,89.0,44.5,38.0,,context
-US 10-year Treasury,2026-12-01,-39.5,31.0,51.9,99.0,,context
-VIX,2026-12-01,-11.2,29.0,17.7,100.0,,context
+MSCI EAFE (developed ex-US),2026-12-08,4.1,92.0,49.1,10.0,hedge funds unusually long,context
+MSCI Emerging Markets,2026-12-08,0.3,38.0,53.6,97.0,,context
+Nasdaq-100 mini,2026-12-08,-0.3,91.0,27.8,60.0,hedge funds unusually long,context
+Nikkei 225 (yen),2026-12-08,-5.7,8.0,19.6,50.0,hedge funds unusually short,context
+Russell 2000 e-mini,2026-12-08,-6.7,83.0,3.3,15.0,,context
+S&P 500 e-mini,2026-12-08,-10.6,94.0,43.1,29.0,hedge funds unusually long,context
+US 10-year Treasury,2026-12-08,-41.5,17.0,51.1,98.0,,context
+VIX,2026-12-08,-7.5,49.0,11.8,99.0,,context
