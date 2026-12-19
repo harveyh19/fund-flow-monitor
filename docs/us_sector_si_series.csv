@@ -1,804 +1,815 @@
 settlement_date,sector,si_pct
-2023-11-15,Communication Services,2.245
-2023-11-15,Consumer Discretionary,2.737
-2023-11-15,Consumer Staples,1.13
-2023-11-15,Energy,2.741
-2023-11-15,Financials,1.843
-2023-11-15,Health Care,1.733
-2023-11-15,Industrials,2.465
-2023-11-15,Information Technology,0.996
-2023-11-15,Materials,2.469
-2023-11-15,Real Estate,2.524
-2023-11-15,Utilities,1.742
-2023-11-30,Communication Services,2.213
-2023-11-30,Consumer Discretionary,2.687
-2023-11-30,Consumer Staples,1.114
-2023-11-30,Energy,2.732
-2023-11-30,Financials,1.803
-2023-11-30,Health Care,1.722
-2023-11-30,Industrials,2.395
-2023-11-30,Information Technology,0.985
-2023-11-30,Materials,2.337
-2023-11-30,Real Estate,2.467
-2023-11-30,Utilities,1.701
-2023-12-15,Communication Services,2.167
-2023-12-15,Consumer Discretionary,2.901
-2023-12-15,Consumer Staples,1.176
-2023-12-15,Energy,2.918
-2023-12-15,Financials,1.842
-2023-12-15,Health Care,1.752
-2023-12-15,Industrials,2.461
-2023-12-15,Information Technology,1.014
-2023-12-15,Materials,2.294
-2023-12-15,Real Estate,2.534
-2023-12-15,Utilities,1.733
-2023-12-29,Communication Services,2.105
-2023-12-29,Consumer Discretionary,2.75
-2023-12-29,Consumer Staples,1.135
-2023-12-29,Energy,2.881
-2023-12-29,Financials,1.729
-2023-12-29,Health Care,1.697
-2023-12-29,Industrials,2.341
-2023-12-29,Information Technology,0.982
-2023-12-29,Materials,2.092
-2023-12-29,Real Estate,2.292
-2023-12-29,Utilities,1.729
-2024-01-12,Communication Services,2.143
-2024-01-12,Consumer Discretionary,2.715
-2024-01-12,Consumer Staples,1.156
-2024-01-12,Energy,2.876
-2024-01-12,Financials,1.684
-2024-01-12,Health Care,1.78
-2024-01-12,Industrials,2.192
-2024-01-12,Information Technology,0.961
-2024-01-12,Materials,2.122
-2024-01-12,Real Estate,2.31
-2024-01-12,Utilities,1.624
-2024-01-31,Communication Services,2.129
-2024-01-31,Consumer Discretionary,2.633
-2024-01-31,Consumer Staples,1.132
-2024-01-31,Energy,2.97
-2024-01-31,Financials,1.645
-2024-01-31,Health Care,1.757
-2024-01-31,Industrials,2.11
-2024-01-31,Information Technology,0.938
-2024-01-31,Materials,2.027
-2024-01-31,Real Estate,2.267
-2024-01-31,Utilities,1.587
-2024-02-15,Communication Services,2.078
-2024-02-15,Consumer Discretionary,2.651
-2024-02-15,Consumer Staples,1.168
-2024-02-15,Energy,2.976
-2024-02-15,Financials,1.701
-2024-02-15,Health Care,1.836
-2024-02-15,Industrials,2.109
-2024-02-15,Information Technology,0.941
-2024-02-15,Materials,2.083
-2024-02-15,Real Estate,2.322
-2024-02-15,Utilities,1.686
-2024-02-29,Communication Services,2.022
-2024-02-29,Consumer Discretionary,2.658
-2024-02-29,Consumer Staples,1.227
-2024-02-29,Energy,3.05
-2024-02-29,Financials,1.718
-2024-02-29,Health Care,1.831
-2024-02-29,Industrials,2.138
-2024-02-29,Information Technology,0.967
-2024-02-29,Materials,2.199
-2024-02-29,Real Estate,2.177
-2024-02-29,Utilities,1.683
-2024-03-15,Communication Services,1.911
-2024-03-15,Consumer Discretionary,2.65
-2024-03-15,Consumer Staples,1.153
-2024-03-15,Energy,3.147
-2024-03-15,Financials,1.863
-2024-03-15,Health Care,1.898
-2024-03-15,Industrials,2.355
-2024-03-15,Information Technology,0.997
-2024-03-15,Materials,2.403
-2024-03-15,Real Estate,2.202
-2024-03-15,Utilities,1.755
-2024-03-28,Communication Services,2.0
-2024-03-28,Consumer Discretionary,2.643
-2024-03-28,Consumer Staples,1.311
-2024-03-28,Energy,3.16
-2024-03-28,Financials,1.833
-2024-03-28,Health Care,1.887
-2024-03-28,Industrials,2.185
-2024-03-28,Information Technology,0.996
-2024-03-28,Materials,2.372
-2024-03-28,Real Estate,2.395
-2024-03-28,Utilities,1.716
-2024-04-15,Communication Services,1.774
-2024-04-15,Consumer Discretionary,2.607
-2024-04-15,Consumer Staples,1.244
-2024-04-15,Energy,3.255
-2024-04-15,Financials,1.781
-2024-04-15,Health Care,1.911
-2024-04-15,Industrials,2.254
-2024-04-15,Information Technology,1.006
-2024-04-15,Materials,2.492
-2024-04-15,Real Estate,2.373
-2024-04-15,Utilities,1.671
-2024-04-30,Communication Services,1.851
-2024-04-30,Consumer Discretionary,2.622
-2024-04-30,Consumer Staples,1.273
-2024-04-30,Energy,3.208
-2024-04-30,Financials,1.794
-2024-04-30,Health Care,1.903
-2024-04-30,Industrials,2.261
-2024-04-30,Information Technology,1.01
-2024-04-30,Materials,2.493
-2024-04-30,Real Estate,2.322
-2024-04-30,Utilities,1.687
-2024-05-15,Communication Services,1.942
-2024-05-15,Consumer Discretionary,2.655
-2024-05-15,Consumer Staples,1.314
-2024-05-15,Energy,2.936
-2024-05-15,Financials,1.797
-2024-05-15,Health Care,1.889
-2024-05-15,Industrials,2.279
-2024-05-15,Information Technology,1.041
-2024-05-15,Materials,2.531
-2024-05-15,Real Estate,2.343
-2024-05-15,Utilities,1.809
-2024-05-31,Communication Services,2.017
-2024-05-31,Consumer Discretionary,2.658
-2024-05-31,Consumer Staples,1.32
-2024-05-31,Energy,2.926
-2024-05-31,Financials,1.764
-2024-05-31,Health Care,1.942
-2024-05-31,Industrials,2.47
-2024-05-31,Information Technology,1.116
-2024-05-31,Materials,2.476
-2024-05-31,Real Estate,2.426
-2024-05-31,Utilities,1.928
-2024-06-14,Communication Services,2.073
-2024-06-14,Consumer Discretionary,2.697
-2024-06-14,Consumer Staples,1.399
-2024-06-14,Energy,2.989
-2024-06-14,Financials,1.88
-2024-06-14,Health Care,1.954
-2024-06-14,Industrials,2.502
-2024-06-14,Information Technology,1.479
-2024-06-14,Materials,2.59
-2024-06-14,Real Estate,2.472
-2024-06-14,Utilities,2.029
-2024-06-28,Communication Services,2.102
-2024-06-28,Consumer Discretionary,2.723
-2024-06-28,Consumer Staples,1.384
-2024-06-28,Energy,3.043
-2024-06-28,Financials,1.856
-2024-06-28,Health Care,2.031
-2024-06-28,Industrials,2.524
-2024-06-28,Information Technology,1.45
-2024-06-28,Materials,2.54
-2024-06-28,Real Estate,2.47
-2024-06-28,Utilities,1.936
-2024-07-15,Communication Services,2.135
-2024-07-15,Consumer Discretionary,2.678
-2024-07-15,Consumer Staples,1.378
-2024-07-15,Energy,2.976
-2024-07-15,Financials,1.87
-2024-07-15,Health Care,1.938
-2024-07-15,Industrials,2.52
-2024-07-15,Information Technology,1.465
-2024-07-15,Materials,2.636
-2024-07-15,Real Estate,2.429
-2024-07-15,Utilities,1.852
-2024-07-31,Communication Services,1.945
-2024-07-31,Consumer Discretionary,2.51
-2024-07-31,Consumer Staples,1.336
-2024-07-31,Energy,2.854
-2024-07-31,Financials,1.822
-2024-07-31,Health Care,1.954
-2024-07-31,Industrials,2.345
-2024-07-31,Information Technology,1.388
-2024-07-31,Materials,2.6
-2024-07-31,Real Estate,2.366
-2024-07-31,Utilities,1.79
-2024-08-15,Communication Services,1.9
-2024-08-15,Consumer Discretionary,2.634
-2024-08-15,Consumer Staples,1.36
-2024-08-15,Energy,2.857
-2024-08-15,Financials,1.804
-2024-08-15,Health Care,1.943
-2024-08-15,Industrials,2.542
-2024-08-15,Information Technology,1.459
-2024-08-15,Materials,2.557
-2024-08-15,Real Estate,2.355
-2024-08-15,Utilities,1.84
-2024-08-30,Communication Services,2.047
-2024-08-30,Consumer Discretionary,2.711
-2024-08-30,Consumer Staples,1.487
-2024-08-30,Energy,2.925
-2024-08-30,Financials,1.85
-2024-08-30,Health Care,1.987
-2024-08-30,Industrials,2.49
-2024-08-30,Information Technology,1.45
-2024-08-30,Materials,2.57
-2024-08-30,Real Estate,2.396
-2024-08-30,Utilities,1.907
-2024-09-13,Communication Services,1.557
-2024-09-13,Consumer Discretionary,2.695
-2024-09-13,Consumer Staples,1.487
-2024-09-13,Energy,2.983
-2024-09-13,Financials,1.861
-2024-09-13,Health Care,2.011
-2024-09-13,Industrials,2.505
-2024-09-13,Information Technology,1.495
-2024-09-13,Materials,2.649
-2024-09-13,Real Estate,2.593
-2024-09-13,Utilities,1.996
-2024-09-30,Communication Services,1.457
-2024-09-30,Consumer Discretionary,2.606
-2024-09-30,Consumer Staples,1.407
-2024-09-30,Energy,3.025
-2024-09-30,Financials,1.826
-2024-09-30,Health Care,1.971
-2024-09-30,Industrials,2.525
-2024-09-30,Information Technology,1.503
-2024-09-30,Materials,2.657
-2024-09-30,Real Estate,2.57
-2024-09-30,Utilities,1.845
-2024-10-15,Communication Services,1.347
-2024-10-15,Consumer Discretionary,2.601
-2024-10-15,Consumer Staples,1.359
-2024-10-15,Energy,2.957
-2024-10-15,Financials,1.807
-2024-10-15,Health Care,1.925
-2024-10-15,Industrials,2.47
-2024-10-15,Information Technology,1.62
-2024-10-15,Materials,2.732
-2024-10-15,Real Estate,2.496
-2024-10-15,Utilities,1.764
-2024-10-31,Communication Services,1.401
-2024-10-31,Consumer Discretionary,2.505
-2024-10-31,Consumer Staples,1.372
-2024-10-31,Energy,2.958
-2024-10-31,Financials,1.834
-2024-10-31,Health Care,1.871
-2024-10-31,Industrials,2.402
-2024-10-31,Information Technology,1.617
-2024-10-31,Materials,2.742
-2024-10-31,Real Estate,2.527
-2024-10-31,Utilities,1.788
-2024-11-15,Communication Services,1.372
-2024-11-15,Consumer Discretionary,2.546
-2024-11-15,Consumer Staples,1.371
-2024-11-15,Energy,3.027
-2024-11-15,Financials,1.917
-2024-11-15,Health Care,1.976
-2024-11-15,Industrials,2.484
-2024-11-15,Information Technology,1.665
-2024-11-15,Materials,2.898
-2024-11-15,Real Estate,2.709
-2024-11-15,Utilities,1.826
-2024-11-29,Communication Services,1.505
-2024-11-29,Consumer Discretionary,2.588
-2024-11-29,Consumer Staples,1.406
-2024-11-29,Energy,2.965
-2024-11-29,Financials,1.94
-2024-11-29,Health Care,1.977
-2024-11-29,Industrials,2.408
-2024-11-29,Information Technology,1.662
-2024-11-29,Materials,3.009
-2024-11-29,Real Estate,2.7
-2024-11-29,Utilities,1.874
-2024-12-13,Communication Services,1.409
-2024-12-13,Consumer Discretionary,2.607
-2024-12-13,Consumer Staples,1.469
-2024-12-13,Energy,3.087
-2024-12-13,Financials,1.942
-2024-12-13,Health Care,1.967
-2024-12-13,Industrials,2.466
-2024-12-13,Information Technology,1.71
-2024-12-13,Materials,3.343
-2024-12-13,Real Estate,2.647
-2024-12-13,Utilities,1.967
-2024-12-31,Communication Services,1.372
-2024-12-31,Consumer Discretionary,2.546
-2024-12-31,Consumer Staples,1.592
-2024-12-31,Energy,3.064
-2024-12-31,Financials,1.971
-2024-12-31,Health Care,1.992
-2024-12-31,Industrials,2.463
-2024-12-31,Information Technology,1.729
-2024-12-31,Materials,3.37
-2024-12-31,Real Estate,2.589
-2024-12-31,Utilities,1.966
-2025-01-15,Communication Services,1.291
-2025-01-15,Consumer Discretionary,2.539
-2025-01-15,Consumer Staples,1.645
-2025-01-15,Energy,3.18
-2025-01-15,Financials,2.004
-2025-01-15,Health Care,2.082
-2025-01-15,Industrials,2.458
-2025-01-15,Information Technology,1.72
-2025-01-15,Materials,3.401
-2025-01-15,Real Estate,2.613
-2025-01-15,Utilities,2.025
-2025-01-31,Communication Services,1.31
-2025-01-31,Consumer Discretionary,2.411
-2025-01-31,Consumer Staples,1.588
-2025-01-31,Energy,3.131
-2025-01-31,Financials,1.948
-2025-01-31,Health Care,2.007
-2025-01-31,Industrials,2.417
-2025-01-31,Information Technology,1.637
-2025-01-31,Materials,3.381
-2025-01-31,Real Estate,2.713
-2025-01-31,Utilities,1.973
-2025-02-14,Communication Services,1.454
-2025-02-14,Consumer Discretionary,2.526
-2025-02-14,Consumer Staples,1.708
-2025-02-14,Energy,3.207
-2025-02-14,Financials,2.116
-2025-02-14,Health Care,2.136
-2025-02-14,Industrials,2.509
-2025-02-14,Information Technology,1.664
-2025-02-14,Materials,3.6
-2025-02-14,Real Estate,2.821
-2025-02-14,Utilities,2.115
-2025-02-28,Communication Services,1.535
-2025-02-28,Consumer Discretionary,2.608
-2025-02-28,Consumer Staples,1.717
-2025-02-28,Energy,3.241
-2025-02-28,Financials,2.153
-2025-02-28,Health Care,2.182
-2025-02-28,Industrials,2.598
-2025-02-28,Information Technology,1.712
-2025-02-28,Materials,3.749
-2025-02-28,Real Estate,2.871
-2025-02-28,Utilities,2.155
-2025-03-14,Communication Services,1.572
-2025-03-14,Consumer Discretionary,2.729
-2025-03-14,Consumer Staples,1.749
-2025-03-14,Energy,3.322
-2025-03-14,Financials,2.214
-2025-03-14,Health Care,2.298
-2025-03-14,Industrials,2.64
-2025-03-14,Information Technology,1.768
-2025-03-14,Materials,3.963
-2025-03-14,Real Estate,2.919
-2025-03-14,Utilities,2.173
-2025-03-31,Communication Services,1.606
-2025-03-31,Consumer Discretionary,2.672
-2025-03-31,Consumer Staples,1.707
-2025-03-31,Energy,3.273
-2025-03-31,Financials,2.138
-2025-03-31,Health Care,2.23
-2025-03-31,Industrials,2.668
-2025-03-31,Information Technology,1.711
-2025-03-31,Materials,4.3
-2025-03-31,Real Estate,2.866
-2025-03-31,Utilities,2.203
-2025-04-15,Communication Services,1.546
-2025-04-15,Consumer Discretionary,2.797
-2025-04-15,Consumer Staples,1.745
-2025-04-15,Energy,3.167
-2025-04-15,Financials,2.19
-2025-04-15,Health Care,2.369
-2025-04-15,Industrials,2.732
-2025-04-15,Information Technology,1.767
-2025-04-15,Materials,4.789
-2025-04-15,Real Estate,2.959
-2025-04-15,Utilities,2.199
-2025-04-30,Communication Services,1.609
-2025-04-30,Consumer Discretionary,2.754
-2025-04-30,Consumer Staples,1.771
-2025-04-30,Energy,3.256
-2025-04-30,Financials,2.226
-2025-04-30,Health Care,2.418
-2025-04-30,Industrials,2.841
-2025-04-30,Information Technology,1.729
-2025-04-30,Materials,4.683
-2025-04-30,Real Estate,3.046
-2025-04-30,Utilities,2.205
-2025-05-15,Communication Services,1.63
-2025-05-15,Consumer Discretionary,2.835
-2025-05-15,Consumer Staples,1.828
-2025-05-15,Energy,3.385
-2025-05-15,Financials,2.278
-2025-05-15,Health Care,2.479
-2025-05-15,Industrials,2.886
-2025-05-15,Information Technology,1.777
-2025-05-15,Materials,4.074
-2025-05-15,Real Estate,3.118
-2025-05-15,Utilities,2.323
-2025-05-30,Communication Services,1.559
-2025-05-30,Consumer Discretionary,2.707
-2025-05-30,Consumer Staples,1.701
-2025-05-30,Energy,3.41
-2025-05-30,Financials,2.141
-2025-05-30,Health Care,2.374
-2025-05-30,Industrials,2.798
-2025-05-30,Information Technology,1.628
-2025-05-30,Materials,3.981
-2025-05-30,Real Estate,3.009
-2025-05-30,Utilities,2.184
-2025-06-13,Communication Services,1.565
-2025-06-13,Consumer Discretionary,2.795
-2025-06-13,Consumer Staples,1.698
-2025-06-13,Energy,3.327
-2025-06-13,Financials,2.151
-2025-06-13,Health Care,2.388
-2025-06-13,Industrials,2.807
-2025-06-13,Information Technology,1.605
-2025-06-13,Materials,4.059
-2025-06-13,Real Estate,3.016
-2025-06-13,Utilities,2.231
-2025-06-30,Communication Services,1.619
-2025-06-30,Consumer Discretionary,2.9
-2025-06-30,Consumer Staples,1.758
-2025-06-30,Energy,3.35
-2025-06-30,Financials,2.179
-2025-06-30,Health Care,2.435
-2025-06-30,Industrials,2.899
-2025-06-30,Information Technology,1.742
-2025-06-30,Materials,4.186
-2025-06-30,Real Estate,3.227
-2025-06-30,Utilities,2.452
-2025-07-15,Communication Services,1.546
-2025-07-15,Consumer Discretionary,2.78
-2025-07-15,Consumer Staples,1.73
-2025-07-15,Energy,3.302
-2025-07-15,Financials,2.168
-2025-07-15,Health Care,2.393
-2025-07-15,Industrials,2.795
-2025-07-15,Information Technology,1.651
-2025-07-15,Materials,3.88
-2025-07-15,Real Estate,3.123
-2025-07-15,Utilities,2.432
-2025-07-31,Communication Services,1.595
-2025-07-31,Consumer Discretionary,2.74
-2025-07-31,Consumer Staples,1.71
-2025-07-31,Energy,2.953
-2025-07-31,Financials,2.177
-2025-07-31,Health Care,2.371
-2025-07-31,Industrials,2.756
-2025-07-31,Information Technology,1.623
-2025-07-31,Materials,3.875
-2025-07-31,Real Estate,3.187
-2025-07-31,Utilities,2.444
-2025-08-15,Communication Services,1.573
-2025-08-15,Consumer Discretionary,2.797
-2025-08-15,Consumer Staples,1.801
-2025-08-15,Energy,3.021
-2025-08-15,Financials,2.221
-2025-08-15,Health Care,2.406
-2025-08-15,Industrials,2.862
-2025-08-15,Information Technology,1.695
-2025-08-15,Materials,3.973
-2025-08-15,Real Estate,3.262
-2025-08-15,Utilities,2.651
-2025-08-29,Communication Services,1.594
-2025-08-29,Consumer Discretionary,2.793
-2025-08-29,Consumer Staples,1.855
-2025-08-29,Energy,3.061
-2025-08-29,Financials,2.306
-2025-08-29,Health Care,2.349
-2025-08-29,Industrials,2.882
-2025-08-29,Information Technology,1.683
-2025-08-29,Materials,3.87
-2025-08-29,Real Estate,3.283
-2025-08-29,Utilities,2.736
-2025-09-15,Communication Services,1.639
-2025-09-15,Consumer Discretionary,2.889
-2025-09-15,Consumer Staples,1.852
-2025-09-15,Energy,3.021
-2025-09-15,Financials,2.32
-2025-09-15,Health Care,2.43
-2025-09-15,Industrials,2.999
-2025-09-15,Information Technology,1.747
-2025-09-15,Materials,3.942
-2025-09-15,Real Estate,3.392
-2025-09-15,Utilities,2.749
-2025-09-30,Communication Services,1.578
-2025-09-30,Consumer Discretionary,2.855
-2025-09-30,Consumer Staples,1.816
-2025-09-30,Energy,2.996
-2025-09-30,Financials,2.298
-2025-09-30,Health Care,2.329
-2025-09-30,Industrials,3.014
-2025-09-30,Information Technology,1.751
-2025-09-30,Materials,4.033
-2025-09-30,Real Estate,3.169
-2025-09-30,Utilities,2.835
-2025-10-15,Communication Services,1.593
-2025-10-15,Consumer Discretionary,2.795
-2025-10-15,Consumer Staples,1.916
-2025-10-15,Energy,2.941
-2025-10-15,Financials,2.339
-2025-10-15,Health Care,2.338
-2025-10-15,Industrials,2.974
-2025-10-15,Information Technology,1.702
-2025-10-15,Materials,4.07
-2025-10-15,Real Estate,3.183
-2025-10-15,Utilities,2.821
-2025-10-31,Communication Services,1.661
-2025-10-31,Consumer Discretionary,2.747
-2025-10-31,Consumer Staples,1.965
-2025-10-31,Energy,2.919
-2025-10-31,Financials,2.397
-2025-10-31,Health Care,2.381
-2025-10-31,Industrials,2.926
-2025-10-31,Information Technology,1.752
-2025-10-31,Materials,4.042
-2025-10-31,Real Estate,3.263
-2025-10-31,Utilities,2.776
-2025-11-14,Communication Services,1.743
-2025-11-14,Consumer Discretionary,2.8
-2025-11-14,Consumer Staples,2.034
-2025-11-14,Energy,2.954
-2025-11-14,Financials,2.493
-2025-11-14,Health Care,2.405
-2025-11-14,Industrials,2.919
-2025-11-14,Information Technology,1.832
-2025-11-14,Materials,4.394
-2025-11-14,Real Estate,3.401
-2025-11-14,Utilities,2.874
-2025-11-28,Communication Services,2.18
-2025-11-28,Consumer Discretionary,2.829
-2025-11-28,Consumer Staples,2.124
-2025-11-28,Energy,3.04
-2025-11-28,Financials,2.538
-2025-11-28,Health Care,2.505
-2025-11-28,Industrials,3.045
-2025-11-28,Information Technology,1.866
-2025-11-28,Materials,4.612
-2025-11-28,Real Estate,3.597
-2025-11-28,Utilities,2.974
-2025-12-15,Communication Services,2.264
-2025-12-15,Consumer Discretionary,2.828
-2025-12-15,Consumer Staples,2.14
-2025-12-15,Energy,3.148
-2025-12-15,Financials,2.631
-2025-12-15,Health Care,2.503
-2025-12-15,Industrials,2.958
-2025-12-15,Information Technology,1.939
-2025-12-15,Materials,4.67
-2025-12-15,Real Estate,3.698
-2025-12-15,Utilities,2.985
-2025-12-31,Communication Services,2.214
-2025-12-31,Consumer Discretionary,2.831
-2025-12-31,Consumer Staples,2.203
-2025-12-31,Energy,3.098
-2025-12-31,Financials,2.583
-2025-12-31,Health Care,2.497
-2025-12-31,Industrials,2.966
-2025-12-31,Information Technology,1.921
-2025-12-31,Materials,4.818
-2025-12-31,Real Estate,3.639
-2025-12-31,Utilities,2.88
-2026-01-15,Communication Services,2.28
-2026-01-15,Consumer Discretionary,2.853
-2026-01-15,Consumer Staples,2.27
-2026-01-15,Energy,3.202
-2026-01-15,Financials,2.514
-2026-01-15,Health Care,2.536
-2026-01-15,Industrials,2.967
-2026-01-15,Information Technology,1.965
-2026-01-15,Materials,4.342
-2026-01-15,Real Estate,3.613
-2026-01-15,Utilities,2.889
-2026-01-30,Communication Services,2.31
-2026-01-30,Consumer Discretionary,2.83
-2026-01-30,Consumer Staples,2.38
-2026-01-30,Energy,3.228
-2026-01-30,Financials,2.599
-2026-01-30,Health Care,2.596
-2026-01-30,Industrials,2.954
-2026-01-30,Information Technology,1.969
-2026-01-30,Materials,4.364
-2026-01-30,Real Estate,3.564
-2026-01-30,Utilities,2.902
-2026-02-13,Communication Services,2.47
-2026-02-13,Consumer Discretionary,2.867
-2026-02-13,Consumer Staples,2.456
-2026-02-13,Energy,3.353
-2026-02-13,Financials,2.605
-2026-02-13,Health Care,2.624
-2026-02-13,Industrials,3.002
-2026-02-13,Information Technology,1.982
-2026-02-13,Materials,4.405
-2026-02-13,Real Estate,3.599
-2026-02-13,Utilities,2.992
-2026-02-27,Communication Services,2.37
-2026-02-27,Consumer Discretionary,2.834
-2026-02-27,Consumer Staples,2.41
-2026-02-27,Energy,3.277
-2026-02-27,Financials,2.602
-2026-02-27,Health Care,2.612
-2026-02-27,Industrials,2.949
-2026-02-27,Information Technology,1.986
-2026-02-27,Materials,4.354
-2026-02-27,Real Estate,3.789
-2026-02-27,Utilities,3.089
-2026-03-13,Communication Services,2.16
-2026-03-13,Consumer Discretionary,2.961
-2026-03-13,Consumer Staples,2.391
-2026-03-13,Energy,3.357
-2026-03-13,Financials,2.71
-2026-03-13,Health Care,2.599
-2026-03-13,Industrials,3.018
-2026-03-13,Information Technology,1.974
-2026-03-13,Materials,4.325
-2026-03-13,Real Estate,3.868
-2026-03-13,Utilities,3.042
-2026-03-31,Communication Services,2.244
-2026-03-31,Consumer Discretionary,3.069
-2026-03-31,Consumer Staples,2.423
-2026-03-31,Energy,3.437
-2026-03-31,Financials,2.796
-2026-03-31,Health Care,2.72
-2026-03-31,Industrials,3.274
-2026-03-31,Information Technology,2.133
-2026-03-31,Materials,4.32
-2026-03-31,Real Estate,3.925
-2026-03-31,Utilities,3.17
-2026-04-15,Communication Services,2.212
-2026-04-15,Consumer Discretionary,3.144
-2026-04-15,Consumer Staples,2.405
-2026-04-15,Energy,3.24
-2026-04-15,Financials,2.758
-2026-04-15,Health Care,2.701
-2026-04-15,Industrials,3.199
-2026-04-15,Information Technology,2.203
-2026-04-15,Materials,4.293
-2026-04-15,Real Estate,3.857
-2026-04-15,Utilities,3.084
-2026-04-30,Communication Services,2.233
-2026-04-30,Consumer Discretionary,3.232
-2026-04-30,Consumer Staples,2.436
-2026-04-30,Energy,3.41
-2026-04-30,Financials,2.779
-2026-04-30,Health Care,2.784
-2026-04-30,Industrials,3.325
-2026-04-30,Information Technology,2.222
-2026-04-30,Materials,4.251
-2026-04-30,Real Estate,3.918
-2026-04-30,Utilities,3.084
-2026-05-15,Communication Services,2.292
-2026-05-15,Consumer Discretionary,3.411
-2026-05-15,Consumer Staples,2.587
-2026-05-15,Energy,3.453
-2026-05-15,Financials,2.841
-2026-05-15,Health Care,2.954
-2026-05-15,Industrials,3.557
-2026-05-15,Information Technology,2.333
-2026-05-15,Materials,4.355
-2026-05-15,Real Estate,4.12
-2026-05-15,Utilities,3.263
-2026-05-29,Communication Services,2.41
-2026-05-29,Consumer Discretionary,3.419
-2026-05-29,Consumer Staples,2.702
-2026-05-29,Energy,3.45
-2026-05-29,Financials,2.934
-2026-05-29,Health Care,3.086
-2026-05-29,Industrials,3.6
-2026-05-29,Information Technology,2.341
-2026-05-29,Materials,4.455
-2026-05-29,Real Estate,4.189
-2026-05-29,Utilities,3.45
-2026-06-15,Communication Services,2.473
-2026-06-15,Consumer Discretionary,3.566
-2026-06-15,Consumer Staples,2.845
-2026-06-15,Energy,3.549
-2026-06-15,Financials,3.048
-2026-06-15,Health Care,3.096
-2026-06-15,Industrials,3.694
-2026-06-15,Information Technology,2.48
-2026-06-15,Materials,4.598
-2026-06-15,Real Estate,4.17
-2026-06-15,Utilities,3.526
-2026-06-30,Communication Services,2.487
-2026-06-30,Consumer Discretionary,3.563
-2026-06-30,Consumer Staples,2.865
-2026-06-30,Energy,3.539
-2026-06-30,Financials,3.03
-2026-06-30,Health Care,3.118
-2026-06-30,Industrials,3.678
-2026-06-30,Information Technology,2.414
-2026-06-30,Materials,4.797
-2026-06-30,Real Estate,4.215
-2026-06-30,Utilities,3.838
-2026-07-15,Communication Services,2.326
-2026-07-15,Consumer Discretionary,3.541
-2026-07-15,Consumer Staples,2.769
-2026-07-15,Energy,3.65
-2026-07-15,Financials,2.973
-2026-07-15,Health Care,3.159
-2026-07-15,Industrials,3.58
-2026-07-15,Information Technology,2.433
-2026-07-15,Materials,4.802
-2026-07-15,Real Estate,4.197
-2026-07-15,Utilities,3.716
-2026-07-31,Communication Services,2.328
-2026-07-31,Consumer Discretionary,3.407
-2026-07-31,Consumer Staples,2.66
-2026-07-31,Energy,3.645
-2026-07-31,Financials,2.831
-2026-07-31,Health Care,3.041
-2026-07-31,Industrials,3.507
-2026-07-31,Information Technology,2.251
-2026-07-31,Materials,4.64
-2026-07-31,Real Estate,4.139
-2026-07-31,Utilities,3.618
-2026-08-14,Communication Services,2.202
-2026-08-14,Consumer Discretionary,3.313
-2026-08-14,Consumer Staples,2.525
-2026-08-14,Energy,3.508
-2026-08-14,Financials,2.644
-2026-08-14,Health Care,2.778
-2026-08-14,Industrials,3.275
-2026-08-14,Information Technology,2.121
-2026-08-14,Materials,4.375
-2026-08-14,Real Estate,4.049
-2026-08-14,Utilities,3.37
-2026-08-31,Communication Services,2.286
-2026-08-31,Consumer Discretionary,3.522
-2026-08-31,Consumer Staples,2.76
-2026-08-31,Energy,3.619
-2026-08-31,Financials,2.74
-2026-08-31,Health Care,2.892
-2026-08-31,Industrials,3.412
-2026-08-31,Information Technology,2.213
-2026-08-31,Materials,4.526
-2026-08-31,Real Estate,4.059
-2026-08-31,Utilities,3.505
-2026-09-15,Communication Services,2.356
-2026-09-15,Consumer Discretionary,3.489
-2026-09-15,Consumer Staples,2.726
-2026-09-15,Energy,3.714
-2026-09-15,Financials,2.788
-2026-09-15,Health Care,2.893
-2026-09-15,Industrials,3.511
-2026-09-15,Information Technology,2.204
-2026-09-15,Materials,4.588
-2026-09-15,Real Estate,4.195
-2026-09-15,Utilities,3.553
-2026-09-30,Communication Services,2.269
-2026-09-30,Consumer Discretionary,3.624
-2026-09-30,Consumer Staples,2.842
-2026-09-30,Energy,3.842
-2026-09-30,Financials,2.949
-2026-09-30,Health Care,2.92
-2026-09-30,Industrials,3.604
-2026-09-30,Information Technology,2.188
-2026-09-30,Materials,4.679
-2026-09-30,Real Estate,4.344
-2026-09-30,Utilities,3.748
-2026-10-15,Communication Services,2.214
-2026-10-15,Consumer Discretionary,3.628
-2026-10-15,Consumer Staples,2.787
-2026-10-15,Energy,3.931
-2026-10-15,Financials,2.924
-2026-10-15,Health Care,3.079
-2026-10-15,Industrials,3.635
-2026-10-15,Information Technology,2.136
-2026-10-15,Materials,4.848
-2026-10-15,Real Estate,4.39
-2026-10-15,Utilities,3.772
-2026-10-30,Communication Services,2.339
-2026-10-30,Consumer Discretionary,3.531
-2026-10-30,Consumer Staples,2.707
-2026-10-30,Energy,3.975
-2026-10-30,Financials,2.96
-2026-10-30,Health Care,2.74
-2026-10-30,Industrials,3.594
-2026-10-30,Information Technology,2.096
-2026-10-30,Materials,4.813
-2026-10-30,Real Estate,4.362
-2026-10-30,Utilities,3.793
-2026-11-13,Communication Services,2.413
-2026-11-13,Consumer Discretionary,3.461
-2026-11-13,Consumer Staples,2.733
-2026-11-13,Energy,3.874
-2026-11-13,Financials,2.991
-2026-11-13,Health Care,2.79
-2026-11-13,Industrials,3.485
-2026-11-13,Information Technology,2.21
-2026-11-13,Materials,4.759
-2026-11-13,Real Estate,4.472
-2026-11-13,Utilities,3.85
+2023-11-15,Communication Services,2.998
+2023-11-15,Consumer Discretionary,3.231
+2023-11-15,Consumer Staples,1.318
+2023-11-15,Energy,2.988
+2023-11-15,Financials,2.195
+2023-11-15,Health Care,2.189
+2023-11-15,Industrials,2.498
+2023-11-15,Information Technology,1.189
+2023-11-15,Materials,2.54
+2023-11-15,Real Estate,3.203
+2023-11-15,Utilities,1.814
+2023-11-30,Communication Services,3.001
+2023-11-30,Consumer Discretionary,3.183
+2023-11-30,Consumer Staples,1.294
+2023-11-30,Energy,2.986
+2023-11-30,Financials,2.168
+2023-11-30,Health Care,2.185
+2023-11-30,Industrials,2.431
+2023-11-30,Information Technology,1.17
+2023-11-30,Materials,2.421
+2023-11-30,Real Estate,3.097
+2023-11-30,Utilities,1.777
+2023-12-15,Communication Services,2.95
+2023-12-15,Consumer Discretionary,3.398
+2023-12-15,Consumer Staples,1.367
+2023-12-15,Energy,3.252
+2023-12-15,Financials,2.21
+2023-12-15,Health Care,2.255
+2023-12-15,Industrials,2.479
+2023-12-15,Information Technology,1.197
+2023-12-15,Materials,2.402
+2023-12-15,Real Estate,3.132
+2023-12-15,Utilities,1.822
+2023-12-29,Communication Services,2.808
+2023-12-29,Consumer Discretionary,3.222
+2023-12-29,Consumer Staples,1.3
+2023-12-29,Energy,3.255
+2023-12-29,Financials,2.057
+2023-12-29,Health Care,2.199
+2023-12-29,Industrials,2.364
+2023-12-29,Information Technology,1.158
+2023-12-29,Materials,2.208
+2023-12-29,Real Estate,2.816
+2023-12-29,Utilities,1.792
+2024-01-12,Communication Services,2.832
+2024-01-12,Consumer Discretionary,3.21
+2024-01-12,Consumer Staples,1.301
+2024-01-12,Energy,3.233
+2024-01-12,Financials,2.005
+2024-01-12,Health Care,2.253
+2024-01-12,Industrials,2.239
+2024-01-12,Information Technology,1.144
+2024-01-12,Materials,2.223
+2024-01-12,Real Estate,2.856
+2024-01-12,Utilities,1.69
+2024-01-31,Communication Services,2.878
+2024-01-31,Consumer Discretionary,3.113
+2024-01-31,Consumer Staples,1.291
+2024-01-31,Energy,3.347
+2024-01-31,Financials,1.98
+2024-01-31,Health Care,2.232
+2024-01-31,Industrials,2.179
+2024-01-31,Information Technology,1.127
+2024-01-31,Materials,2.125
+2024-01-31,Real Estate,2.792
+2024-01-31,Utilities,1.665
+2024-02-15,Communication Services,2.822
+2024-02-15,Consumer Discretionary,3.156
+2024-02-15,Consumer Staples,1.333
+2024-02-15,Energy,3.376
+2024-02-15,Financials,2.064
+2024-02-15,Health Care,2.323
+2024-02-15,Industrials,2.21
+2024-02-15,Information Technology,1.125
+2024-02-15,Materials,2.165
+2024-02-15,Real Estate,2.864
+2024-02-15,Utilities,1.756
+2024-02-29,Communication Services,2.752
+2024-02-29,Consumer Discretionary,3.2
+2024-02-29,Consumer Staples,1.385
+2024-02-29,Energy,3.42
+2024-02-29,Financials,2.081
+2024-02-29,Health Care,2.316
+2024-02-29,Industrials,2.281
+2024-02-29,Information Technology,1.157
+2024-02-29,Materials,2.277
+2024-02-29,Real Estate,2.733
+2024-02-29,Utilities,1.758
+2024-03-15,Communication Services,2.706
+2024-03-15,Consumer Discretionary,3.226
+2024-03-15,Consumer Staples,1.327
+2024-03-15,Energy,3.524
+2024-03-15,Financials,2.209
+2024-03-15,Health Care,2.382
+2024-03-15,Industrials,2.478
+2024-03-15,Information Technology,1.196
+2024-03-15,Materials,2.474
+2024-03-15,Real Estate,2.759
+2024-03-15,Utilities,1.839
+2024-03-28,Communication Services,2.764
+2024-03-28,Consumer Discretionary,3.242
+2024-03-28,Consumer Staples,1.488
+2024-03-28,Energy,3.578
+2024-03-28,Financials,2.188
+2024-03-28,Health Care,2.377
+2024-03-28,Industrials,2.322
+2024-03-28,Information Technology,1.204
+2024-03-28,Materials,2.446
+2024-03-28,Real Estate,2.892
+2024-03-28,Utilities,1.804
+2024-04-15,Communication Services,2.543
+2024-04-15,Consumer Discretionary,3.249
+2024-04-15,Consumer Staples,1.432
+2024-04-15,Energy,3.68
+2024-04-15,Financials,2.141
+2024-04-15,Health Care,2.404
+2024-04-15,Industrials,2.415
+2024-04-15,Information Technology,1.23
+2024-04-15,Materials,2.562
+2024-04-15,Real Estate,2.931
+2024-04-15,Utilities,1.766
+2024-04-30,Communication Services,2.647
+2024-04-30,Consumer Discretionary,3.274
+2024-04-30,Consumer Staples,1.466
+2024-04-30,Energy,3.62
+2024-04-30,Financials,2.153
+2024-04-30,Health Care,2.425
+2024-04-30,Industrials,2.416
+2024-04-30,Information Technology,1.245
+2024-04-30,Materials,2.557
+2024-04-30,Real Estate,2.889
+2024-04-30,Utilities,1.795
+2024-05-15,Communication Services,2.718
+2024-05-15,Consumer Discretionary,3.305
+2024-05-15,Consumer Staples,1.509
+2024-05-15,Energy,3.375
+2024-05-15,Financials,2.154
+2024-05-15,Health Care,2.398
+2024-05-15,Industrials,2.387
+2024-05-15,Information Technology,1.291
+2024-05-15,Materials,2.603
+2024-05-15,Real Estate,2.893
+2024-05-15,Utilities,1.918
+2024-05-31,Communication Services,2.776
+2024-05-31,Consumer Discretionary,3.289
+2024-05-31,Consumer Staples,1.497
+2024-05-31,Energy,3.387
+2024-05-31,Financials,2.131
+2024-05-31,Health Care,2.452
+2024-05-31,Industrials,2.534
+2024-05-31,Information Technology,1.36
+2024-05-31,Materials,2.543
+2024-05-31,Real Estate,2.968
+2024-05-31,Utilities,2.033
+2024-06-14,Communication Services,2.828
+2024-06-14,Consumer Discretionary,3.335
+2024-06-14,Consumer Staples,1.58
+2024-06-14,Energy,3.447
+2024-06-14,Financials,2.245
+2024-06-14,Health Care,2.476
+2024-06-14,Industrials,2.568
+2024-06-14,Information Technology,1.709
+2024-06-14,Materials,2.66
+2024-06-14,Real Estate,2.976
+2024-06-14,Utilities,2.143
+2024-06-28,Communication Services,2.848
+2024-06-28,Consumer Discretionary,3.376
+2024-06-28,Consumer Staples,1.572
+2024-06-28,Energy,3.522
+2024-06-28,Financials,2.226
+2024-06-28,Health Care,2.523
+2024-06-28,Industrials,2.57
+2024-06-28,Information Technology,1.691
+2024-06-28,Materials,2.597
+2024-06-28,Real Estate,2.963
+2024-06-28,Utilities,2.055
+2024-07-15,Communication Services,2.881
+2024-07-15,Consumer Discretionary,3.387
+2024-07-15,Consumer Staples,1.573
+2024-07-15,Energy,3.493
+2024-07-15,Financials,2.237
+2024-07-15,Health Care,2.455
+2024-07-15,Industrials,2.58
+2024-07-15,Information Technology,1.711
+2024-07-15,Materials,2.664
+2024-07-15,Real Estate,2.959
+2024-07-15,Utilities,1.983
+2024-07-31,Communication Services,2.572
+2024-07-31,Consumer Discretionary,3.203
+2024-07-31,Consumer Staples,1.523
+2024-07-31,Energy,3.378
+2024-07-31,Financials,2.187
+2024-07-31,Health Care,2.451
+2024-07-31,Industrials,2.456
+2024-07-31,Information Technology,1.635
+2024-07-31,Materials,2.628
+2024-07-31,Real Estate,2.91
+2024-07-31,Utilities,1.871
+2024-08-15,Communication Services,2.377
+2024-08-15,Consumer Discretionary,3.305
+2024-08-15,Consumer Staples,1.533
+2024-08-15,Energy,3.414
+2024-08-15,Financials,2.181
+2024-08-15,Health Care,2.436
+2024-08-15,Industrials,2.631
+2024-08-15,Information Technology,1.712
+2024-08-15,Materials,2.601
+2024-08-15,Real Estate,2.898
+2024-08-15,Utilities,1.906
+2024-08-30,Communication Services,2.509
+2024-08-30,Consumer Discretionary,3.358
+2024-08-30,Consumer Staples,1.643
+2024-08-30,Energy,3.462
+2024-08-30,Financials,2.205
+2024-08-30,Health Care,2.47
+2024-08-30,Industrials,2.585
+2024-08-30,Information Technology,1.706
+2024-08-30,Materials,2.614
+2024-08-30,Real Estate,2.965
+2024-08-30,Utilities,1.969
+2024-09-13,Communication Services,2.104
+2024-09-13,Consumer Discretionary,3.35
+2024-09-13,Consumer Staples,1.643
+2024-09-13,Energy,3.507
+2024-09-13,Financials,2.214
+2024-09-13,Health Care,2.501
+2024-09-13,Industrials,2.585
+2024-09-13,Information Technology,1.753
+2024-09-13,Materials,2.697
+2024-09-13,Real Estate,3.129
+2024-09-13,Utilities,2.049
+2024-09-30,Communication Services,1.904
+2024-09-30,Consumer Discretionary,3.225
+2024-09-30,Consumer Staples,1.562
+2024-09-30,Energy,3.576
+2024-09-30,Financials,2.161
+2024-09-30,Health Care,2.495
+2024-09-30,Industrials,2.565
+2024-09-30,Information Technology,1.754
+2024-09-30,Materials,2.703
+2024-09-30,Real Estate,3.061
+2024-09-30,Utilities,1.927
+2024-10-15,Communication Services,1.828
+2024-10-15,Consumer Discretionary,3.254
+2024-10-15,Consumer Staples,1.515
+2024-10-15,Energy,3.49
+2024-10-15,Financials,2.139
+2024-10-15,Health Care,2.449
+2024-10-15,Industrials,2.515
+2024-10-15,Information Technology,1.877
+2024-10-15,Materials,2.766
+2024-10-15,Real Estate,3.051
+2024-10-15,Utilities,1.818
+2024-10-31,Communication Services,1.861
+2024-10-31,Consumer Discretionary,3.112
+2024-10-31,Consumer Staples,1.525
+2024-10-31,Energy,3.467
+2024-10-31,Financials,2.142
+2024-10-31,Health Care,2.392
+2024-10-31,Industrials,2.456
+2024-10-31,Information Technology,1.883
+2024-10-31,Materials,2.758
+2024-10-31,Real Estate,3.008
+2024-10-31,Utilities,1.845
+2024-11-15,Communication Services,1.839
+2024-11-15,Consumer Discretionary,3.158
+2024-11-15,Consumer Staples,1.52
+2024-11-15,Energy,3.525
+2024-11-15,Financials,2.231
+2024-11-15,Health Care,2.467
+2024-11-15,Industrials,2.513
+2024-11-15,Information Technology,1.928
+2024-11-15,Materials,2.912
+2024-11-15,Real Estate,3.19
+2024-11-15,Utilities,1.89
+2024-11-29,Communication Services,2.006
+2024-11-29,Consumer Discretionary,3.166
+2024-11-29,Consumer Staples,1.553
+2024-11-29,Energy,3.443
+2024-11-29,Financials,2.243
+2024-11-29,Health Care,2.478
+2024-11-29,Industrials,2.454
+2024-11-29,Information Technology,1.93
+2024-11-29,Materials,3.001
+2024-11-29,Real Estate,3.2
+2024-11-29,Utilities,1.937
+2024-12-13,Communication Services,1.908
+2024-12-13,Consumer Discretionary,3.203
+2024-12-13,Consumer Staples,1.617
+2024-12-13,Energy,3.596
+2024-12-13,Financials,2.257
+2024-12-13,Health Care,2.449
+2024-12-13,Industrials,2.549
+2024-12-13,Information Technology,1.999
+2024-12-13,Materials,3.318
+2024-12-13,Real Estate,3.209
+2024-12-13,Utilities,2.033
+2024-12-31,Communication Services,1.875
+2024-12-31,Consumer Discretionary,3.123
+2024-12-31,Consumer Staples,1.748
+2024-12-31,Energy,3.57
+2024-12-31,Financials,2.305
+2024-12-31,Health Care,2.486
+2024-12-31,Industrials,2.552
+2024-12-31,Information Technology,2.036
+2024-12-31,Materials,3.36
+2024-12-31,Real Estate,3.152
+2024-12-31,Utilities,2.059
+2025-01-15,Communication Services,1.81
+2025-01-15,Consumer Discretionary,3.138
+2025-01-15,Consumer Staples,1.813
+2025-01-15,Energy,3.672
+2025-01-15,Financials,2.34
+2025-01-15,Health Care,2.586
+2025-01-15,Industrials,2.562
+2025-01-15,Information Technology,2.028
+2025-01-15,Materials,3.398
+2025-01-15,Real Estate,3.198
+2025-01-15,Utilities,2.097
+2025-01-31,Communication Services,1.812
+2025-01-31,Consumer Discretionary,3.016
+2025-01-31,Consumer Staples,1.763
+2025-01-31,Energy,3.597
+2025-01-31,Financials,2.282
+2025-01-31,Health Care,2.49
+2025-01-31,Industrials,2.501
+2025-01-31,Information Technology,1.943
+2025-01-31,Materials,3.37
+2025-01-31,Real Estate,3.281
+2025-01-31,Utilities,2.036
+2025-02-14,Communication Services,1.963
+2025-02-14,Consumer Discretionary,3.185
+2025-02-14,Consumer Staples,1.889
+2025-02-14,Energy,3.669
+2025-02-14,Financials,2.42
+2025-02-14,Health Care,2.616
+2025-02-14,Industrials,2.602
+2025-02-14,Information Technology,1.973
+2025-02-14,Materials,3.586
+2025-02-14,Real Estate,3.384
+2025-02-14,Utilities,2.182
+2025-02-28,Communication Services,2.054
+2025-02-28,Consumer Discretionary,3.278
+2025-02-28,Consumer Staples,1.914
+2025-02-28,Energy,3.723
+2025-02-28,Financials,2.455
+2025-02-28,Health Care,2.658
+2025-02-28,Industrials,2.639
+2025-02-28,Information Technology,2.035
+2025-02-28,Materials,3.742
+2025-02-28,Real Estate,3.406
+2025-02-28,Utilities,2.236
+2025-03-14,Communication Services,2.088
+2025-03-14,Consumer Discretionary,3.416
+2025-03-14,Consumer Staples,1.947
+2025-03-14,Energy,3.817
+2025-03-14,Financials,2.518
+2025-03-14,Health Care,2.776
+2025-03-14,Industrials,2.73
+2025-03-14,Information Technology,2.101
+2025-03-14,Materials,3.953
+2025-03-14,Real Estate,3.445
+2025-03-14,Utilities,2.263
+2025-03-31,Communication Services,2.076
+2025-03-31,Consumer Discretionary,3.363
+2025-03-31,Consumer Staples,1.904
+2025-03-31,Energy,3.699
+2025-03-31,Financials,2.453
+2025-03-31,Health Care,2.721
+2025-03-31,Industrials,2.788
+2025-03-31,Information Technology,2.054
+2025-03-31,Materials,4.294
+2025-03-31,Real Estate,3.398
+2025-03-31,Utilities,2.302
+2025-04-15,Communication Services,1.99
+2025-04-15,Consumer Discretionary,3.542
+2025-04-15,Consumer Staples,1.947
+2025-04-15,Energy,3.648
+2025-04-15,Financials,2.505
+2025-04-15,Health Care,2.866
+2025-04-15,Industrials,2.833
+2025-04-15,Information Technology,2.107
+2025-04-15,Materials,4.736
+2025-04-15,Real Estate,3.469
+2025-04-15,Utilities,2.259
+2025-04-30,Communication Services,2.048
+2025-04-30,Consumer Discretionary,3.513
+2025-04-30,Consumer Staples,1.974
+2025-04-30,Energy,3.717
+2025-04-30,Financials,2.54
+2025-04-30,Health Care,2.93
+2025-04-30,Industrials,2.911
+2025-04-30,Information Technology,2.073
+2025-04-30,Materials,4.625
+2025-04-30,Real Estate,3.498
+2025-04-30,Utilities,2.254
+2025-05-15,Communication Services,2.151
+2025-05-15,Consumer Discretionary,3.598
+2025-05-15,Consumer Staples,2.031
+2025-05-15,Energy,3.852
+2025-05-15,Financials,2.585
+2025-05-15,Health Care,2.995
+2025-05-15,Industrials,2.946
+2025-05-15,Information Technology,2.114
+2025-05-15,Materials,4.11
+2025-05-15,Real Estate,3.583
+2025-05-15,Utilities,2.361
+2025-05-30,Communication Services,2.079
+2025-05-30,Consumer Discretionary,3.49
+2025-05-30,Consumer Staples,1.929
+2025-05-30,Energy,3.917
+2025-05-30,Financials,2.458
+2025-05-30,Health Care,2.924
+2025-05-30,Industrials,2.868
+2025-05-30,Information Technology,1.962
+2025-05-30,Materials,4.02
+2025-05-30,Real Estate,3.476
+2025-05-30,Utilities,2.219
+2025-06-13,Communication Services,2.137
+2025-06-13,Consumer Discretionary,3.591
+2025-06-13,Consumer Staples,1.954
+2025-06-13,Energy,3.838
+2025-06-13,Financials,2.47
+2025-06-13,Health Care,2.938
+2025-06-13,Industrials,2.886
+2025-06-13,Information Technology,1.941
+2025-06-13,Materials,4.097
+2025-06-13,Real Estate,3.521
+2025-06-13,Utilities,2.271
+2025-06-30,Communication Services,2.188
+2025-06-30,Consumer Discretionary,3.738
+2025-06-30,Consumer Staples,2.087
+2025-06-30,Energy,3.845
+2025-06-30,Financials,2.519
+2025-06-30,Health Care,3.032
+2025-06-30,Industrials,2.978
+2025-06-30,Information Technology,2.072
+2025-06-30,Materials,4.258
+2025-06-30,Real Estate,3.725
+2025-06-30,Utilities,2.491
+2025-07-15,Communication Services,2.104
+2025-07-15,Consumer Discretionary,3.624
+2025-07-15,Consumer Staples,2.084
+2025-07-15,Energy,3.779
+2025-07-15,Financials,2.5
+2025-07-15,Health Care,2.979
+2025-07-15,Industrials,2.909
+2025-07-15,Information Technology,1.975
+2025-07-15,Materials,3.96
+2025-07-15,Real Estate,3.648
+2025-07-15,Utilities,2.472
+2025-07-31,Communication Services,2.124
+2025-07-31,Consumer Discretionary,3.529
+2025-07-31,Consumer Staples,2.05
+2025-07-31,Energy,3.47
+2025-07-31,Financials,2.472
+2025-07-31,Health Care,2.959
+2025-07-31,Industrials,2.864
+2025-07-31,Information Technology,1.966
+2025-07-31,Materials,3.963
+2025-07-31,Real Estate,3.68
+2025-07-31,Utilities,2.48
+2025-08-15,Communication Services,2.102
+2025-08-15,Consumer Discretionary,3.61
+2025-08-15,Consumer Staples,2.129
+2025-08-15,Energy,3.532
+2025-08-15,Financials,2.531
+2025-08-15,Health Care,2.965
+2025-08-15,Industrials,2.978
+2025-08-15,Information Technology,2.021
+2025-08-15,Materials,4.086
+2025-08-15,Real Estate,3.762
+2025-08-15,Utilities,2.671
+2025-08-29,Communication Services,2.129
+2025-08-29,Consumer Discretionary,3.602
+2025-08-29,Consumer Staples,2.163
+2025-08-29,Energy,3.592
+2025-08-29,Financials,2.607
+2025-08-29,Health Care,2.921
+2025-08-29,Industrials,3.0
+2025-08-29,Information Technology,1.999
+2025-08-29,Materials,3.982
+2025-08-29,Real Estate,3.791
+2025-08-29,Utilities,2.759
+2025-09-15,Communication Services,2.212
+2025-09-15,Consumer Discretionary,3.736
+2025-09-15,Consumer Staples,2.177
+2025-09-15,Energy,3.564
+2025-09-15,Financials,2.637
+2025-09-15,Health Care,3.024
+2025-09-15,Industrials,3.125
+2025-09-15,Information Technology,2.07
+2025-09-15,Materials,4.064
+2025-09-15,Real Estate,3.858
+2025-09-15,Utilities,2.781
+2025-09-30,Communication Services,2.106
+2025-09-30,Consumer Discretionary,3.695
+2025-09-30,Consumer Staples,2.155
+2025-09-30,Energy,3.562
+2025-09-30,Financials,2.623
+2025-09-30,Health Care,2.957
+2025-09-30,Industrials,3.131
+2025-09-30,Information Technology,2.078
+2025-09-30,Materials,4.147
+2025-09-30,Real Estate,3.705
+2025-09-30,Utilities,2.876
+2025-10-15,Communication Services,2.159
+2025-10-15,Consumer Discretionary,3.678
+2025-10-15,Consumer Staples,2.253
+2025-10-15,Energy,3.505
+2025-10-15,Financials,2.664
+2025-10-15,Health Care,2.951
+2025-10-15,Industrials,3.122
+2025-10-15,Information Technology,2.035
+2025-10-15,Materials,4.194
+2025-10-15,Real Estate,3.76
+2025-10-15,Utilities,2.871
+2025-10-31,Communication Services,2.262
+2025-10-31,Consumer Discretionary,3.645
+2025-10-31,Consumer Staples,2.319
+2025-10-31,Energy,3.442
+2025-10-31,Financials,2.713
+2025-10-31,Health Care,2.985
+2025-10-31,Industrials,3.096
+2025-10-31,Information Technology,2.082
+2025-10-31,Materials,4.186
+2025-10-31,Real Estate,3.837
+2025-10-31,Utilities,2.84
+2025-11-14,Communication Services,2.32
+2025-11-14,Consumer Discretionary,3.694
+2025-11-14,Consumer Staples,2.373
+2025-11-14,Energy,3.446
+2025-11-14,Financials,2.787
+2025-11-14,Health Care,3.039
+2025-11-14,Industrials,3.108
+2025-11-14,Information Technology,2.188
+2025-11-14,Materials,4.525
+2025-11-14,Real Estate,3.947
+2025-11-14,Utilities,2.937
+2025-11-28,Communication Services,2.732
+2025-11-28,Consumer Discretionary,3.741
+2025-11-28,Consumer Staples,2.466
+2025-11-28,Energy,3.573
+2025-11-28,Financials,2.839
+2025-11-28,Health Care,3.161
+2025-11-28,Industrials,3.245
+2025-11-28,Information Technology,2.229
+2025-11-28,Materials,4.742
+2025-11-28,Real Estate,4.075
+2025-11-28,Utilities,3.029
+2025-12-15,Communication Services,2.823
+2025-12-15,Consumer Discretionary,3.684
+2025-12-15,Consumer Staples,2.471
+2025-12-15,Energy,3.678
+2025-12-15,Financials,2.928
+2025-12-15,Health Care,3.166
+2025-12-15,Industrials,3.151
+2025-12-15,Information Technology,2.295
+2025-12-15,Materials,4.806
+2025-12-15,Real Estate,4.132
+2025-12-15,Utilities,3.074
+2025-12-31,Communication Services,2.813
+2025-12-31,Consumer Discretionary,3.726
+2025-12-31,Consumer Staples,2.551
+2025-12-31,Energy,3.607
+2025-12-31,Financials,2.874
+2025-12-31,Health Care,3.17
+2025-12-31,Industrials,3.164
+2025-12-31,Information Technology,2.274
+2025-12-31,Materials,4.946
+2025-12-31,Real Estate,4.042
+2025-12-31,Utilities,3.005
+2026-01-15,Communication Services,2.891
+2026-01-15,Consumer Discretionary,3.798
+2026-01-15,Consumer Staples,2.629
+2026-01-15,Energy,3.697
+2026-01-15,Financials,2.804
+2026-01-15,Health Care,3.204
+2026-01-15,Industrials,3.174
+2026-01-15,Information Technology,2.326
+2026-01-15,Materials,4.521
+2026-01-15,Real Estate,4.085
+2026-01-15,Utilities,3.02
+2026-01-30,Communication Services,2.854
+2026-01-30,Consumer Discretionary,3.761
+2026-01-30,Consumer Staples,2.745
+2026-01-30,Energy,3.731
+2026-01-30,Financials,2.901
+2026-01-30,Health Care,3.277
+2026-01-30,Industrials,3.181
+2026-01-30,Information Technology,2.339
+2026-01-30,Materials,4.575
+2026-01-30,Real Estate,4.041
+2026-01-30,Utilities,3.028
+2026-02-13,Communication Services,3.036
+2026-02-13,Consumer Discretionary,3.858
+2026-02-13,Consumer Staples,2.839
+2026-02-13,Energy,3.842
+2026-02-13,Financials,2.94
+2026-02-13,Health Care,3.327
+2026-02-13,Industrials,3.233
+2026-02-13,Information Technology,2.356
+2026-02-13,Materials,4.621
+2026-02-13,Real Estate,4.663
+2026-02-13,Utilities,3.117
+2026-02-27,Communication Services,2.939
+2026-02-27,Consumer Discretionary,3.776
+2026-02-27,Consumer Staples,2.803
+2026-02-27,Energy,3.808
+2026-02-27,Financials,2.927
+2026-02-27,Health Care,3.323
+2026-02-27,Industrials,3.198
+2026-02-27,Information Technology,2.366
+2026-02-27,Materials,4.567
+2026-02-27,Real Estate,4.811
+2026-02-27,Utilities,3.212
+2026-03-13,Communication Services,2.802
+2026-03-13,Consumer Discretionary,3.923
+2026-03-13,Consumer Staples,2.838
+2026-03-13,Energy,3.891
+2026-03-13,Financials,3.044
+2026-03-13,Health Care,3.346
+2026-03-13,Industrials,3.298
+2026-03-13,Information Technology,2.371
+2026-03-13,Materials,4.52
+2026-03-13,Real Estate,4.948
+2026-03-13,Utilities,3.181
+2026-03-31,Communication Services,2.892
+2026-03-31,Consumer Discretionary,4.05
+2026-03-31,Consumer Staples,2.896
+2026-03-31,Energy,3.904
+2026-03-31,Financials,3.195
+2026-03-31,Health Care,3.464
+2026-03-31,Industrials,3.504
+2026-03-31,Information Technology,2.538
+2026-03-31,Materials,4.518
+2026-03-31,Real Estate,5.007
+2026-03-31,Utilities,3.281
+2026-04-15,Communication Services,2.837
+2026-04-15,Consumer Discretionary,4.086
+2026-04-15,Consumer Staples,2.87
+2026-04-15,Energy,3.676
+2026-04-15,Financials,3.117
+2026-04-15,Health Care,3.422
+2026-04-15,Industrials,3.434
+2026-04-15,Information Technology,2.597
+2026-04-15,Materials,4.441
+2026-04-15,Real Estate,4.938
+2026-04-15,Utilities,3.196
+2026-04-30,Communication Services,2.842
+2026-04-30,Consumer Discretionary,4.171
+2026-04-30,Consumer Staples,2.965
+2026-04-30,Energy,3.815
+2026-04-30,Financials,3.161
+2026-04-30,Health Care,3.523
+2026-04-30,Industrials,3.595
+2026-04-30,Information Technology,2.633
+2026-04-30,Materials,4.424
+2026-04-30,Real Estate,4.939
+2026-04-30,Utilities,3.207
+2026-05-15,Communication Services,2.899
+2026-05-15,Consumer Discretionary,4.333
+2026-05-15,Consumer Staples,3.143
+2026-05-15,Energy,3.851
+2026-05-15,Financials,3.214
+2026-05-15,Health Care,3.686
+2026-05-15,Industrials,3.758
+2026-05-15,Information Technology,2.748
+2026-05-15,Materials,4.543
+2026-05-15,Real Estate,5.099
+2026-05-15,Utilities,3.374
+2026-05-29,Communication Services,3.05
+2026-05-29,Consumer Discretionary,4.335
+2026-05-29,Consumer Staples,3.248
+2026-05-29,Energy,3.926
+2026-05-29,Financials,3.309
+2026-05-29,Health Care,3.805
+2026-05-29,Industrials,3.831
+2026-05-29,Information Technology,2.751
+2026-05-29,Materials,4.634
+2026-05-29,Real Estate,5.15
+2026-05-29,Utilities,3.542
+2026-06-15,Communication Services,3.14
+2026-06-15,Consumer Discretionary,4.53
+2026-06-15,Consumer Staples,3.429
+2026-06-15,Energy,3.995
+2026-06-15,Financials,3.431
+2026-06-15,Health Care,3.839
+2026-06-15,Industrials,3.909
+2026-06-15,Information Technology,2.892
+2026-06-15,Materials,4.8
+2026-06-15,Real Estate,5.214
+2026-06-15,Utilities,3.621
+2026-06-30,Communication Services,3.167
+2026-06-30,Consumer Discretionary,4.573
+2026-06-30,Consumer Staples,3.467
+2026-06-30,Energy,4.102
+2026-06-30,Financials,3.463
+2026-06-30,Health Care,3.925
+2026-06-30,Industrials,3.954
+2026-06-30,Information Technology,2.851
+2026-06-30,Materials,5.052
+2026-06-30,Real Estate,5.456
+2026-06-30,Utilities,3.938
+2026-07-15,Communication Services,3.009
+2026-07-15,Consumer Discretionary,4.551
+2026-07-15,Consumer Staples,3.329
+2026-07-15,Energy,4.201
+2026-07-15,Financials,3.442
+2026-07-15,Health Care,3.938
+2026-07-15,Industrials,3.881
+2026-07-15,Information Technology,2.867
+2026-07-15,Materials,5.027
+2026-07-15,Real Estate,5.464
+2026-07-15,Utilities,3.827
+2026-07-31,Communication Services,3.014
+2026-07-31,Consumer Discretionary,4.368
+2026-07-31,Consumer Staples,3.231
+2026-07-31,Energy,4.185
+2026-07-31,Financials,3.277
+2026-07-31,Health Care,3.823
+2026-07-31,Industrials,3.799
+2026-07-31,Information Technology,2.681
+2026-07-31,Materials,4.886
+2026-07-31,Real Estate,5.398
+2026-07-31,Utilities,3.735
+2026-08-14,Communication Services,2.872
+2026-08-14,Consumer Discretionary,4.275
+2026-08-14,Consumer Staples,3.093
+2026-08-14,Energy,4.062
+2026-08-14,Financials,3.107
+2026-08-14,Health Care,3.61
+2026-08-14,Industrials,3.583
+2026-08-14,Information Technology,2.556
+2026-08-14,Materials,4.653
+2026-08-14,Real Estate,5.469
+2026-08-14,Utilities,3.503
+2026-08-31,Communication Services,2.995
+2026-08-31,Consumer Discretionary,4.476
+2026-08-31,Consumer Staples,3.309
+2026-08-31,Energy,4.185
+2026-08-31,Financials,3.224
+2026-08-31,Health Care,3.748
+2026-08-31,Industrials,3.717
+2026-08-31,Information Technology,2.659
+2026-08-31,Materials,4.812
+2026-08-31,Real Estate,5.396
+2026-08-31,Utilities,3.649
+2026-09-15,Communication Services,3.087
+2026-09-15,Consumer Discretionary,4.493
+2026-09-15,Consumer Staples,3.265
+2026-09-15,Energy,4.295
+2026-09-15,Financials,3.304
+2026-09-15,Health Care,3.776
+2026-09-15,Industrials,3.828
+2026-09-15,Information Technology,2.648
+2026-09-15,Materials,4.883
+2026-09-15,Real Estate,5.544
+2026-09-15,Utilities,3.706
+2026-09-30,Communication Services,2.996
+2026-09-30,Consumer Discretionary,4.654
+2026-09-30,Consumer Staples,3.343
+2026-09-30,Energy,4.411
+2026-09-30,Financials,3.492
+2026-09-30,Health Care,3.795
+2026-09-30,Industrials,3.894
+2026-09-30,Information Technology,2.63
+2026-09-30,Materials,4.976
+2026-09-30,Real Estate,5.659
+2026-09-30,Utilities,3.882
+2026-10-15,Communication Services,2.943
+2026-10-15,Consumer Discretionary,4.67
+2026-10-15,Consumer Staples,3.306
+2026-10-15,Energy,4.477
+2026-10-15,Financials,3.478
+2026-10-15,Health Care,3.918
+2026-10-15,Industrials,3.952
+2026-10-15,Information Technology,2.595
+2026-10-15,Materials,5.144
+2026-10-15,Real Estate,5.733
+2026-10-15,Utilities,3.899
+2026-10-30,Communication Services,3.003
+2026-10-30,Consumer Discretionary,4.596
+2026-10-30,Consumer Staples,3.237
+2026-10-30,Energy,4.491
+2026-10-30,Financials,3.486
+2026-10-30,Health Care,3.603
+2026-10-30,Industrials,3.924
+2026-10-30,Information Technology,2.544
+2026-10-30,Materials,5.143
+2026-10-30,Real Estate,5.644
+2026-10-30,Utilities,3.913
+2026-11-13,Communication Services,3.052
+2026-11-13,Consumer Discretionary,4.482
+2026-11-13,Consumer Staples,3.229
+2026-11-13,Energy,4.412
+2026-11-13,Financials,3.522
+2026-11-13,Health Care,3.625
+2026-11-13,Industrials,3.812
+2026-11-13,Information Technology,2.636
+2026-11-13,Materials,5.093
+2026-11-13,Real Estate,5.737
+2026-11-13,Utilities,3.965
+2026-11-30,Communication Services,3.168
+2026-11-30,Consumer Discretionary,4.456
+2026-11-30,Consumer Staples,3.248
+2026-11-30,Energy,4.542
+2026-11-30,Financials,3.625
+2026-11-30,Health Care,3.643
+2026-11-30,Industrials,3.979
+2026-11-30,Information Technology,2.794
+2026-11-30,Materials,5.258
+2026-11-30,Real Estate,5.517
+2026-11-30,Utilities,4.053
