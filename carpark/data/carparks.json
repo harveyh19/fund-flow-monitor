@@ -176,6 +176,138 @@
   "evidence": "address/name matches 'Plaza'"
  },
  {
+  "park_Id": "tdcp5",
+  "carpark": "City Hall Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Central & Western",
+  "lat": 22.28191055,
+  "lon": 114.16213972,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdcp7",
+  "carpark": "Kennedy Town Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Central & Western",
+  "lat": 22.281789590964,
+  "lon": 114.1289777931,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdc95p1",
+  "carpark": "Queensway Government Offices",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Central & Western",
+  "lat": 22.27772141,
+  "lon": 114.16388702,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdcp2",
+  "carpark": "Rumsey Street Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Central & Western",
+  "lat": 22.28740848,
+  "lon": 114.15322694,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdcp8",
+  "carpark": "Star Ferry Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Central & Western",
+  "lat": 22.28275461,
+  "lon": 114.16043975,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdc362p1",
+  "carpark": "Chai Wan Municipal Services Building",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Eastern",
+  "lat": 22.263329613464,
+  "lon": 114.23996961408,
+  "evidence": "name matches 'Municipal Services Building'"
+ },
+ {
+  "park_Id": "tdc395p1",
+  "carpark": "North Point Government Offices (GOLDWAY PARKING LIMITED)",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Eastern",
+  "lat": 22.292274727688,
+  "lon": 114.2084106387,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdcp9",
+  "carpark": "Shau Kei Wan Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Eastern",
+  "lat": 22.278806935348,
+  "lon": 114.22929555525,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdcp10",
+  "carpark": "Aberdeen Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Southern",
+  "lat": 22.25027272,
+  "lon": 114.15661803,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdcp11",
+  "carpark": "Tin Hau Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "hk-island",
+  "district": "Wan Chai",
+  "lat": 22.28288221,
+  "lon": 114.19166511,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdc8p3",
+  "carpark": "MTR Hong Kong Station Car Park",
+  "mall": null,
+  "tier": "mtr",
+  "region": "hk-island",
+  "district": "Central & Western",
+  "lat": 22.285922464,
+  "lon": 114.157505851,
+  "evidence": "park_Id in MTR group (tdc8p)"
+ },
+ {
+  "park_Id": "tdc8p11",
+  "carpark": "MTR Ocean Park Station Car Park",
+  "mall": null,
+  "tier": "mtr",
+  "region": "hk-island",
+  "district": "Southern",
+  "lat": 22.248763404,
+  "lon": 114.174499261,
+  "evidence": "park_Id in MTR group (tdc8p)"
+ },
+ {
   "park_Id": "tdc121p1",
   "carpark": "Airside",
   "mall": "AIRSIDE",
@@ -768,6 +900,83 @@
   "lat": 22.31575,
   "lon": 114.165453,
   "evidence": "address/name matches 'Shopping Centre'"
+ },
+ {
+  "park_Id": "tdc71p1",
+  "carpark": "To Kwa Wan Market and Government Offices",
+  "mall": null,
+  "tier": "government",
+  "region": "kowloon",
+  "district": "Kowloon City",
+  "lat": 22.31724516,
+  "lon": 114.1880186,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdc58p2",
+  "carpark": "Lei Yue Mun Municipal Services Building",
+  "mall": null,
+  "tier": "government",
+  "region": "kowloon",
+  "district": "Kwun Tong",
+  "lat": 22.29226875,
+  "lon": 114.23883057,
+  "evidence": "name matches 'Municipal Services Building'"
+ },
+ {
+  "park_Id": "tdc10p3",
+  "carpark": "Cheung Sha Wan Government Offices Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "kowloon",
+  "district": "Sham Shui Po",
+  "lat": 22.331759072,
+  "lon": 114.160364488,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdcp12",
+  "carpark": "Sheung Fung Street Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "kowloon",
+  "district": "Wong Tai Sin",
+  "lat": 22.34395897,
+  "lon": 114.19705899,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdc438p1",
+  "carpark": "West Kowloon Government Offices",
+  "mall": null,
+  "tier": "government",
+  "region": "kowloon",
+  "district": "Yau Tsim Mong",
+  "lat": 22.312680465444,
+  "lon": 114.16339945451,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdc8p13",
+  "carpark": "Hong Kong West Kowloon Station Car Park",
+  "mall": null,
+  "tier": "mtr",
+  "region": "kowloon",
+  "district": "Yau Tsim Mong",
+  "lat": 22.30384039,
+  "lon": 114.1643756,
+  "evidence": "park_Id in MTR group (tdc8p)"
+ },
+ {
+  "park_Id": "tdc8p2",
+  "carpark": "MTR Kowloon Station Car Park",
+  "mall": null,
+  "tier": "mtr",
+  "region": "kowloon",
+  "district": "Yau Tsim Mong",
+  "lat": 22.305013661,
+  "lon": 114.161918989,
+  "evidence": "park_Id in MTR group (tdc8p)"
  },
  {
   "park_Id": "tdc49p4",
@@ -1769,5 +1978,137 @@
   "lat": 22.451349605191,
   "lon": 114.00275254317,
   "evidence": "address/name matches 'Plaza'"
+ },
+ {
+  "park_Id": "tdc364p1",
+  "carpark": "Tung Chung Municipal Services Building Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "new-territories",
+  "district": "Islands",
+  "lat": 22.29072153054,
+  "lon": 113.9435745665,
+  "evidence": "name matches 'Municipal Services Building'"
+ },
+ {
+  "park_Id": "tdcp6",
+  "carpark": "Kwai Fong Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "new-territories",
+  "district": "Kwai Tsing",
+  "lat": 22.35548531,
+  "lon": 114.1273145,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdc56p1",
+  "carpark": "Car Park of North District Government Offices",
+  "mall": null,
+  "tier": "government",
+  "region": "new-territories",
+  "district": "North",
+  "lat": 22.49464226,
+  "lon": 114.13826752,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdc10p1",
+  "carpark": "Sai Kung Government Offices Carpark",
+  "mall": null,
+  "tier": "government",
+  "region": "new-territories",
+  "district": "Sai Kung",
+  "lat": 22.382026,
+  "lon": 114.272443,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdc335p1",
+  "carpark": "Tseung Kwan O Government Offices Public Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "new-territories",
+  "district": "Sai Kung",
+  "lat": 22.30417742476,
+  "lon": 114.25690216938,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdc10p2",
+  "carpark": "Shatin Government Offices",
+  "mall": null,
+  "tier": "government",
+  "region": "new-territories",
+  "district": "Sha Tin",
+  "lat": 22.385732692,
+  "lon": 114.186986002,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdc397p1",
+  "carpark": "Tai Po Government Offices Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "new-territories",
+  "district": "Tai Po",
+  "lat": 22.451246322048,
+  "lon": 114.16415371078,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdcp3",
+  "carpark": "Tsuen Wan Car Park",
+  "mall": null,
+  "tier": "government",
+  "region": "new-territories",
+  "district": "Tsuen Wan",
+  "lat": 22.37284735,
+  "lon": 114.11860252,
+  "evidence": "park_Id is a Transport Department car park (tdcp)"
+ },
+ {
+  "park_Id": "tdc408p1",
+  "carpark": "Tuen Mun Government Offices",
+  "mall": null,
+  "tier": "government",
+  "region": "new-territories",
+  "district": "Tuen Mun",
+  "lat": 22.390316616446,
+  "lon": 113.9762763677,
+  "evidence": "name matches 'Government Offices'"
+ },
+ {
+  "park_Id": "tdc8p1",
+  "carpark": "MTR Tsing Yi Station Car Park",
+  "mall": null,
+  "tier": "mtr",
+  "region": "new-territories",
+  "district": "Kwai Tsing",
+  "lat": 22.358415316,
+  "lon": 114.107331183,
+  "evidence": "park_Id in MTR group (tdc8p)"
+ },
+ {
+  "park_Id": "tdc8p14",
+  "carpark": "MTR Tsuen Wan West Station Car Park",
+  "mall": null,
+  "tier": "mtr",
+  "region": "new-territories",
+  "district": "Tsuen Wan",
+  "lat": 22.369194653217,
+  "lon": 114.10887429569,
+  "evidence": "park_Id in MTR group (tdc8p)"
+ },
+ {
+  "park_Id": "tdc8p15",
+  "carpark": "Kam Sheung Road Station Car Park",
+  "mall": null,
+  "tier": "mtr",
+  "region": "new-territories",
+  "district": "Yuen Long",
+  "lat": 22.434347164736,
+  "lon": 114.06288082468,
+  "evidence": "park_Id in MTR group (tdc8p)"
  }
 ]

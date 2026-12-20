@@ -1,12 +1,12 @@
-"""Offline tests for carpark/classify_malls.py (no network)."""
+"""Offline tests for carpark/classify_carparks.py (no network)."""
 import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-import classify_malls as cm  # noqa: E402
+import classify_carparks as cm  # noqa: E402
 
-DATA = Path(__file__).parent / "data" / "malls.json"
+DATA = Path(__file__).parent / "data" / "carparks.json"
 
 
 def cp(pid, name, district, display=""):
@@ -25,7 +25,8 @@ def test_region_mapping_covers_18_districts_and_suffix():
 
 def test_street_named_place_is_not_a_mall():
     # Regression: "1 Edinburgh Place" matched \bplace\b before the fix.
-    malls, _ = cm.classify([cp("tdcp5", "City Hall Car Park",
+    # (Non-TD id: real City Hall, tdcp5, is kept as a government car park.)
+    malls, _ = cm.classify([cp("x1", "Some Car Park",
                                "Central & Western",
                                "1 Edinburgh Place, Central, Hong Kong")])
     assert malls == []
@@ -70,6 +71,28 @@ def test_committed_output_is_well_formed():
     ids = [m["park_Id"] for m in malls]
     assert len(ids) == len(set(ids))
     assert {m["region"] for m in malls} == {"hk-island", "kowloon", "new-territories"}
-    assert {m["tier"] for m in malls} <= {"commercial", "estate"}
+    assert {m["tier"] for m in malls} == {"commercial", "estate", "mtr", "government"}
     assert set(cm.COMMERCIAL) <= set(ids)
     assert not set(ids) & cm.NOT_MALL
+
+
+def test_mtr_station_and_mtr_mall_tiers():
+    malls, _ = cm.classify([
+        cp("tdc8p1", "MTR Tsing Yi Station Car Park", "Kwai Tsing"),
+        cp("tdc8p10", "ELEMENTS Carpark", "Yau Tsim Mong"),
+    ])
+    tiers = {m["park_Id"]: m["tier"] for m in malls}
+    assert tiers == {"tdc8p1": "mtr", "tdc8p10": "commercial"}
+
+
+def test_government_by_td_id_and_by_name():
+    malls, _ = cm.classify([
+        cp("tdcp5", "City Hall Car Park", "Central & Western",
+           "1 Edinburgh Place, Central, Hong Kong"),
+        cp("tdc10p2", "Shatin Government Offices", "Sha Tin"),
+        cp("tdc58p2", "Lei Yue Mun Municipal Services Building", "Kwun Tong"),
+        cp("tdc8p99x", "Not an id pattern", "Sha Tin"),
+        cp("tdcp", "No number", "Sha Tin"),
+    ])
+    assert {m["park_Id"]: m["tier"] for m in malls} == {
+        "tdcp5": "government", "tdc10p2": "government", "tdc58p2": "government"}

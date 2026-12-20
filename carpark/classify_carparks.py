@@ -1,12 +1,17 @@
-"""Build carpark/data/malls.json: which car parks in the HK government's
-"Parking Vacancy Data (One-Stop Version)" feed belong to shopping malls,
-and which region (HK Island / Kowloon / New Territories) each is in.
+"""Build carpark/data/carparks.json: which car parks in the HK government's
+"Parking Vacancy Data (One-Stop Version)" feed to show (shopping malls,
+MTR car parks and government car parks), and which region
+(HK Island / Kowloon / New Territories) each is in.
 
 The feed has no "mall" flag (carpark_Type and nature are empty for ~96% of
 entries), so classification is:
 
   1. COMMERCIAL: a hand-checked list of park_Ids for private / MTR malls.
-  2. ESTATE: car parks whose address names a shopping centre in or next to
+  2. MTR: park_Id prefix "tdc8p" (the feed's MTR group: station car
+     parks and MTR malls such as ELEMENTS and Maritime Square).
+  3. GOVERNMENT: Transport Department public car parks (park_Id "tdcpN")
+     and car parks in Government Offices / Municipal Services Buildings.
+  4. ESTATE: car parks whose address names a shopping centre in or next to
      a public housing estate (mostly Link REIT, park_Id prefix "tdc14p",
      plus Housing Authority centres). Matched by a pattern on the building
      name in the address, minus a hand-checked exclusion list.
@@ -14,8 +19,8 @@ entries), so classification is:
 Every included car park records the rule that included it ("evidence").
 
 Usage:
-    python carpark/classify_malls.py                 # fetch live feed
-    python carpark/classify_malls.py --info FILE     # use a saved copy
+    python carpark/classify_carparks.py                 # fetch live feed
+    python carpark/classify_carparks.py --info FILE     # use a saved copy
 """
 from __future__ import annotations
 
@@ -27,7 +32,7 @@ from pathlib import Path
 
 INFO_URL = ("https://api.data.gov.hk/v1/carpark-info-vacancy"
             "?data=info&vehicleTypes=privateCar&lang=en_US")
-OUT = Path(__file__).parent / "data" / "malls.json"
+OUT = Path(__file__).parent / "data" / "carparks.json"
 
 # 18 District Council districts -> 3 regions (Islands counted as NT).
 REGION_BY_DISTRICT = {
@@ -74,6 +79,12 @@ COMMERCIAL = {
     "tdc322p1": "Park Central",
     "tdc49p1": "Citygate", "tdc49p2": "Citygate", "tdc49p4": "Citygate",
 }
+
+# MTR malls in COMMERCIAL keep tier "commercial"; other tdc8p ids are "mtr".
+MTR_ID = re.compile(r"^tdc8p\d+$")
+# Transport Department public car parks (e.g. City Hall, Rumsey Street).
+TD_ID = re.compile(r"^tdcp\d+$")
+GOVERNMENT_NAME = re.compile(r"government offices|municipal services building", re.I)
 
 # A shopping centre named as the building in the address (or in the name).
 ESTATE_PATTERN = re.compile(
@@ -131,6 +142,14 @@ def classify(carparks: list[dict]) -> tuple[list[dict], list[str]]:
             tier, evidence, mall = "commercial", "hand-checked list", COMMERCIAL[pid]
         elif pid in NOT_MALL:
             continue
+        elif MTR_ID.match(pid):
+            tier, evidence, mall = "mtr", "park_Id in MTR group (tdc8p)", None
+        elif TD_ID.match(pid):
+            tier, evidence, mall = ("government",
+                                    "park_Id is a Transport Department car park (tdcp)",
+                                    None)
+        elif m := GOVERNMENT_NAME.search(cp.get("name", "")):
+            tier, evidence, mall = "government", f"name matches '{m.group(0)}'", None
         else:
             text = f"{cp.get('name', '')} | {address_building(cp)}"
             m = ESTATE_PATTERN.search(text)
@@ -182,7 +201,7 @@ def main(argv: list[str] | None = None) -> int:
     counts = {}
     for m in malls:
         counts[(m["region"], m["tier"])] = counts.get((m["region"], m["tier"]), 0) + 1
-    print(f"{len(malls)} mall car parks of {len(carparks)} -> {out}")
+    print(f"{len(malls)} car parks kept of {len(carparks)} -> {out}")
     for k in sorted(counts):
         print(f"  {k[0]:16} {k[1]:10} {counts[k]}")
     for p in problems:
