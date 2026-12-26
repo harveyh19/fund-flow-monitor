@@ -192,8 +192,9 @@ class FakeSec:
         return Resp(404)
 
 
-@pytest.fixture
-def run_pipeline(tmp_path, monkeypatch):
+def _run(tmp_path, monkeypatch, feeds_off, web=FakeWeb):
+    from fundflow import config
+    monkeypatch.setattr(config, "FEEDS_OFF", feeds_off, raising=False)
     monkeypatch.chdir(tmp_path)
     monkeypatch.setenv("FFM_DATA", str(tmp_path / "data"))
     import importlib
@@ -203,7 +204,7 @@ def run_pipeline(tmp_path, monkeypatch):
     from fundflow.collectors import finra, sfc, southbound, fca, cftc, spdr, universe, sec13f
     for mod in (signals, run, finra, sfc, southbound, fca, cftc, spdr, universe, sec13f):
         importlib.reload(mod)
-    monkeypatch.setattr(run, "make_session", lambda *a, **k: FakeWeb())
+    monkeypatch.setattr(run, "make_session", lambda *a, **k: web())
     monkeypatch.setattr(run, "sec_session", lambda *a, **k: FakeSec())
     monkeypatch.setattr(sec13f.time, "sleep", lambda s: None)
 
@@ -219,6 +220,12 @@ def run_pipeline(tmp_path, monkeypatch):
     monkeypatch.setattr("sys.argv", ["run"])
     run.main()
     return json.loads((tmp_path / "docs" / "signals.json").read_text()), tmp_path
+
+
+@pytest.fixture
+def run_pipeline(tmp_path, monkeypatch):
+    """Every feed switched on: checks the alert rules themselves."""
+    return _run(tmp_path, monkeypatch, {})
 
 
 def test_pipeline_end_to_end(run_pipeline):

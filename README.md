@@ -25,13 +25,18 @@ minutes.
 
 | Feed | Source | Frequency / lag | Evidence that it predicts returns |
 |---|---|---|---|
-| US short interest | FINRA bi-monthly files | twice a month, ~1 week lag | strong |
+| US short interest (**switched off**) | FINRA bi-monthly files | twice a month, ~1 week lag | strong |
 | HK short positions | SFC aggregated reportable short positions | weekly, ~1 week lag | strong (short interest) |
-| UK short positions | FCA aggregate net short positions (≥0.2% notifications) | daily, T+2 | strong (short interest) |
-| Southbound holdings | HKEX Stock Connect shareholding search | daily, T+1 | good (Ding et al., 2025) |
+| UK short positions (**switched off**) | FCA aggregate net short positions (≥0.2% notifications) | daily, T+2 | strong (short interest) |
+| Southbound holdings (**switched off**) | HKEX Stock Connect shareholding search | daily, T+1 | good (Ding et al., 2025) |
 | 13F holdings | SEC EDGAR, 37 tracked managers | quarterly, up to 45 days lag | context only |
 | Futures positioning | CFTC Traders in Financial Futures | weekly, Tuesday data | context only |
-| Sector ETF flows | State Street SPDR NAV + shares outstanding | daily | context only |
+| Sector ETF flows (**switched off**) | State Street SPDR NAV + shares outstanding | daily | context only |
+
+Switched-off feeds are listed with the reason in `FEEDS_OFF` in
+`fundflow/config.py`. They are not downloaded, their stored history is kept,
+and their old numbers are not published as current. With Southbound off there
+is no issued-share count, so HK short % of shares and HK short alerts stop too.
 
 Not yet covered: country ETF flows (iShares blocks automated downloads),
 Hong Kong sector aggregation (no free sector classification).

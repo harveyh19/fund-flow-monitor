@@ -62,6 +62,10 @@ def build(docs, private):
         if sbe is not None:
             line += f" and moved HK${_fmt(abs(sbe))}bn {'out of' if sbe < 0 else 'into'} index ETFs"
         take.append(line + ".")
+    off = {k: v.get("reason") for k, v in (sig.get("data_status") or {}).items()
+           if isinstance(v, dict) and v.get("off")}
+    if off and not take:
+        take.append("None: the feeds behind it are switched off.")
 
     by_feed = {}
     for a in alerts:
@@ -73,7 +77,7 @@ def build(docs, private):
     asof = {k: v.get("as_of") for k, v in status.items() if isinstance(v, dict) and v.get("as_of")}
 
     return dict(gen=gen, counts=counts, take=take, by_feed=by_feed, feeds=feeds, hold=hold,
-                hold_alerts=hold_alerts, bad=bad, asof=asof, tf=tf, n_alerts=len(alerts))
+                hold_alerts=hold_alerts, bad=bad, off=off, asof=asof, tf=tf, n_alerts=len(alerts))
 
 
 def _code(t):
@@ -98,7 +102,8 @@ def to_markdown(d):
             L.append(f"- **{_code(h['holding'])}** ({h.get('holding_name') or ''}): [{h['evidence']}] "
                      f"{h.get('name') or ''}: {h.get('detail')}")
     else:
-        L.append("- No alert touches your holdings this week.")
+        L.append("- No alert touches your holdings this week."
+                 + (f" This is not an all-clear: {len(d['off'])} feeds are switched off." if d["off"] else ""))
     quiet = [h["ticker"] for h in d["hold"] if not h.get("alert_count")]
     if quiet:
         L.append(f"- No alert: {', '.join(_code(q) for q in quiet)}.")
@@ -112,7 +117,13 @@ def to_markdown(d):
             L.append(f"- …and {len(rows) - PER_FEED} more on the dashboard.")
     L.append("")
     L += ["## Data status"]
-    L.append("- All feeds downloaded." if not d["bad"] else f"- Failed this week: {', '.join(d['bad'])}.")
+    if d["bad"]:
+        L.append(f"- Failed this week: {', '.join(d['bad'])}.")
+    else:
+        L.append("- All other feeds downloaded." if d["off"] else "- All feeds downloaded.")
+    if d["off"]:
+        L.append("- Switched off, so nothing new from: "
+                 + "; ".join(f"{k} ({why})" for k, why in d["off"].items()) + ".")
     L.append("- Data as of: " + "; ".join(f"{k} {v}" for k, v in d["asof"].items()) + ".")
     if d["tf"].get("period"):
         L.append(f"- 13F quarter: {d['tf']['period']} vs {d.get('tf', {}).get('prev_period')}.")

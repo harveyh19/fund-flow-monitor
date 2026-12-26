@@ -37,7 +37,24 @@ def clean(o):
     return o
 
 
+FEEDS = ("sp1500_sectors", "sec_shares_outstanding", "finra_short_interest", "sfc_hk_shorts",
+         "hkex_southbound", "fca_uk_shorts", "cftc_futures", "spdr_sector_etfs", "sec_13f",
+         "openfigi_cusip_map")
+
+
+def mark_off(status):
+    """Record switched-off feeds as off, not as working or failed."""
+    unknown = set(config.FEEDS_OFF) - set(FEEDS)
+    if unknown:  # a misspelt name would leave the real feed running
+        raise ValueError(f"config.FEEDS_OFF: unknown feed {sorted(unknown)}")
+    for name, why in config.FEEDS_OFF.items():
+        status[name] = {"ok": None, "off": True, "reason": why}
+
+
 def step(status, name, fn):
+    if name in config.FEEDS_OFF:
+        print(f"[{name}] switched off: {config.FEEDS_OFF[name]}", flush=True)
+        return
     try:
         status[name] = fn()
     except Exception as e:
@@ -86,6 +103,9 @@ def export(res):
     st = []
     for k, v in (res.get("data_status") or {}).items():
         if isinstance(v, dict):
+            if v.get("off"):
+                st.append({"feed": k, "ok": "off", "as_of": None, "note": f"Switched off: {v['reason']}"})
+                continue
             st.append({"feed": k, "ok": v.get("ok"), "as_of": v.get("as_of"),
                        "note": v.get("error") or json.dumps({x: y for x, y in v.items()
                                                              if x not in ("ok", "as_of", "trace")})[:300]})
@@ -130,12 +150,16 @@ def main():
     ap.add_argument("--only", choices=["signals"], default=None)
     a = ap.parse_args()
     status = {}
+    mark_off(status)  # first, so a bad setting stops the run before any download
     if a.only != "signals":
         collect_all(status)
     else:
         old = DOCS / "signals.json"
         if old.exists():
             status = json.loads(old.read_text()).get("data_status", {})
+            for k in [k for k, v in status.items() if isinstance(v, dict) and v.get("off")]:
+                del status[k]
+            mark_off(status)
     res = signals.build(status)
     export(res)
     n = len(res.get("alerts", []))

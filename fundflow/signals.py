@@ -144,8 +144,9 @@ def us_short(alerts):
 # --------------------------------------------------------------- HK shorts
 
 def hk(alerts):
-    sfc = store.read("sfc_shorts")
-    sb = store.read("southbound")
+    sfc = pd.DataFrame() if "sfc_hk_shorts" in config.FEEDS_OFF else store.read("sfc_shorts")
+    # off: no flows, and no "short % of shares" worked out from old share counts
+    sb = pd.DataFrame() if "hkex_southbound" in config.FEEDS_OFF else store.read("southbound")
     out = {}
     issued = pd.Series(dtype=float)
     price = pd.Series(dtype=float)
@@ -500,6 +501,11 @@ def thirteen_f(alerts):
 
 # ------------------------------------------------------------------ main
 
+# section -> the feed it cannot do without (hk() handles its own two feeds)
+SECTION_FEED = {"us_short": "finra_short_interest", "uk": "fca_uk_shorts", "cftc": "cftc_futures",
+                "etf_flows": "spdr_sector_etfs", "thirteen_f": "sec_13f"}
+
+
 def build(status):
     alerts = []
     res = {"generated_at": pd.Timestamp.now("UTC").isoformat(timespec="minutes"),
@@ -507,6 +513,9 @@ def build(status):
     for name, fn in (("us_short", lambda: us_short(alerts)), ("hk", lambda: hk(alerts)),
                      ("uk", lambda: uk(alerts)), ("cftc", cftc),
                      ("etf_flows", lambda: etf(alerts)), ("thirteen_f", lambda: thirteen_f(alerts))):
+        if SECTION_FEED.get(name) in config.FEEDS_OFF:
+            res[name] = {}  # stored numbers are old: do not publish them as current
+            continue
         try:
             res[name] = fn()
         except Exception as e:  # one broken feed must not sink the rest
