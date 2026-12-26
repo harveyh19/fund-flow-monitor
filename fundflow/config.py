@@ -6,6 +6,17 @@ skipped and reported in data_status, so a wrong number cannot silently pull
 the wrong fund's holdings.
 """
 
+# --- Feeds switched off ---------------------------------------------------
+# Feed name (as in data_status) -> why. A feed listed here is not downloaded,
+# its stored history is left untouched, and its old numbers are not published
+# as current. Delete a line to switch that feed back on.
+FEEDS_OFF = {
+    "hkex_southbound": "HKEX's website terms forbid access by script",
+    "spdr_sector_etfs": "not used until State Street gives permission",
+    "fca_uk_shorts": "FCA's website terms forbid automated access without written consent",
+    "finra_short_interest": "FINRA's website terms forbid robots; to move to FINRA's own data service",
+}
+
 # --- 13F filers -----------------------------------------------------------
 # (cik, expect keyword in SEC filer name (case-insensitive), display label)
 # Concentrated stock-pickers: used for "consensus" new positions / exits.

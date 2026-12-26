@@ -61,7 +61,8 @@ def build(docs, private, dest):
                 r["ticker"] = r.get("ticker") or ""
         if ds == "data_status":
             for r in rows:
-                r["ok"] = "yes" if r.get("ok") in (True, "True", "true") else "no"
+                r["ok"] = "off" if r.get("ok") == "off" else \
+                    "yes" if r.get("ok") in (True, "True", "true") else "no"
                 r["as_of"] = r.get("as_of") or ""
         out[ds] = rows
 
